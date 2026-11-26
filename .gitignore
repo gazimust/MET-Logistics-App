@@ -3,6 +3,7 @@ node_modules/
 *.log
 .server.log
 .shot-*.png
+.live-*.png
 backend/.env
 backend/uploads/
 .DS_Store
