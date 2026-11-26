@@ -1,0 +1,262 @@
+[
+  {
+    "driver_id": "68aacdbf1daaf24f67ba3f0b",
+    "week_start_date": "2025-08-24",
+    "product": 15.0,
+    "schedule": {
+      "sunday": "",
+      "monday": "in",
+      "tuesday": "In",
+      "wednesday": "In",
+      "thursday": "In",
+      "friday": "",
+      "saturday": ""
+    },
+    "id": "68d680beff75de24d98fbcde",
+    "created_date": "2025-09-26T12:02:06.361000",
+    "updated_date": "2025-09-26T12:02:06.361000",
+    "created_by_id": "68aa3c9df1a50b0ecd675715",
+    "created_by": "mustafa.gazi@metlogistics.co.uk",
+    "is_sample": false
+  },
+  {
+    "driver_id": "68aacdbf1daaf24f67ba3efc",
+    "week_start_date": "2025-08-24",
+    "product": null,
+    "schedule": {
+      "sunday": "In",
+      "monday": "",
+      "tuesday": "In",
+      "wednesday": "In",
+      "thursday": "In",
+      "friday": "In",
+      "saturday": "In"
+    },
+    "id": "68d680bee86da4fabb315237",
+    "created_date": "2025-09-26T12:02:06.340000",
+    "updated_date": "2025-09-26T12:02:06.340000",
+    "created_by_id": "68aa3c9df1a50b0ecd675715",
+    "created_by": "mustafa.gazi@metlogistics.co.uk",
+    "is_sample": false
+  },
+  {
+    "driver_id": "68aacdbf1daaf24f67ba3efd",
+    "week_start_date": "2025-08-24",
+    "product": null,
+    "schedule": {
+      "sunday": "In",
+      "monday": "in",
+      "tuesday": "In",
+      "wednesday": "in",
+      "thursday": "In",
+      "friday": "",
+      "saturday": ""
+    },
+    "id": "68d680bed47148b24b0f02b3",
+    "created_date": "2025-09-26T12:02:06.302000",
+    "updated_date": "2025-09-26T12:02:06.302000",
+    "created_by_id": "68aa3c9df1a50b0ecd675715",
+    "created_by": "mustafa.gazi@metlogistics.co.uk",
+    "is_sample": false
+  },
+  {
+    "driver_id": "68aacdbf1daaf24f67ba3f18",
+    "week_start_date": "2025-08-24",
+    "product": 15.0,
+    "schedule": {
+      "sunday": "In",
+      "monday": "In",
+      "tuesday": "in",
+      "wednesday": "In",
+      "thursday": "Half",
+      "friday": "In",
+      "saturday": ""
+    },
+    "id": "68d680bece64ae8cfa455e7c",
+    "created_date": "2025-09-26T12:02:06.373000",
+    "updated_date": "2025-09-26T12:02:06.373000",
+    "created_by_id": "68aa3c9df1a50b0ecd675715",
+    "created_by": "mustafa.gazi@metlogistics.co.uk",
+    "is_sample": false
+  },
+  {
+    "driver_id": "68aacdbf1daaf24f67ba3f07",
+    "week_start_date": "2025-08-24",
+    "product": null,
+    "schedule": {
+      "sunday": "",
+      "monday": "",
+      "tuesday": "In",
+      "wednesday": "In",
+      "thursday": "In",
+      "friday": "",
+      "saturday": ""
+    },
+    "id": "68d680bec703326ef7d3cf80",
+    "created_date": "2025-09-26T12:02:06.304000",
+    "updated_date": "2025-09-26T12:02:06.304000",
+    "created_by_id": "68aa3c9df1a50b0ecd675715",
+    "created_by": "mustafa.gazi@metlogistics.co.uk",
+    "is_sample": false
+  },
+  {
+    "driver_id": "68aacdbf1daaf24f67ba3f21",
+    "week_start_date": "2025-08-24",
+    "product": null,
+    "schedule": {
+      "sunday": "in",
+      "monday": "in",
+      "tuesday": "In",
+      "wednesday": "In",
+      "thursday": "In",
+      "friday": "In",
+      "saturday": "In"
+    },
+    "id": "68d680bec4b6da3fdba7c948",
+    "created_date": "2025-09-26T12:02:06.296000",
+    "updated_date": "2025-09-26T12:02:06.296000",
+    "created_by_id": "68aa3c9df1a50b0ecd675715",
+    "created_by": "mustafa.gazi@metlogistics.co.uk",
+    "is_sample": false
+  },
+  {
+    "driver_id": "68aacdbf1daaf24f67ba3f0a",
+    "week_start_date": "2025-08-24",
+    "product": 15.0,
+    "schedule": {
+      "sunday": "In",
+      "monday": "",
+      "tuesday": "",
+      "wednesday": "",
+      "thursday": "",
+      "friday": "",
+      "saturday": "In"
+    },
+    "id": "68d680bebfd7638a13431780",
+    "created_date": "2025-09-26T12:02:06.291000",
+    "updated_date": "2025-09-26T12:02:06.291000",
+    "created_by_id": "68aa3c9df1a50b0ecd675715",
+    "created_by": "mustafa.gazi@metlogistics.co.uk",
+    "is_sample": false
+  },
+  {
+    "driver_id": "68aacdbf1daaf24f67ba3f11",
+    "week_start_date": "2025-08-24",
+    "product": 15.0,
+    "schedule": {
+      "sunday": "In",
+      "monday": "",
+      "tuesday": "In",
+      "wednesday": "In",
+      "thursday": "In",
+      "friday": "In",
+      "saturday": "In"
+    },
+    "id": "68d680be9737c47e7d0ddaa6",
+    "created_date": "2025-09-26T12:02:06.290000",
+    "updated_date": "2025-09-26T12:02:06.290000",
+    "created_by_id": "68aa3c9df1a50b0ecd675715",
+    "created_by": "mustafa.gazi@metlogistics.co.uk",
+    "is_sample": false
+  },
+  {
+    "driver_id": "68b74dd1e722f8b37183b941",
+    "week_start_date": "2025-08-24",
+    "product": 15.0,
+    "schedule": {
+      "sunday": "half",
+      "monday": "",
+      "tuesday": "",
+      "wednesday": "",
+      "thursday": "",
+      "friday": "",
+      "saturday": ""
+    },
+    "id": "68d680be947413c932723417",
+    "created_date": "2025-09-26T12:02:06.334000",
+    "updated_date": "2025-09-26T12:02:06.334000",
+    "created_by_id": "68aa3c9df1a50b0ecd675715",
+    "created_by": "mustafa.gazi@metlogistics.co.uk",
+    "is_sample": false
+  },
+  {
+    "driver_id": "68aacdbf1daaf24f67ba3f1f",
+    "week_start_date": "2025-08-24",
+    "product": 15.0,
+    "schedule": {
+      "sunday": "In",
+      "monday": "In",
+      "tuesday": "In",
+      "wednesday": "In",
+      "thursday": "In",
+      "friday": "In",
+      "saturday": "In"
+    },
+    "id": "68d680be56a569c973346233",
+    "created_date": "2025-09-26T12:02:06.660000",
+    "updated_date": "2025-09-26T12:02:06.660000",
+    "created_by_id": "68aa3c9df1a50b0ecd675715",
+    "created_by": "mustafa.gazi@metlogistics.co.uk",
+    "is_sample": false
+  },
+  {
+    "driver_id": "68aacdbf1daaf24f67ba3f12",
+    "week_start_date": "2025-08-24",
+    "product": null,
+    "schedule": {
+      "sunday": "",
+      "monday": "",
+      "tuesday": "In",
+      "wednesday": "",
+      "thursday": "",
+      "friday": "",
+      "saturday": ""
+    },
+    "id": "68d680be56a569c97334622f",
+    "created_date": "2025-09-26T12:02:06.313000",
+    "updated_date": "2025-09-26T12:02:06.313000",
+    "created_by_id": "68aa3c9df1a50b0ecd675715",
+    "created_by": "mustafa.gazi@metlogistics.co.uk",
+    "is_sample": false
+  },
+  {
+    "driver_id": "68acbd73d15d8257c08b1004",
+    "week_start_date": "2025-08-24",
+    "product": null,
+    "schedule": {
+      "sunday": "In",
+      "monday": "in",
+      "tuesday": "In",
+      "wednesday": "In",
+      "thursday": "In",
+      "friday": "",
+      "saturday": ""
+    },
+    "id": "68d680be25cba12629ee96ad",
+    "created_date": "2025-09-26T12:02:06.288000",
+    "updated_date": "2025-09-26T12:02:06.288000",
+    "created_by_id": "68aa3c9df1a50b0ecd675715",
+    "created_by": "mustafa.gazi@metlogistics.co.uk",
+    "is_sample": false
+  },
+  {
+    "driver_id": "68aacdbf1daaf24f67ba3f1e",
+    "week_start_date": "2025-08-24",
+    "product": 15.0,
+    "schedule": {
+      "sunday": "In",
+      "monday": "In",
+      "tuesday": "In",
+      "wednesday": "In",
+      "thursday": "In",
+      "friday": "In",
+      "saturday": "In"
+    },
+    "id": "68d680be112283b586c773ed",
+    "created_date": "2025-09-26T12:02:06.302000",
+    "updated_date": "2025-09-26T12:02:06.302000",
+    "created_by_id": "68aa3c9df1a50b0ecd675715",
+    "created_by": "mustafa.gazi@metlogistics.co.uk",
+    "is_sample": false
+  }
+]

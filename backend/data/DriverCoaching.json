@@ -1,0 +1,398 @@
+[
+  {
+    "driver_id": "68aacdbf1daaf24f67ba3efd",
+    "driver_name": "Aryan Talan",
+    "coaching_type": "dwc",
+    "priority": "medium",
+    "focus_areas": [
+      "Improving communication with customers",
+      "Enhancing on-time delivery rates",
+      "Minimizing missed contacts"
+    ],
+    "coaching_plan": "Congratulations Aryan on your solid DWC Score of 78.4%! This shows that you're performing well compared to many of your peers. To build on your strengths, let’s focus on a few key areas to enhance your performance even further. First, improving communication with customers can help reduce the instances of mailbox contacts missed and ensure you’re reaching out effectively. Second, let’s work on enhancing your on-time delivery rates. Lastly, we’ll focus on minimizing missed contacts by being punctual and proactive in your deliveries and communications. \n\nTo make progress, here are some specific steps: 1. During your shifts, try to schedule regular check-ins with customers before delivery to confirm their availability; this should help minimize missed contacts. 2. Utilize the available tools to remind yourself of customer preferences and ensure deliveries are made within their specified times; consider logging your completed deliveries to identify patterns or recurring issues. 3. Set a target to reduce missed contacts by 30% within the next week.",
+    "status": "pending",
+    "created_date": "2025-12-07T17:57:42.415000",
+    "completed_date": null,
+    "performance_metrics": {
+      "dwc_score": 0.784,
+      "dsc_dpmo": 6375,
+      "deliveries": 210,
+      "workflow_misses": {
+        "mailbox_contact_miss": 41,
+        "dtm_miss": null,
+        "dtm_contact_miss": 2,
+        "safe_place_pod_defect": 0,
+        "marked_over_100m": 0,
+        "no_contact": 0,
+        "outside_working_hours": 2,
+        "safe_place_miss": 0
+      }
+    },
+    "follow_up_notes": null,
+    "id": "6935c0167b9eb952cb872d5c",
+    "updated_date": "2025-12-07T17:57:42.415000",
+    "created_by_id": "service_ff1ef154-de38-4e0a-8d38-7e7918c3c10b",
+    "created_by": "service+ff1ef154-de38-4e0a-8d38-7e7918c3c10b@no-reply.base44.com",
+    "is_sample": false
+  },
+  {
+    "driver_id": "68aacdbf1daaf24f67ba3f1a",
+    "driver_name": "Said aziz Sadaat",
+    "coaching_type": "dwc",
+    "priority": "medium",
+    "focus_areas": [
+      "Improving contact attempts",
+      "Increasing delivery efficiency",
+      "Enhancing customer communication"
+    ],
+    "coaching_plan": "Said, you have shown strong dedication in your deliveries with a solid DWC score of 82.6%. This is a great foundation to build upon, and your commitment is commendable! Your total of 567 deliveries indicates that you are actively engaged in your work, which is fantastic. To take your performance to the next level, we will focus on these key areas: 1. Improving contact attempts, as you have reported 20 missed contacts, especially with a higher number of DTM contact misses (78). 2. Enhancing delivery efficiency by working towards minimizing missed contacts during peak hours and better managing your delivery times. 3. Developing clearer communication with customers to ensure you are meeting their needs during deliveries. \n\nFor actionable steps, I recommend: 1. Set a daily target to successfully contact a minimum number of customers before a delivery. Aim for at least 10 proactive contacts each day to reduce the number of missed contacts. 2. Use the downtime between deliveries to evaluate your routes and assess the most efficient delivery times to avoid outside working hours. 3. Practice concise and open communication with customers by confirming their deliveries ahead of time and addressing any specific requests they may have. \n\nFor next week, let's aim for these goals: 1. Reduce DTM contact misses by 20% by implementing step 1 towards proactive customer outreach. 2. Increase the number of successful delivery attempts by focusing on time management and planning. 3. Maintain or improve your DWC score, striving for a score above 85% by minimizing missed contacts. Remember, improvement takes time, and I'm here to support you every step of the way! Keep up the strong efforts, and I’m confident you will see great results in your performance!",
+    "status": "pending",
+    "created_date": "2025-12-07T17:57:30.302000",
+    "completed_date": null,
+    "performance_metrics": {
+      "dwc_score": 0.8256999999999999,
+      "dsc_dpmo": 2421,
+      "deliveries": 567,
+      "workflow_misses": {
+        "mailbox_contact_miss": 20,
+        "dtm_miss": null,
+        "dtm_contact_miss": 78,
+        "safe_place_pod_defect": 0,
+        "marked_over_100m": 0,
+        "no_contact": 0,
+        "outside_working_hours": 1,
+        "safe_place_miss": 0
+      }
+    },
+    "follow_up_notes": null,
+    "id": "6935c00a9438af1b651f960b",
+    "updated_date": "2025-12-07T17:57:30.302000",
+    "created_by_id": "service_ff1ef154-de38-4e0a-8d38-7e7918c3c10b",
+    "created_by": "service+ff1ef154-de38-4e0a-8d38-7e7918c3c10b@no-reply.base44.com",
+    "is_sample": false
+  },
+  {
+    "driver_id": "68aacdbf1daaf24f67ba3f19",
+    "driver_name": "Naveen Pendli",
+    "coaching_type": "dwc",
+    "priority": "medium",
+    "focus_areas": [
+      "Improving contact rates",
+      "Enhancing safe place delivery accuracy",
+      "Timely delivery performance"
+    ],
+    "coaching_plan": "Naveen, you've been doing great with a DWC score of 77.5%, which shows your commitment and effort in delivering packages effectively. To enhance your delivery performance, we will focus on improving your contact rates during deliveries and ensuring the correct use of safe places. Additionally, we'll work on ensuring timely deliveries to maximize customer satisfaction.",
+    "status": "pending",
+    "created_date": "2025-12-07T17:57:21.756000",
+    "completed_date": null,
+    "performance_metrics": {
+      "dwc_score": 0.7746999999999999,
+      "dsc_dpmo": 0,
+      "deliveries": 181,
+      "workflow_misses": {
+        "mailbox_contact_miss": 28,
+        "dtm_miss": null,
+        "dtm_contact_miss": 11,
+        "safe_place_pod_defect": 1,
+        "marked_over_100m": 0,
+        "no_contact": 0,
+        "outside_working_hours": 0,
+        "safe_place_miss": 0
+      }
+    },
+    "follow_up_notes": null,
+    "id": "6935c00189bc08895e7dfd1f",
+    "updated_date": "2025-12-07T17:57:21.756000",
+    "created_by_id": "service_ff1ef154-de38-4e0a-8d38-7e7918c3c10b",
+    "created_by": "service+ff1ef154-de38-4e0a-8d38-7e7918c3c10b@no-reply.base44.com",
+    "is_sample": false
+  },
+  {
+    "driver_id": "68aacdbf1daaf24f67ba3f16",
+    "driver_name": "Muhammad Zarak Khan",
+    "coaching_type": "dwc",
+    "priority": "medium",
+    "focus_areas": [
+      "Improving contact efficiency during deliveries",
+      "Enhancing safe place delivery procedures",
+      "Reducing missed contacts"
+    ],
+    "coaching_plan": "1. Acknowledge Current Strengths: Muhammad, you've successfully completed 262 deliveries, showcasing your dedication and willingness to deliver. Let's build on this great foundation!\n\n2. Focus Area 1 - Contact Efficiency: With a high number of missed contacts (31 mailbox and 64 DTM), we want to focus on being more proactive. This week, try to confirm recipient availability before delivery. \n\n3. Focus Area 2 - Safe Place Delivery: There was one safe place POD defect. Consider reviewing and familiarizing yourself with the safe place delivery guidelines online, which will help ensure accuracy in future deliveries.\n\n4. Focus Area 3 - Missed Contacts: To better manage contacts, create a checklist before starting your route to ensure you're prepared for each delivery, addressing possible issues upfront.\n\n5. Actionable Steps:\n   - Set daily targets for reducing missed contacts: Aim for a maximum of 2 missed contacts per day.\n   - Review safe place procedures every morning before starting your shifts.\n   - Engage with a mentor or peer for tips on improving communication during deliveries or handling missed contacts.\n\n6. Next Week Goals:\n   - Reduce missed contact rate by 50% (aim for a max of 15 missed contacts).  \n   - Achieve a one-week total delivery of at least 60 deliveries with improved safe place delivery higher than 85% effectiveness.  \n   - Successfully implement and reflect on the effectiveness of the checklist strategy for your daily routes.\n\n7. Closing: Muhammad, I believe in your ability to enhance your performance. You're making great strides, and I'm here to help support your journey. Let’s tackle this week together; I’m excited to see your progress!",
+    "status": "pending",
+    "created_date": "2025-12-07T17:57:16.400000",
+    "completed_date": null,
+    "performance_metrics": {
+      "dwc_score": 0.6312,
+      "dsc_dpmo": 5535,
+      "deliveries": 262,
+      "workflow_misses": {
+        "mailbox_contact_miss": 31,
+        "dtm_miss": null,
+        "dtm_contact_miss": 64,
+        "safe_place_pod_defect": 1,
+        "marked_over_100m": 0,
+        "no_contact": 0,
+        "outside_working_hours": 1,
+        "safe_place_miss": 0
+      }
+    },
+    "follow_up_notes": null,
+    "id": "6935bffc47754170ddcfac6c",
+    "updated_date": "2025-12-07T17:57:16.400000",
+    "created_by_id": "service_ff1ef154-de38-4e0a-8d38-7e7918c3c10b",
+    "created_by": "service+ff1ef154-de38-4e0a-8d38-7e7918c3c10b@no-reply.base44.com",
+    "is_sample": false
+  },
+  {
+    "driver_id": "68aacdbf1daaf24f67ba3f0b",
+    "driver_name": "Jordi Mingeli",
+    "coaching_type": "dsc",
+    "priority": "medium",
+    "focus_areas": [
+      "Improve contact success rate",
+      "Enhance delivery time management",
+      "Increase adherence to delivery protocols"
+    ],
+    "coaching_plan": "Jordi, you've been doing an excellent job with a DWC score of 95.4%, which is a testament to your overall effectiveness and dedication as a driver. To further elevate your performance and reduce incidents, we will focus on a few key areas: improving your contact success rate, enhancing your time management during deliveries, and increasing your adherence to delivery protocols. Here are specific steps you can take:\n\n1. **Improve Contact Success Rate:** \n   - Review your contact attempts for missed connections. Aim for at least two attempts at different times for customers who missed the first connection. \n   - Consider using text or email notifications before arriving at the delivery location, if permitted.\n\n2. **Enhance Delivery Time Management:** \n   - Plan your daily route optimization, allowing for more time to ensure punctual deliveries. Use a checklist to review estimated delivery times and ensure you’re not rushed.\n   - If congestion or delays are anticipated, communicate with your team to adjust on-the-fly and manage your scheduling.\n\n3. **Increase Adherence to Delivery Protocols:** \n   - Review the delivery protocols regularly. Create a personal checklist that you can consult before each delivery to ensure all steps are adhered to.\n   - Engage with your peers or team during break time to share best practices or any hurdles you’ve faced and gather feedback.\n\nNext Week Goals:\n- Achieve a contact success rate of 80%.\n- Decrease delivery time variances by improving schedule adherence by 15%.\n- Complete all deliveries with correct protocol adherence.\n\nRemember, Jordi, you're already performing at a high level, and these enhancements are just the next steps toward excellence. I believe in your ability to turn these focus areas into successes. Keep a positive mindset, and don’t hesitate to reach out for help or share your progress. Let's make it a great week!",
+    "status": "pending",
+    "created_date": "2025-12-07T17:57:04.616000",
+    "completed_date": null,
+    "performance_metrics": {
+      "dwc_score": 0.9542,
+      "dsc_dpmo": 3704,
+      "deliveries": 131,
+      "workflow_misses": {
+        "mailbox_contact_miss": 3,
+        "dtm_miss": null,
+        "dtm_contact_miss": 3,
+        "safe_place_pod_defect": 0,
+        "marked_over_100m": 0,
+        "no_contact": 0,
+        "outside_working_hours": 0,
+        "safe_place_miss": 0
+      }
+    },
+    "follow_up_notes": null,
+    "id": "6935bff06f8f99f2f110974f",
+    "updated_date": "2025-12-07T17:57:04.616000",
+    "created_by_id": "service_ff1ef154-de38-4e0a-8d38-7e7918c3c10b",
+    "created_by": "service+ff1ef154-de38-4e0a-8d38-7e7918c3c10b@no-reply.base44.com",
+    "is_sample": false
+  },
+  {
+    "driver_id": "68aacdbf1daaf24f67ba3f0a",
+    "driver_name": "Issa Ali",
+    "coaching_type": "dwc",
+    "priority": "medium",
+    "focus_areas": [
+      "Improving contact with mailbox during deliveries",
+      "Enhancing accuracy in DTM interactions",
+      "Reducing safe place POD defects"
+    ],
+    "coaching_plan": "Issa, you have shown great commitment to your delivery role with a commendable DWC score of 80.0% and a total of 386 deliveries. It’s clear that you are performing well in many areas! To help you improve even further, we will focus on enhancing communication during deliveries (particularly with mailbox contacts), refining your DTM process, and minimizing safe place POD defects. Let's implement specific steps to tackle these issues, and I will be here to support you throughout this journey!",
+    "status": "pending",
+    "created_date": "2025-12-07T17:56:55.827000",
+    "completed_date": null,
+    "performance_metrics": {
+      "dwc_score": 0.8005,
+      "dsc_dpmo": 0,
+      "deliveries": 386,
+      "workflow_misses": {
+        "mailbox_contact_miss": 42,
+        "dtm_miss": null,
+        "dtm_contact_miss": 28,
+        "safe_place_pod_defect": 5,
+        "marked_over_100m": 0,
+        "no_contact": 2,
+        "outside_working_hours": 0,
+        "safe_place_miss": 0
+      }
+    },
+    "follow_up_notes": null,
+    "id": "6935bfe70ab504cab0dd87d9",
+    "updated_date": "2025-12-07T17:56:55.827000",
+    "created_by_id": "service_ff1ef154-de38-4e0a-8d38-7e7918c3c10b",
+    "created_by": "service+ff1ef154-de38-4e0a-8d38-7e7918c3c10b@no-reply.base44.com",
+    "is_sample": false
+  },
+  {
+    "driver_id": "68aacdbf1daaf24f67ba3f09",
+    "driver_name": "Ion Graur",
+    "coaching_type": "dwc",
+    "priority": "medium",
+    "focus_areas": [
+      "Improving contact rates during deliveries",
+      "Reducing safe place POD defects",
+      "Enhancing overall delivery efficiency"
+    ],
+    "coaching_plan": "To improve your delivery performance and address the areas identified, here's a targeted coaching plan: 1. **Acknowledge Strengths**: You're doing a great job with a DWC score of 78.1%, which shows that you are delivering consistently. Your total delivery count of 641 also demonstrates your dedication and hard work. Keep up that strong effort! 2. **Key Focus Areas**: - **Contact Rates**: You had 84 mailbox contact misses and 25 dtm contact misses. Improving communication with recipients can significantly enhance your delivery process. - **Safe Place POD Defects**: With 29 reported safe place POD defects, it's important to ensure proper documentation is followed when leaving packages in safe places. - **Delivery Efficiency**: Focus on reducing the overall missed contacts and improving your preparation before starting your delivery routes. 3. **Actionable Steps**: - **Contact Improvements**: Before each delivery, review tips on effective communication. Maybe practice a quick script for different scenarios or consider notifying recipients ahead of time for better engagement. - **POD Process**: Review the guidelines for safe place deliveries and ensure you are clearly documenting the placement of packages. Consider using photos as proof when applicable. - **Efficiency Maximization**: Set a goal to minimize the number of missed contacts by planning your route strategically and possibly adjusting your delivery times based on recipient availability. 4. **Next Week Goals**: - Reduce mailbox contact misses from 84 to 70. - Reduce safe place POD defects from 29 to 20. - Aim for a DWC score improvement to 80% or higher. 5. **Encouragement and Support**: I believe in your ability to improve even further! Remember, every delivery is an opportunity to learn and grow. Don't hesitate to reach out if you need anything—I’m here for you! Keep pushing forward, and let's make next week even more successful!",
+    "status": "pending",
+    "created_date": "2025-12-07T17:56:51.478000",
+    "completed_date": null,
+    "performance_metrics": {
+      "dwc_score": 0.7811,
+      "dsc_dpmo": 8658,
+      "deliveries": 641,
+      "workflow_misses": {
+        "mailbox_contact_miss": 84,
+        "dtm_miss": null,
+        "dtm_contact_miss": 25,
+        "safe_place_pod_defect": 29,
+        "marked_over_100m": 0,
+        "no_contact": 0,
+        "outside_working_hours": 0,
+        "safe_place_miss": 0
+      }
+    },
+    "follow_up_notes": null,
+    "id": "6935bfe3ae1eb362d8e14f1b",
+    "updated_date": "2025-12-07T17:56:51.478000",
+    "created_by_id": "service_ff1ef154-de38-4e0a-8d38-7e7918c3c10b",
+    "created_by": "service+ff1ef154-de38-4e0a-8d38-7e7918c3c10b@no-reply.base44.com",
+    "is_sample": false
+  },
+  {
+    "driver_id": "68aacdbf1daaf24f67ba3f08",
+    "driver_name": "Franck Vivien Charles Lekoba-Bongo",
+    "coaching_type": "dwc",
+    "priority": "medium",
+    "focus_areas": [
+      "Improving contact efficiency",
+      "Reducing missed deliveries due to mailbox issues",
+      "Addressing DNM concerns"
+    ],
+    "coaching_plan": "1. Recognize Franck's dedication demonstrated by completing a significant number of deliveries (991) and achieving a solid DWC Score of 76.8%. Highlighting this achievement shows that he is committed to his role and capable of meeting expectations. 2. Focus on improving contact efficiency by reviewing missed connections and understanding any patterns of occurrences, particularly the 143 DTM contact misses. 3. Work on strategies to address mailbox contact misses. This could involve double-checking addresses before arrival to ensure contacts are where they need to be. 4. Establish a process to verify safe places for deliveries and address the 11 issues related to safe place POD defects. 5. Set a goal of reducing the total DTM contact misses by at least 30% next week and achieving a DWC Score above 80% by addressing these focus areas through action plans. 6. Offer regular check-ins for support and motivation throughout the week to reinforce progress and ideas.",
+    "status": "pending",
+    "created_date": "2025-12-07T17:56:42.579000",
+    "completed_date": null,
+    "performance_metrics": {
+      "dwc_score": 0.7681,
+      "dsc_dpmo": 14737,
+      "deliveries": 991,
+      "workflow_misses": {
+        "mailbox_contact_miss": 75,
+        "dtm_miss": null,
+        "dtm_contact_miss": 143,
+        "safe_place_pod_defect": 11,
+        "marked_over_100m": 0,
+        "no_contact": 0,
+        "outside_working_hours": 0,
+        "safe_place_miss": 0
+      }
+    },
+    "follow_up_notes": null,
+    "id": "6935bfdade3af84f0a1e6960",
+    "updated_date": "2025-12-07T17:56:42.579000",
+    "created_by_id": "service_ff1ef154-de38-4e0a-8d38-7e7918c3c10b",
+    "created_by": "service+ff1ef154-de38-4e0a-8d38-7e7918c3c10b@no-reply.base44.com",
+    "is_sample": false
+  },
+  {
+    "driver_id": "68aacdbf1daaf24f67ba3f06",
+    "driver_name": "Gurkirat Singh",
+    "coaching_type": "dsc",
+    "priority": "medium",
+    "focus_areas": [
+      "Improve Safe Place POD adherence",
+      "Reduce Mailbox Contact Misses",
+      "Enhance Overall Delivery Process Efficiency"
+    ],
+    "coaching_plan": "Gurkirat, you're doing a fantastic job with a DWC Score of 93.2%, which shows that you have a strong grasp of driving with safety and efficiency. You’ve completed a notable total of 147 deliveries, and it’s clear you have a commitment to your role. However, we need to focus on improving a few specific areas to ensure even greater success in the future. Your mailbox contact misses (6) and the safe place POD defects (4) indicate some areas for improvement. \n\nTo help you excel, here are the steps we will take:\n1. **Safe Place POD Adherence**: Ensure that you ***double-check*** safe place requirements for each delivery. Review the guidelines provided and have a quick checklist during your routes.\n2. **Mailbox Contact Misses**: For the ***6 mailbox contact misses***, we can implement a strategy where you ***confirm the address with customers*** at the start of each delivery to avoid any miscommunication. It might help to carry a small notepad or use a checklist app on your phone to keep track of customer requests.\n3. **Overall Delivery Efficiency**: To enhance your delivery process, consider logging down issues faced during deliveries at the end of your shift, so we can discuss and strategize solutions together during our check-in meetings.",
+    "status": "pending",
+    "created_date": "2025-12-07T17:56:35.919000",
+    "completed_date": null,
+    "performance_metrics": {
+      "dwc_score": 0.932,
+      "dsc_dpmo": 10025,
+      "deliveries": 147,
+      "workflow_misses": {
+        "mailbox_contact_miss": 6,
+        "dtm_miss": null,
+        "dtm_contact_miss": 0,
+        "safe_place_pod_defect": 4,
+        "marked_over_100m": 0,
+        "no_contact": 0,
+        "outside_working_hours": 0,
+        "safe_place_miss": 0
+      }
+    },
+    "follow_up_notes": null,
+    "id": "6935bfd30b8d586f3cb47c50",
+    "updated_date": "2025-12-07T17:56:35.919000",
+    "created_by_id": "service_ff1ef154-de38-4e0a-8d38-7e7918c3c10b",
+    "created_by": "service+ff1ef154-de38-4e0a-8d38-7e7918c3c10b@no-reply.base44.com",
+    "is_sample": false
+  },
+  {
+    "driver_id": "68aacdbf1daaf24f67ba3f02",
+    "driver_name": "Manish Vamshi Krishna Gone",
+    "coaching_type": "dsc",
+    "priority": "medium",
+    "focus_areas": [
+      "Improving contact protocol with customers",
+      "Enhancing safe place delivery practices",
+      "Minimizing missed communication instances"
+    ],
+    "coaching_plan": "1. Acknowledge the excellent DWC Score of 89.1%. This shows a strong commitment to achieving delivery quality and customer satisfaction. It's a great foundation to build upon!\n\n2. Key Focus Areas:\n   - Addressing mailbox contact misses (33 instances): This suggests opportunities for improvement in following up with customers effectively.\n   - Improving contact through DTM (9 instances missed): Enhancing communication at this step will greatly reduce the chances of missed deliveries.\n   - Enhancing safe place delivery practices (8 incidents): Improving these can lead to a more reliable delivery experience for your customers.\n\n3. Actionable Steps:\n   - For mailbox contacts: Create a checklist or template for communication that ensures timely follow-ups. Aim to reach out to customers within 5 minutes of your scheduled delivery time.\n   - For DTM contacts: Familiarize yourself with the delivery plan for each day. If you miss a DTM, take a moment to check any refunds or reschedules that may apply before leaving. \n   - For safe places: Establish a clear understanding of customer preferences regarding safe place delivery to reduce any defects in pod consistency. \n\n4. Goals for Next Week:\n   - Reduce mailbox contact misses by 50% (aim for 17 or fewer).\n   - Minimize DTM contact misses to under 5 by proactively communicating once deliveries are en route.\n   - Decrease safe place pod defects by 50% by ensuring all customer instructions are reviewed prior to delivery.\n\n5. Encouragement and Support: Remember that every delivery is an opportunity to refine your technique and provide stellar service. Stay positive, and don’t hesitate to reach out for support or clarification when dealing with challenging deliveries. You've got a strong record and the potential for even greater achievements ahead! Keep pushing forward, Manish!",
+    "status": "pending",
+    "created_date": "2025-12-07T17:56:28.762000",
+    "completed_date": null,
+    "performance_metrics": {
+      "dwc_score": 0.8906000000000001,
+      "dsc_dpmo": 2755,
+      "deliveries": 457,
+      "workflow_misses": {
+        "mailbox_contact_miss": 33,
+        "dtm_miss": null,
+        "dtm_contact_miss": 9,
+        "safe_place_pod_defect": 8,
+        "marked_over_100m": 0,
+        "no_contact": 0,
+        "outside_working_hours": 0,
+        "safe_place_miss": 0
+      }
+    },
+    "follow_up_notes": null,
+    "id": "6935bfccd416fde53bceadef",
+    "updated_date": "2025-12-07T17:56:28.762000",
+    "created_by_id": "service_ff1ef154-de38-4e0a-8d38-7e7918c3c10b",
+    "created_by": "service+ff1ef154-de38-4e0a-8d38-7e7918c3c10b@no-reply.base44.com",
+    "is_sample": false
+  },
+  {
+    "driver_id": "68aacdbf1daaf24f67ba3f01",
+    "driver_name": "Gerald De Graft",
+    "coaching_type": "dsc",
+    "priority": "medium",
+    "focus_areas": [
+      "Enhancing communication with customers",
+      "Improving delivery accuracy",
+      "Managing time effectively during deliveries"
+    ],
+    "coaching_plan": "1. Acknowledge Achievements: Gerald, your DWC score of 85.8% is impressive, showcasing your ability to manage deliveries effectively. Your total deliveries of 256 indicate that you are consistently active in your role.\n\n2. Focus Areas: \n   - **Enhancing Communication**: To reduce the number of contact misses, prioritize reaching out to customers before delivery to confirm details. This will help improve your DTM contact stats. \n   - **Improving Delivery Accuracy**: Work on minimizing mailbox contact misses and POD defects. Aim to double-check delivery locations for accuracy. \n   - **Time Management**: Addressing outside working hours deliveries by planning ahead. Consider adjusting your schedule to optimize delivery timings.\n\n3. Actionable Steps: \n   - For **communication**: Start a checklist for each delivery that includes a customer confirmation step. Aim to complete it for at least 75% of your deliveries next week.\n   - For **measuring accuracy**: Review your delivery locations at the end of each day to reflect on improvements, aiming for a reduction of missed contacts by 20% next week.\n   - For **time management**: Utilize time-blocking techniques to allocate specific times for deliveries, ensuring all deliveries happen within planned hours.\n\n4. Next Week Goals: \n   - Reduce mailbox contact misses to 6 or fewer. \n   - Aim for 10% improvement in DTM contact completion.\n   - Ensure that deliveries outside working hours are limited to no more than 1 or 2.\n\n5. Encouragement: Gerald, you have a solid foundation, and with focused improvements, you're on the path to even greater success. Remember, growth takes time, and you have the ability to exceed these goals. Keep a positive mindset, lean on your experience, and reach out anytime you need guidance. You've got this!",
+    "status": "pending",
+    "created_date": "2025-12-07T17:56:18.587000",
+    "completed_date": null,
+    "performance_metrics": {
+      "dwc_score": 0.8582,
+      "dsc_dpmo": 2611,
+      "deliveries": 256,
+      "workflow_misses": {
+        "mailbox_contact_miss": 10,
+        "dtm_miss": null,
+        "dtm_contact_miss": 14,
+        "safe_place_pod_defect": 8,
+        "marked_over_100m": 0,
+        "no_contact": 0,
+        "outside_working_hours": 3,
+        "safe_place_miss": 0
+      }
+    },
+    "follow_up_notes": null,
+    "id": "6935bfc293d4f8154941d4d0",
+    "updated_date": "2025-12-07T17:56:18.587000",
+    "created_by_id": "service_ff1ef154-de38-4e0a-8d38-7e7918c3c10b",
+    "created_by": "service+ff1ef154-de38-4e0a-8d38-7e7918c3c10b@no-reply.base44.com",
+    "is_sample": false
+  }
+]

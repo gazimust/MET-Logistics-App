@@ -1,0 +1,3474 @@
+{
+  "BusinessUserCredential": {
+    "record_count": 3,
+    "fields": {
+      "user_email": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "Akin.gazi@metlogistics.co.uk",
+          "musgazi1991@gmail.com",
+          "mustafa.gazi@metlogistics.co.uk"
+        ]
+      },
+      "full_name": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "Akin Gazi",
+          "Mustafa Gazi",
+          "Mustafa Gazi (Admin)"
+        ]
+      },
+      "username": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "akin.gazi@metlogistics.co.uk",
+          "musgazi1991@gmail.com",
+          "mustafa.gazi@metlogistics.co.uk"
+        ]
+      },
+      "password_hash": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "ISK>c}Ec8TMLak9.",
+          "Kaynaytay2025",
+          "TylerGazi2019!"
+        ]
+      },
+      "custom_role": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "is_active": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "last_login": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-10-02T18:06:03.899Z",
+          "2025-10-12T10:50:18.745Z",
+          "2025-10-24T12:57:45.856Z"
+        ]
+      },
+      "must_change_password": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "reset_token": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "reset_token_expiry": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "68dd7e517e3b4082805b5b3c",
+          "68dd9f2b8ba63ef641a4cf26",
+          "68dea8ce165f85ca0aaef79b"
+        ]
+      },
+      "created_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-10-01T19:17:37.826000",
+          "2025-10-01T21:37:47.556000",
+          "2025-10-02T16:31:10.604000"
+        ]
+      },
+      "updated_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-10-02T18:06:04.088000",
+          "2025-10-24T12:57:46.002000",
+          "2026-07-31T21:19:16.484000"
+        ]
+      },
+      "created_by_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "68aa3c9df1a50b0ecd675715",
+          "anonymous"
+        ]
+      },
+      "created_by": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "anonymous",
+          "mustafa.gazi@metlogistics.co.uk"
+        ]
+      },
+      "is_sample": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      }
+    }
+  },
+  "CompanyInfo": {
+    "record_count": 1,
+    "fields": {
+      "name": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "address": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "company_number": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "vat_number": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "updated_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "is_sample": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      }
+    }
+  },
+  "DNRConcession": {
+    "record_count": 647,
+    "fields": {
+      "year": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "week": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "year_week": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-44",
+          "2025-45",
+          "2025-46",
+          "2025-47"
+        ]
+      },
+      "country": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "dsp": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "station": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "transporter_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "driver_id": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "68aacdbf1daaf24f67ba3efd",
+          "68aacdbf1daaf24f67ba3f01",
+          "68aacdbf1daaf24f67ba3f02",
+          "68aacdbf1daaf24f67ba3f06",
+          "68aacdbf1daaf24f67ba3f08",
+          "68aacdbf1daaf24f67ba3f09",
+          "68aacdbf1daaf24f67ba3f0a",
+          "68aacdbf1daaf24f67ba3f0b",
+          "68aacdbf1daaf24f67ba3f16",
+          "68aacdbf1daaf24f67ba3f1a",
+          "68aacdbf1daaf24f67ba3f21"
+        ]
+      },
+      "driver_name": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "tracking_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "promised_delivery_type": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "actual_delivery_type": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "delivery_date_time": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "dnr_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "zip_code": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "pid": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "app_presented_reason_codes": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "shipment_reason": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "-",
+          "DELIVERED_TO_BEHIND_WHEELIE_BIN",
+          "DELIVERED_TO_CUSTOMER",
+          "DELIVERED_TO_DOORSTEP",
+          "DELIVERED_TO_GARDEN",
+          "DELIVERED_TO_HOUSEHOLD_MEMBER",
+          "DELIVERED_TO_MAIL_ROOM_CLERK",
+          "DELIVERED_TO_MAIL_SLOT",
+          "DELIVERED_TO_NEIGHBOR",
+          "DELIVERED_TO_REAR_DOOR",
+          "DELIVERED_TO_RECEPTIONIST",
+          "DELIVERED_TO_SAFE_LOCATION"
+        ]
+      },
+      "package_length": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "package_height": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "package_width": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "concession_cost": {
+        "type": "number",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "pod_eligible": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "N",
+          "Y"
+        ]
+      },
+      "no_photo_on_delivery": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "N",
+          "Y"
+        ]
+      },
+      "photo_on_delivery": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "N",
+          "Y"
+        ]
+      },
+      "pod_opportunity_status": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "Reject",
+          "Success",
+          "Technical Bypass"
+        ]
+      },
+      "pod_audit_state": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "INVALID",
+          "VALID"
+        ]
+      },
+      "pod_audit_state_reason": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "geo_dist": {
+        "type": "number",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "delivered_over_25m": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "simultaneous_group_stops": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "N",
+          "Y"
+        ]
+      },
+      "cc_shipment_reason": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "DELIVERED_TO_BEHIND_WHEELIE_BIN",
+          "DELIVERED_TO_DOORSTEP",
+          "DELIVERED_TO_GARDEN",
+          "DELIVERED_TO_HOUSEHOLD_MEMBER",
+          "DELIVERED_TO_MAIL_ROOM_CLERK",
+          "DELIVERED_TO_MAIL_SLOT",
+          "DELIVERED_TO_NEIGHBOR",
+          "DELIVERED_TO_RECEPTIONIST",
+          "DELIVERED_TO_SAFE_LOCATION"
+        ]
+      },
+      "call_event": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "text_event": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "contact": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "Call & Text",
+          "Call only",
+          "No Contact",
+          "Text only"
+        ]
+      },
+      "successful_contact_opportunity": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "N",
+          "Y"
+        ]
+      },
+      "unsuccessful_contact_opportunity": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "total_call_duration_seconds": {
+        "type": "number",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "chat_reason_code": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "CANT_GET_ACCESS",
+          "NOTIFY_OF_ARRIVAL",
+          "OTHER"
+        ]
+      },
+      "attended_dnr_deliveries": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "N",
+          "Y"
+        ]
+      },
+      "feedback_false_scan_indicator": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "signature_on_delivery": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "N",
+          "Y"
+        ]
+      },
+      "delivery_exception": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "N",
+          "Y"
+        ]
+      },
+      "mailbox_eligible_delivered_elsewhere": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "N",
+          "Y"
+        ]
+      },
+      "high_value_item": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "delivered_using_otp": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "phr_honoured": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "N",
+          "Y"
+        ]
+      },
+      "id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "updated_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "is_sample": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      }
+    }
+  },
+  "DSCShipmentConcession": {
+    "record_count": 954,
+    "fields": {
+      "transporter_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "driver_name": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "report_week": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-43",
+          "2025-44",
+          "2025-46",
+          "2025-47",
+          "2025-48",
+          "2025-49",
+          "2025-50"
+        ]
+      },
+      "tracking_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "postcode": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "shipment_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "delivery_date_time": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "parcel_value": {
+        "type": "number",
+        "nullable": true,
+        "coverage": 0.74
+      },
+      "pod_eligible": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "N",
+          "Y"
+        ]
+      },
+      "no_photo_on_delivery": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "photo_on_delivery": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "pod_opportunity_status": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "Reject",
+          "Success",
+          "Technical Bypass"
+        ]
+      },
+      "pod_audit_state": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "INVALID",
+          "VALID"
+        ]
+      },
+      "call_event": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "text_event": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "contact": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "Call & Text",
+          "Call only",
+          "No Contact",
+          "Text only"
+        ]
+      },
+      "successful_contact_opportunity": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "N",
+          "Y"
+        ]
+      },
+      "unsuccessful_contact_opportunity": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "N",
+          "Y"
+        ]
+      },
+      "total_call_duration_seconds": {
+        "type": "number",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "chat_reason_code": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "AUTOMATED_NOTIFY_OF_ARRIVAL",
+          "CANT_FIND_SAFE_LOCATION",
+          "NOTIFY_OF_ARRIVAL",
+          "OTHER"
+        ]
+      },
+      "reasons": {
+        "type": "array",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "updated_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "is_sample": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      }
+    }
+  },
+  "DWCReportSummary": {
+    "record_count": 14,
+    "fields": {
+      "report_week": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-11-23",
+          "2025-11-24",
+          "2025-11-25",
+          "2025-11-26",
+          "2025-11-27",
+          "2025-12-04",
+          "2025-12-05",
+          "2025-12-09",
+          "2025-W45",
+          "2025-W46",
+          "2025-W47",
+          "2025-W48",
+          "2025-W49",
+          "2025-W51"
+        ]
+      },
+      "report_type": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "daily",
+          "weekly"
+        ]
+      },
+      "overall_dwc_score": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "overall_iadc_score": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "total_drivers": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "6928a1e7135308f026bb82e9",
+          "6928be363b66f12ba6f9e2d4",
+          "6928c0eaf70483bef525ff41",
+          "6928c1f22e607cab564c1594",
+          "6928c217ab6956e773bd9f64",
+          "6928c23ce10102b141288ab2",
+          "6928c3bf2c9ecfa45e32e362",
+          "692a052d42f8e2dca8e3e051",
+          "692f6d7e7791d59f67315a52",
+          "6934228b8b43292dd1bcf6be",
+          "69357ad7aab7b6b5ecb64fa2",
+          "693b2577f5aaa38237b4a107",
+          "693b26f3ac43cbe77d938293",
+          "6948131f1077e799450983a5"
+        ]
+      },
+      "created_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-11-27T19:09:27.162000",
+          "2025-11-27T21:10:14.740000",
+          "2025-11-27T21:21:46.262000",
+          "2025-11-27T21:26:10.193000",
+          "2025-11-27T21:26:47.252000",
+          "2025-11-27T21:27:24.579000",
+          "2025-11-27T21:33:51.617000",
+          "2025-11-28T20:25:17.379000",
+          "2025-12-02T22:51:42.893000",
+          "2025-12-06T12:33:15.629000",
+          "2025-12-07T13:02:15.659000",
+          "2025-12-11T20:11:35.860000",
+          "2025-12-11T20:17:55.354000",
+          "2025-12-21T15:32:47.481000"
+        ]
+      },
+      "updated_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-11-27T19:09:27.162000",
+          "2025-11-27T21:10:14.740000",
+          "2025-11-27T21:21:46.262000",
+          "2025-11-27T21:26:11.541000",
+          "2025-11-27T21:26:48.791000",
+          "2025-11-27T21:27:25.941000",
+          "2025-11-27T21:33:51.617000",
+          "2025-11-28T20:25:17.379000",
+          "2025-12-02T22:51:42.893000",
+          "2025-12-06T12:33:15.629000",
+          "2025-12-07T13:02:15.659000",
+          "2025-12-11T20:11:35.860000",
+          "2025-12-11T20:17:55.354000",
+          "2025-12-21T15:32:47.481000"
+        ]
+      },
+      "created_by_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "is_sample": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      }
+    }
+  },
+  "DailyReport": {
+    "record_count": 5,
+    "fields": {
+      "report_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-11-23",
+          "2025-11-24",
+          "2025-11-25",
+          "2025-11-26",
+          "2025-11-27"
+        ]
+      },
+      "report_title": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "UK METO DBR1 Daily Report 2025-11-23",
+          "UK METO DBR1 Daily Report 2025-11-24",
+          "UK METO DBR1 Daily Report 2025-11-25",
+          "UK METO DBR1 Daily Report 2025-11-26",
+          "UK METO DBR1 Daily Report 2025-11-27"
+        ]
+      },
+      "summary_data": {
+        "type": "array",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "rts_data": {
+        "type": "array",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "dnr_data": {
+        "type": "array",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "pod_data": {
+        "type": "array",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "cc_data": {
+        "type": "array",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "692a0cbef73cb2febb9f6ae3",
+          "692cdec155e1be486e25d07d",
+          "692cdef7f19fab62ebf3ad0f",
+          "692cdf0111a474410d5dca21",
+          "692cdf07fb93bd915d69e8fc"
+        ]
+      },
+      "created_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-11-28T20:57:34.205000",
+          "2025-12-01T00:18:09.791000",
+          "2025-12-01T00:19:03.130000",
+          "2025-12-01T00:19:13.109000",
+          "2025-12-01T00:19:19.913000"
+        ]
+      },
+      "updated_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-11-28T20:57:34.205000",
+          "2025-12-01T00:18:09.791000",
+          "2025-12-01T00:19:03.130000",
+          "2025-12-01T00:19:13.109000",
+          "2025-12-01T00:19:19.913000"
+        ]
+      },
+      "created_by_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "68aa3c9df1a50b0ecd675715",
+          "anonymous"
+        ]
+      },
+      "created_by": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "anonymous",
+          "mustafa.gazi@metlogistics.co.uk"
+        ]
+      },
+      "is_sample": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      }
+    }
+  },
+  "Driver": {
+    "record_count": 84,
+    "fields": {
+      "driver_number": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 0.5
+      },
+      "full_name": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "email": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 0.5
+      },
+      "phone_number": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 0.5,
+        "enum_candidates": [
+          "07718162942",
+          "07774622378",
+          "N/A"
+        ]
+      },
+      "onboarding_status": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 0.5
+      },
+      "onboarding_stage": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 0.5
+      },
+      "current_address": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 0.5
+      },
+      "current_address_move_in_date": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 0.5
+      },
+      "address_history": {
+        "type": "array",
+        "nullable": true,
+        "coverage": 0.5
+      },
+      "license_country": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 0.5
+      },
+      "license_expiry_date": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 0.5
+      },
+      "uk_residency_date": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 0.5
+      },
+      "driving_license_number": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 0.5
+      },
+      "national_insurance_number": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 0.5
+      },
+      "postcode": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 0.5
+      },
+      "has_penalty_points": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 0.5
+      },
+      "penalty_points_count": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 0.5
+      },
+      "right_to_work_type": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 0.5
+      },
+      "right_to_work_code": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 0.5
+      },
+      "utr_number": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "1012369238",
+          "1076463368",
+          "1234567890",
+          "1529475382",
+          "1646032766",
+          "2191248439",
+          "6819780019",
+          "7535972929",
+          "7786345391",
+          "8019074831",
+          "8630234103",
+          "8660696419",
+          "9876543210",
+          "No UTR number provided"
+        ]
+      },
+      "vat_number": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "388264944",
+          "390649762",
+          "483733662",
+          "491082587",
+          "496431756",
+          "GB123456789"
+        ]
+      },
+      "self_employment_acknowledged": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 0.5
+      },
+      "dvla_check_status": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 0.5
+      },
+      "sort_code": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "account_number": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "location_id": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "updated_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "68aa3c9df1a50b0ecd675715",
+          "anonymous"
+        ]
+      },
+      "created_by": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "anonymous",
+          "mustafa.gazi@metlogistics.co.uk"
+        ]
+      },
+      "is_sample": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "full_address": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 0.5
+      }
+    }
+  },
+  "DriverCoaching": {
+    "record_count": 11,
+    "fields": {
+      "driver_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "68aacdbf1daaf24f67ba3efd",
+          "68aacdbf1daaf24f67ba3f01",
+          "68aacdbf1daaf24f67ba3f02",
+          "68aacdbf1daaf24f67ba3f06",
+          "68aacdbf1daaf24f67ba3f08",
+          "68aacdbf1daaf24f67ba3f09",
+          "68aacdbf1daaf24f67ba3f0a",
+          "68aacdbf1daaf24f67ba3f0b",
+          "68aacdbf1daaf24f67ba3f16",
+          "68aacdbf1daaf24f67ba3f19",
+          "68aacdbf1daaf24f67ba3f1a"
+        ]
+      },
+      "driver_name": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "Aryan Talan",
+          "Franck Vivien Charles Lekoba-Bongo",
+          "Gerald De Graft",
+          "Gurkirat Singh",
+          "Ion Graur",
+          "Issa Ali",
+          "Jordi Mingeli",
+          "Manish Vamshi Krishna Gone",
+          "Muhammad Zarak Khan",
+          "Naveen Pendli",
+          "Said aziz Sadaat"
+        ]
+      },
+      "coaching_type": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "dsc",
+          "dwc"
+        ]
+      },
+      "priority": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "focus_areas": {
+        "type": "array",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "coaching_plan": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "status": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-12-07T17:56:18.587000",
+          "2025-12-07T17:56:28.762000",
+          "2025-12-07T17:56:35.919000",
+          "2025-12-07T17:56:42.579000",
+          "2025-12-07T17:56:51.478000",
+          "2025-12-07T17:56:55.827000",
+          "2025-12-07T17:57:04.616000",
+          "2025-12-07T17:57:16.400000",
+          "2025-12-07T17:57:21.756000",
+          "2025-12-07T17:57:30.302000",
+          "2025-12-07T17:57:42.415000"
+        ]
+      },
+      "completed_date": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "performance_metrics": {
+        "type": "object",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "follow_up_notes": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "6935bfc293d4f8154941d4d0",
+          "6935bfccd416fde53bceadef",
+          "6935bfd30b8d586f3cb47c50",
+          "6935bfdade3af84f0a1e6960",
+          "6935bfe3ae1eb362d8e14f1b",
+          "6935bfe70ab504cab0dd87d9",
+          "6935bff06f8f99f2f110974f",
+          "6935bffc47754170ddcfac6c",
+          "6935c00189bc08895e7dfd1f",
+          "6935c00a9438af1b651f960b",
+          "6935c0167b9eb952cb872d5c"
+        ]
+      },
+      "updated_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-12-07T17:56:18.587000",
+          "2025-12-07T17:56:28.762000",
+          "2025-12-07T17:56:35.919000",
+          "2025-12-07T17:56:42.579000",
+          "2025-12-07T17:56:51.478000",
+          "2025-12-07T17:56:55.827000",
+          "2025-12-07T17:57:04.616000",
+          "2025-12-07T17:57:16.400000",
+          "2025-12-07T17:57:21.756000",
+          "2025-12-07T17:57:30.302000",
+          "2025-12-07T17:57:42.415000"
+        ]
+      },
+      "created_by_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "is_sample": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      }
+    }
+  },
+  "DriverDNRPerformance": {
+    "record_count": 140,
+    "fields": {
+      "transporter_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "driver_id": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "68aacdbf1daaf24f67ba3efd",
+          "68aacdbf1daaf24f67ba3f01",
+          "68aacdbf1daaf24f67ba3f02",
+          "68aacdbf1daaf24f67ba3f06",
+          "68aacdbf1daaf24f67ba3f08",
+          "68aacdbf1daaf24f67ba3f09",
+          "68aacdbf1daaf24f67ba3f0a",
+          "68aacdbf1daaf24f67ba3f0b",
+          "68aacdbf1daaf24f67ba3f16",
+          "68aacdbf1daaf24f67ba3f19",
+          "68aacdbf1daaf24f67ba3f1a",
+          "68aacdbf1daaf24f67ba3f21"
+        ]
+      },
+      "driver_name": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "report_week": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-44",
+          "2025-45",
+          "2025-46",
+          "2025-47"
+        ]
+      },
+      "total_deliveries": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "weekly_dnr_count": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "dnr_dpmo": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "total_cost": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "status_band": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "AMBER",
+          "GREEN",
+          "RED"
+        ]
+      },
+      "reason_delivered_to_doorstep": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "reason_delivered_to_safe_location": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "reason_delivered_to_household_member": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "reason_delivered_to_neighbour": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "reason_delivered_to_receptionist": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "reason_delivered_to_mailslot": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "reason_other": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "pod_eligible_count": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "pod_rejected_count": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "no_contact_count": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "delivered_over_25m_count": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "updated_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "is_sample": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      }
+    }
+  },
+  "DriverDSCPerformance": {
+    "record_count": 394,
+    "fields": {
+      "transporter_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "driver_id": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "68aacdbf1daaf24f67ba3efd",
+          "68aacdbf1daaf24f67ba3f01",
+          "68aacdbf1daaf24f67ba3f02",
+          "68aacdbf1daaf24f67ba3f04",
+          "68aacdbf1daaf24f67ba3f06",
+          "68aacdbf1daaf24f67ba3f08",
+          "68aacdbf1daaf24f67ba3f09",
+          "68aacdbf1daaf24f67ba3f0a",
+          "68aacdbf1daaf24f67ba3f0b",
+          "68aacdbf1daaf24f67ba3f16",
+          "68aacdbf1daaf24f67ba3f17",
+          "68aacdbf1daaf24f67ba3f19",
+          "68aacdbf1daaf24f67ba3f1a",
+          "68aacdbf1daaf24f67ba3f21"
+        ]
+      },
+      "driver_name": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "report_week": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-43",
+          "2025-44",
+          "2025-46",
+          "2025-47",
+          "2025-48",
+          "2025-49",
+          "2025-50"
+        ]
+      },
+      "total_deliveries": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "weekly_dsc_count": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "dsc_dpmo": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "status_band": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "AMBER",
+          "GREEN",
+          "RED"
+        ]
+      },
+      "delivered_last_4_weeks": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "dsc_counts_last_4_weeks": {
+        "type": "object",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "dpmo_last_4_weeks": {
+        "type": "object",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "reason_unattended_no_photo_count": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "reason_delivery_preferences_not_followed_count": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "reason_household_member_count": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "reason_reception_count": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "reason_neighbour_count": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "reason_gt2m_count": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "reason_no_photo_count": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "reason_invalid_photo_count": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "reason_simul_group_count": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "reason_unsafe_location_count": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "reason_multiple_concessions_count": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "total_concession_shipments": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_from_file_name": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-11-27T13:00:50.276000",
+          "2025-11-27T13:00:50.277000",
+          "2025-11-27T13:00:52.735000",
+          "2025-12-11T19:54:21.877000",
+          "2025-12-11T20:09:12.440000",
+          "2025-12-11T20:09:12.441000",
+          "2025-12-11T20:09:12.842000",
+          "2025-12-11T20:09:12.843000",
+          "2025-12-19T19:38:14.085000",
+          "2025-12-19T19:38:14.086000"
+        ]
+      },
+      "updated_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "is_sample": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      }
+    }
+  },
+  "DriverDWCPerformance": {
+    "record_count": 502,
+    "fields": {
+      "report_week": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "report_type": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 0.926,
+        "enum_candidates": [
+          "daily",
+          "weekly"
+        ]
+      },
+      "report_date": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 0.926,
+        "enum_candidates": [
+          "2025-11-04",
+          "2025-11-23",
+          "2025-11-24",
+          "2025-11-25",
+          "2025-11-26",
+          "2025-11-27",
+          "2025-12-04",
+          "2025-12-05",
+          "2025-12-09"
+        ]
+      },
+      "driver_id": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "68aacdbf1daaf24f67ba3efd",
+          "68aacdbf1daaf24f67ba3f01",
+          "68aacdbf1daaf24f67ba3f02",
+          "68aacdbf1daaf24f67ba3f06",
+          "68aacdbf1daaf24f67ba3f08",
+          "68aacdbf1daaf24f67ba3f09",
+          "68aacdbf1daaf24f67ba3f0a",
+          "68aacdbf1daaf24f67ba3f0b",
+          "68aacdbf1daaf24f67ba3f16",
+          "68aacdbf1daaf24f67ba3f17",
+          "68aacdbf1daaf24f67ba3f19",
+          "68aacdbf1daaf24f67ba3f1a",
+          "68aacdbf1daaf24f67ba3f21"
+        ]
+      },
+      "driver_name": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "transporter_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "dwc_score": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "deliveries": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "failed_attempts": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "failed_attempts_correct_workflow": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "total_attempts": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "workflow_misses": {
+        "type": "object",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "raw_html_report_url": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "updated_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "is_sample": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      }
+    }
+  },
+  "DriverMapping": {
+    "record_count": 71,
+    "fields": {
+      "transporter_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "driver_name": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "driver_id": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "68aacdbf1daaf24f67ba3efd",
+          "68aacdbf1daaf24f67ba3f01",
+          "68aacdbf1daaf24f67ba3f02",
+          "68aacdbf1daaf24f67ba3f04",
+          "68aacdbf1daaf24f67ba3f06",
+          "68aacdbf1daaf24f67ba3f08",
+          "68aacdbf1daaf24f67ba3f09",
+          "68aacdbf1daaf24f67ba3f0a",
+          "68aacdbf1daaf24f67ba3f0b",
+          "68aacdbf1daaf24f67ba3f15",
+          "68aacdbf1daaf24f67ba3f16",
+          "68aacdbf1daaf24f67ba3f17",
+          "68aacdbf1daaf24f67ba3f19",
+          "68aacdbf1daaf24f67ba3f1a",
+          "68aacdbf1daaf24f67ba3f21"
+        ]
+      },
+      "source": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "last_seen_week": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-42",
+          "2025-43",
+          "2025-44",
+          "2025-45",
+          "2025-47",
+          "2025-48",
+          "2025-49",
+          "2025-51"
+        ]
+      },
+      "is_active": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "notes": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "updated_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "is_sample": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      }
+    }
+  },
+  "DriverRota": {
+    "record_count": 13,
+    "fields": {
+      "driver_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "68aacdbf1daaf24f67ba3efc",
+          "68aacdbf1daaf24f67ba3efd",
+          "68aacdbf1daaf24f67ba3f07",
+          "68aacdbf1daaf24f67ba3f0a",
+          "68aacdbf1daaf24f67ba3f0b",
+          "68aacdbf1daaf24f67ba3f11",
+          "68aacdbf1daaf24f67ba3f12",
+          "68aacdbf1daaf24f67ba3f18",
+          "68aacdbf1daaf24f67ba3f1e",
+          "68aacdbf1daaf24f67ba3f1f",
+          "68aacdbf1daaf24f67ba3f21",
+          "68acbd73d15d8257c08b1004",
+          "68b74dd1e722f8b37183b941"
+        ]
+      },
+      "week_start_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "product": {
+        "type": "number",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "schedule": {
+        "type": "object",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "68d680be112283b586c773ed",
+          "68d680be25cba12629ee96ad",
+          "68d680be56a569c97334622f",
+          "68d680be56a569c973346233",
+          "68d680be947413c932723417",
+          "68d680be9737c47e7d0ddaa6",
+          "68d680bebfd7638a13431780",
+          "68d680bec4b6da3fdba7c948",
+          "68d680bec703326ef7d3cf80",
+          "68d680bece64ae8cfa455e7c",
+          "68d680bed47148b24b0f02b3",
+          "68d680bee86da4fabb315237",
+          "68d680beff75de24d98fbcde"
+        ]
+      },
+      "created_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-09-26T12:02:06.288000",
+          "2025-09-26T12:02:06.290000",
+          "2025-09-26T12:02:06.291000",
+          "2025-09-26T12:02:06.296000",
+          "2025-09-26T12:02:06.302000",
+          "2025-09-26T12:02:06.304000",
+          "2025-09-26T12:02:06.313000",
+          "2025-09-26T12:02:06.334000",
+          "2025-09-26T12:02:06.340000",
+          "2025-09-26T12:02:06.361000",
+          "2025-09-26T12:02:06.373000",
+          "2025-09-26T12:02:06.660000"
+        ]
+      },
+      "updated_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-09-26T12:02:06.288000",
+          "2025-09-26T12:02:06.290000",
+          "2025-09-26T12:02:06.291000",
+          "2025-09-26T12:02:06.296000",
+          "2025-09-26T12:02:06.302000",
+          "2025-09-26T12:02:06.304000",
+          "2025-09-26T12:02:06.313000",
+          "2025-09-26T12:02:06.334000",
+          "2025-09-26T12:02:06.340000",
+          "2025-09-26T12:02:06.361000",
+          "2025-09-26T12:02:06.373000",
+          "2025-09-26T12:02:06.660000"
+        ]
+      },
+      "created_by_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "is_sample": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      }
+    }
+  },
+  "Location": {
+    "record_count": 1,
+    "fields": {
+      "name": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "display_name": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "image_url": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "updated_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "is_sample": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      }
+    }
+  },
+  "MOTReminderSettings": {
+    "record_count": 1,
+    "fields": {
+      "is_active": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "reminder_emails": {
+        "type": "array",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "sms_numbers": {
+        "type": "array",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "reminder_thresholds": {
+        "type": "array",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "reminder_frequency": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "reminder_days": {
+        "type": "array",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "reminder_time": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "notifications_enabled": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "notification_time": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "updated_at": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "updated_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "is_sample": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      }
+    }
+  },
+  "MaintenancePrediction": {
+    "record_count": 127,
+    "fields": {
+      "vehicle_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "vehicle_registration": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "prediction_type": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "battery",
+          "brakes",
+          "general",
+          "mot",
+          "service",
+          "tyres"
+        ]
+      },
+      "confidence": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "predicted_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "reasoning": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "recommended_actions": {
+        "type": "array",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "estimated_cost": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "priority": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "high",
+          "low",
+          "medium"
+        ]
+      },
+      "status": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "task_created": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "task_id": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "updated_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "is_sample": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      }
+    }
+  },
+  "MaintenanceTask": {
+    "record_count": 6,
+    "fields": {
+      "vehicle_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "68ae4921df26c67bf92d869d",
+          "68ae4921df26c67bf92d86ae",
+          "68ae4921df26c67bf92d86b0",
+          "68ae4921df26c67bf92d86b1",
+          "68ae4921df26c67bf92d86b2",
+          "68ae4921df26c67bf92d86b4"
+        ]
+      },
+      "vehicle_registration": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "LD71ADU",
+          "LD71AEU",
+          "LD71DTN",
+          "LD71DVA",
+          "LF21FTW",
+          "LG71OJA"
+        ]
+      },
+      "task_type": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "title": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "MOT Due - LD71ADU",
+          "MOT Due - LD71AEU",
+          "MOT Due - LD71DTN",
+          "MOT Due - LD71DVA",
+          "MOT Due - LF21FTW",
+          "MOT Due - LG71OJA"
+        ]
+      },
+      "description": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "status": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "overdue",
+          "scheduled"
+        ]
+      },
+      "priority": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "high",
+          "medium",
+          "urgent"
+        ]
+      },
+      "due_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-11-25",
+          "2025-12-17",
+          "2025-12-30"
+        ]
+      },
+      "completed_date": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "estimated_cost": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "actual_cost": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "assigned_to": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "source": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "mileage_at_creation": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "next_due_mileage": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "notification_sent": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "reminder_days_before": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "692ee2ed8ed836faa95b62c5",
+          "692ee2ee35ffe362438b497d",
+          "692ee2ee7470966d96e1d748",
+          "692ee2eef6a9de147c3cec60",
+          "692ee2ef9efecba63cf22966",
+          "692ee2efdc4fbd52e5b174fd"
+        ]
+      },
+      "created_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-12-02T13:00:29.823000",
+          "2025-12-02T13:00:30.280000",
+          "2025-12-02T13:00:30.535000",
+          "2025-12-02T13:00:30.811000",
+          "2025-12-02T13:00:31.083000",
+          "2025-12-02T13:00:31.426000"
+        ]
+      },
+      "updated_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-12-02T13:00:29.823000",
+          "2025-12-02T13:00:30.280000",
+          "2025-12-02T13:00:30.811000",
+          "2025-12-02T13:00:31.083000",
+          "2025-12-02T13:25:49.517000",
+          "2025-12-02T13:25:49.787000"
+        ]
+      },
+      "created_by_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "is_sample": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      }
+    }
+  },
+  "Payment": {
+    "record_count": 604,
+    "fields": {
+      "driver_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "location_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "week_start_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-06-15",
+          "2025-07-20",
+          "2025-07-27",
+          "2025-08-03",
+          "2025-08-10",
+          "2025-08-17",
+          "2025-08-31",
+          "2025-09-14",
+          "2025-11-23"
+        ]
+      },
+      "product_amount": {
+        "type": [
+          "integer",
+          "number"
+        ],
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "income_amount": {
+        "type": [
+          "integer",
+          "number"
+        ],
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "income_description": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 0.985
+      },
+      "deductions_amount": {
+        "type": [
+          "integer",
+          "number"
+        ],
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "deductions_description": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 0.985
+      },
+      "is_active": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "line_items": {
+        "type": "array",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "updated_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "68aa3c9df1a50b0ecd675715",
+          "anonymous"
+        ]
+      },
+      "created_by": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "anonymous",
+          "mustafa.gazi@metlogistics.co.uk"
+        ]
+      },
+      "is_sample": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      }
+    }
+  },
+  "PerformanceTargets": {
+    "record_count": 10,
+    "fields": {
+      "metric_name": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "CC",
+          "CDF DPMO",
+          "CE DPMO",
+          "DCR",
+          "DNR DPMO",
+          "DSC DPMO",
+          "DWC",
+          "LoR DPMO",
+          "POD",
+          "Pickup Success"
+        ]
+      },
+      "target": {
+        "type": [
+          "integer",
+          "number"
+        ],
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "minimum": {
+        "type": [
+          "integer",
+          "number"
+        ],
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "weight": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "lower_is_better": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "is_active": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "68dd72780ddd4e132980afa7",
+          "68dd72782d9ed148d067f982",
+          "68dd72787fe5b0b12238a2f9",
+          "68dd72788f2568f565cf325d",
+          "68dd7278ef3b6a3de8249708",
+          "68dd7278f6abd2d3bd5ed1cd",
+          "68ddb889cd2410f1d721e30e",
+          "692ac7956f063f5ff93d326f",
+          "692ac7956f063f5ff93d3270",
+          "692ac7956f063f5ff93d3273"
+        ]
+      },
+      "created_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-10-01T18:27:04.340000",
+          "2025-10-01T18:27:04.351000",
+          "2025-10-01T18:27:04.375000",
+          "2025-10-01T18:27:04.385000",
+          "2025-10-01T18:27:04.763000",
+          "2025-10-01T18:27:04.771000",
+          "2025-10-01T23:26:01.468000",
+          "2025-11-29T10:14:45.779000"
+        ]
+      },
+      "updated_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-10-01T23:23:18.956000",
+          "2025-11-29T10:14:45.779000",
+          "2025-11-29T10:19:46.333000",
+          "2025-11-29T10:20:21.029000",
+          "2025-11-29T10:20:28.881000",
+          "2025-11-29T10:21:04.300000",
+          "2025-11-29T10:21:13.537000",
+          "2025-11-29T10:21:21.296000",
+          "2025-11-29T10:21:50.266000",
+          "2025-12-07T22:05:12.091000"
+        ]
+      },
+      "created_by_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "68aa3c9df1a50b0ecd675715",
+          "anonymous"
+        ]
+      },
+      "created_by": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "anonymous",
+          "mustafa.gazi@metlogistics.co.uk"
+        ]
+      },
+      "is_sample": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      }
+    }
+  },
+  "RampDownData": {
+    "record_count": 122,
+    "fields": {
+      "transporter_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "country": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "dsp": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "ds": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "delivered": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "dispatched": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "dcr": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "dnr_count": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "dnr_dpmo": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "total_concession_cost": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "dnr_cost_per_shipment": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "dsc_dpmo": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "pod": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "cc": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "cdf_dpmo": {
+        "type": "number",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "upload_batch_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "1767741472992",
+          "1767741477774"
+        ]
+      },
+      "id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "updated_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "is_sample": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      }
+    }
+  },
+  "TrafficViolation": {
+    "record_count": 20,
+    "fields": {
+      "pcn_number": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "fine_reference": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "vehicle_registration": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "contravention_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-10-15",
+          "2025-10-17",
+          "2025-10-20",
+          "2025-10-22",
+          "2025-10-23",
+          "2025-10-24",
+          "2025-10-25",
+          "2025-10-27",
+          "2025-10-28",
+          "2025-10-31"
+        ]
+      },
+      "contravention_time": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "invoice_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-10-15",
+          "2025-10-17",
+          "2025-10-20",
+          "2025-10-22",
+          "2025-10-23",
+          "2025-10-24",
+          "2025-10-25",
+          "2025-10-27",
+          "2025-10-28",
+          "2025-10-31"
+        ]
+      },
+      "issuing_authority": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "location": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "violation_type": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "contravention_details": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "fine_amount": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "fee_amount": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "currency": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "source_type": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "month": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "upload_batch_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "source_file_uri": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "driver_id": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "driver_name": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "status": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "updated_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "is_sample": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      }
+    }
+  },
+  "TrainingTracker": {
+    "record_count": 517,
+    "fields": {
+      "week": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "driver_name": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "completion_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "course_type": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "Ride Along",
+          "Safety Training"
+        ]
+      },
+      "location": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "notes": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "Completed",
+          "Completed all modules successfully"
+        ]
+      },
+      "id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-09-02T18:29:06.369000",
+          "2025-09-02T18:29:06.370000",
+          "2025-09-02T18:57:43.342000",
+          "2025-09-02T18:57:43.343000",
+          "2025-09-02T18:57:43.344000",
+          "2025-09-02T18:57:43.345000",
+          "2025-09-02T18:57:43.346000"
+        ]
+      },
+      "updated_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-09-02T18:29:06.369000",
+          "2025-09-02T18:29:06.370000",
+          "2025-09-02T18:57:43.342000",
+          "2025-09-02T18:57:43.343000",
+          "2025-09-02T18:57:43.344000",
+          "2025-09-02T18:57:43.345000",
+          "2025-09-02T18:57:43.346000"
+        ]
+      },
+      "created_by_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "is_sample": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      }
+    }
+  },
+  "Vehicle": {
+    "record_count": 34,
+    "fields": {
+      "registration": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "make": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "BMW",
+          "FORD",
+          "NISSAN",
+          "PEUGEOT"
+        ]
+      },
+      "model": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "118",
+          "BOXER",
+          "EXPERT PROFESSIONAL L2 BLUEHDI",
+          "PRIMASTAR TEKNA DCI",
+          "TRANSIT 350 TREND ECOBLUE",
+          "TRANSIT CUSTOM 320 SPRT EBLU A"
+        ]
+      },
+      "year": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "mot_expiry": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "mot_status": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "expired",
+          "unknown",
+          "valid"
+        ]
+      },
+      "driver_assigned": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "assigned_driver_id": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "last_updated": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "vin": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "fuel_type": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "Diesel",
+          "Petrol"
+        ]
+      },
+      "id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-08-26T23:54:09.637000",
+          "2025-08-26T23:54:09.638000",
+          "2025-08-27T10:17:16.769000",
+          "2025-08-27T10:17:39.705000",
+          "2025-11-25T10:54:05.723000",
+          "2025-11-26T16:33:43.975000",
+          "2025-11-26T16:34:04.024000",
+          "2025-12-28T19:39:35.662000",
+          "2025-12-28T19:39:38.704000",
+          "2026-01-26T09:05:23.224000"
+        ]
+      },
+      "updated_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "68aa3c9df1a50b0ecd675715",
+          "anonymous"
+        ]
+      },
+      "created_by": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "anonymous",
+          "mustafa.gazi@metlogistics.co.uk"
+        ]
+      },
+      "is_sample": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      }
+    }
+  },
+  "VehicleAssignmentHistory": {
+    "record_count": 376,
+    "fields": {
+      "vehicle_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "vehicle_registration": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "driver_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "driver_name": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "action_type": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "assigned",
+          "unassigned"
+        ]
+      },
+      "assigned_at": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "assigned_by": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "updated_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "68aa3c9df1a50b0ecd675715",
+          "anonymous"
+        ]
+      },
+      "created_by": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "anonymous",
+          "mustafa.gazi@metlogistics.co.uk"
+        ]
+      },
+      "is_sample": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      }
+    }
+  },
+  "WeeklyPerformanceData": {
+    "record_count": 408,
+    "fields": {
+      "week": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "2025-37",
+          "2025-W38",
+          "2025-W39",
+          "2025-W40",
+          "2025-W41",
+          "2025-W42",
+          "2025-W43",
+          "2025-W45",
+          "2025-W46",
+          "2025-W47",
+          "2025-W48"
+        ]
+      },
+      "transporter_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "transporter_id_raw": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "driver_name": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "csv_driver_name": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "csv_transporter_id": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "match_method": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "exact",
+          "mapping",
+          "unknown",
+          "variant"
+        ]
+      },
+      "match_debug": {
+        "type": "object",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "id_conflict": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "delivered": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "dcr": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "dnr_dpmo": {
+        "type": "number",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "lor_dpmo": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "pod": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "cc": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "ce_dpmo": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "cdf": {
+        "type": "number",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "cdf_raw": {
+        "type": "string",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "cdf_imputed": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "points": {
+        "type": "object",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "total_score": {
+        "type": "number",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "status": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0,
+        "enum_candidates": [
+          "Fair",
+          "Fantastic",
+          "Fantastic_Plus",
+          "Good",
+          "Great",
+          "Poor"
+        ]
+      },
+      "raw_data": {
+        "type": "object",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "note": {
+        "type": "null",
+        "nullable": true,
+        "coverage": 1.0
+      },
+      "id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "updated_date": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by_id": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "created_by": {
+        "type": "string",
+        "nullable": false,
+        "coverage": 1.0
+      },
+      "is_sample": {
+        "type": "boolean",
+        "nullable": false,
+        "coverage": 1.0
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+node_modules/
+.pgdata/
+*.log
+.server.log
+.shot-*.png
+backend/.env
+backend/uploads/
+.DS_Store

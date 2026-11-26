@@ -1,0 +1,7 @@
+node_modules
+.pgdata
+*.log
+.shot-*.png
+.git
+backend/node_modules
+backend/.env

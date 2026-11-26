@@ -1,0 +1,33 @@
+[
+  {
+    "is_active": true,
+    "reminder_emails": [
+      "mustafa.gazi@metlogistics.co.uk"
+    ],
+    "sms_numbers": [
+      "+4407718162942"
+    ],
+    "reminder_thresholds": [
+      90.0,
+      60.0,
+      30.0,
+      14.0,
+      7.0,
+      1.0
+    ],
+    "reminder_frequency": "daily",
+    "reminder_days": [
+      1.0
+    ],
+    "reminder_time": "20:22",
+    "notifications_enabled": true,
+    "notification_time": null,
+    "updated_at": null,
+    "id": "68ba0a2bf65746cdf072368f",
+    "created_date": "2025-09-04T21:52:43.116000",
+    "updated_date": "2025-10-08T19:20:20.038000",
+    "created_by_id": "68aa3c9df1a50b0ecd675715",
+    "created_by": "mustafa.gazi@metlogistics.co.uk",
+    "is_sample": false
+  }
+]

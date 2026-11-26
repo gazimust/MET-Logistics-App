@@ -1,0 +1,943 @@
+"Transporter ID","Type","Group","Shipment Reason","Total"
+"A2SPXVMJAK8KBK","Delivery Misses - DNR Risk","Contact Miss","Safe Location",11
+"A2SPXVMJAK8KBK","Delivery Misses - DNR Risk","Contact Miss","Doorstep",16
+"A2SPXVMJAK8KBK","Delivery Misses - DNR Risk","Photo Defect","Household Member",24
+"A2SPXVMJAK8KBK","Delivery Misses - DNR Risk","Photo Defect","Safe Location",3
+"A2SPXVMJAK8KBK","Delivery Misses - DNR Risk","Photo Defect","Doorstep",2
+"A2SPXVMJAK8KBK","Delivery Misses - DNR Risk","PHR - Not Delivered To Customer Safe Place","Safe Location",1
+"A2SPXVMJAK8KBK","Delivery Misses - DNR Risk","PHR - Not Delivered To Customer Safe Place","Doorstep",1
+"A2SPXVMJAK8KBK","Compliant","Compliant","Safe Location",47
+"A2SPXVMJAK8KBK","Compliant","Compliant","Doorstep",64
+"A2SPXVMJAK8KBK","Compliant","Compliant","Mail Slot",39
+"A2SPXVMJAK8KBK","Compliant","Compliant","Customer Unavailable",2
+"A2SPXVMJAK8KBK","Compliant","Compliant","Receptionist",10
+"A2SPXVMJAK8KBK","Compliant","Compliant","Household Member",411
+"A2SPXVMJAK8KBK","Compliant","Compliant","Inaccessible Delivery Location",7
+"A2SPXVMJAK8KBK","Compliant","Compliant","Bad Weather",1
+"A2SPXVMJAK8KBK","Compliant","Compliant","Business Closed",4
+"A2SPXVMJAK8KBK","Compliant","Compliant","Behind Wheelie Bin",4
+"A2SPXVMJAK8KBK","Compliant","Compliant","Address Not Found",2
+"A2SPXVMJAK8KBK","Compliant","Compliant","Otp Not Available",5
+"A2SPXVMJAK8KBK","Compliant","Compliant","Store",36
+"A2SPXVMJAK8KBK","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",16
+"A2SPXVMJAK8KBK","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",18
+"A2SPXVMJAK8KBK","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Behind Wheelie Bin",2
+"A2SPXVMJAK8KBK","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Receptionist",5
+"A2SPXVMJAK8KBK","Failed Attempts Misses","Contact Miss","Address Not Found",1
+"A2SPXVMJAK8KBK","Failed Attempts Misses","Contact Miss","Inaccessible Delivery Location",1
+"A3EKC4SQ5UK7ZU","Compliant","Compliant","Receptionist",132
+"A3EKC4SQ5UK7ZU","Compliant","Compliant","Safe Location",29
+"A3EKC4SQ5UK7ZU","Compliant","Compliant","Object Missing",20
+"A3EKC4SQ5UK7ZU","Compliant","Compliant","Store",6
+"A3EKC4SQ5UK7ZU","Compliant","Compliant","Doorstep",22
+"A3EKC4SQ5UK7ZU","Compliant","Compliant","Mail Room Clerk",17
+"A3EKC4SQ5UK7ZU","Compliant","Compliant","Mail Slot",47
+"A3EKC4SQ5UK7ZU","Compliant","Compliant","Household Member",276
+"A3EKC4SQ5UK7ZU","Compliant","Compliant","Inaccessible Delivery Location",5
+"A3EKC4SQ5UK7ZU","Compliant","Compliant","Shed",1
+"A3EKC4SQ5UK7ZU","Compliant","Compliant","Garden",1
+"A3EKC4SQ5UK7ZU","Compliant","Compliant","Behind Wheelie Bin",1
+"A3EKC4SQ5UK7ZU","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",23
+"A3EKC4SQ5UK7ZU","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Mail Room Clerk",6
+"A3EKC4SQ5UK7ZU","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Receptionist",19
+"A3EKC4SQ5UK7ZU","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",12
+"A3EKC4SQ5UK7ZU","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Shed",2
+"A3EKC4SQ5UK7ZU","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Garden",1
+"A3EKC4SQ5UK7ZU","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Behind Wheelie Bin",1
+"A3EKC4SQ5UK7ZU","Delivery Misses - DNR Risk","Contact Miss","Doorstep",41
+"A3EKC4SQ5UK7ZU","Delivery Misses - DNR Risk","Contact Miss","Mail Room Clerk",25
+"A3EKC4SQ5UK7ZU","Delivery Misses - DNR Risk","Contact Miss","Safe Location",43
+"A3EKC4SQ5UK7ZU","Delivery Misses - DNR Risk","Contact Miss","Neighbor",1
+"A3EKC4SQ5UK7ZU","Delivery Misses - DNR Risk","Contact Miss","Behind Wheelie Bin",5
+"A3EKC4SQ5UK7ZU","Delivery Misses - DNR Risk","Contact Miss","Rear Door",1
+"A3EKC4SQ5UK7ZU","Delivery Misses - DNR Risk","Contact Miss","Customer",2
+"A3EKC4SQ5UK7ZU","Delivery Misses - DNR Risk","Photo Defect","Doorstep",3
+"A3EKC4SQ5UK7ZU","Delivery Misses - DNR Risk","Photo Defect","Household Member",6
+"A3EKC4SQ5UK7ZU","Delivery Misses - DNR Risk","Photo Defect","Mail Room Clerk",6
+"A3EKC4SQ5UK7ZU","Delivery Misses - DNR Risk","Photo Defect","Receptionist",2
+"A3EKC4SQ5UK7ZU","Failed Attempts Misses","Contact Miss","Inaccessible Delivery Location",2
+"A22GWG5K3Z1ADC","Delivery Misses - DNR Risk","Photo Defect","Household Member",8
+"A22GWG5K3Z1ADC","Delivery Misses - DNR Risk","Photo Defect","Receptionist",47
+"A22GWG5K3Z1ADC","Delivery Misses - DNR Risk","Photo Defect","Safe Location",1
+"A22GWG5K3Z1ADC","Delivery Misses - DNR Risk","Contact Miss","Doorstep",60
+"A22GWG5K3Z1ADC","Delivery Misses - DNR Risk","Contact Miss","Safe Location",19
+"A22GWG5K3Z1ADC","Compliant","Compliant","Mail Slot",62
+"A22GWG5K3Z1ADC","Compliant","Compliant","Business Closed",3
+"A22GWG5K3Z1ADC","Compliant","Compliant","Safe Location",99
+"A22GWG5K3Z1ADC","Compliant","Compliant","Receptionist",171
+"A22GWG5K3Z1ADC","Compliant","Compliant","Household Member",242
+"A22GWG5K3Z1ADC","Compliant","Compliant","Doorstep",96
+"A22GWG5K3Z1ADC","Compliant","Compliant","Behind Wheelie Bin",2
+"A22GWG5K3Z1ADC","Compliant","Compliant","Shed",4
+"A22GWG5K3Z1ADC","Compliant","Compliant","Inaccessible Delivery Location",5
+"A22GWG5K3Z1ADC","Compliant","Compliant","Address Not Found",1
+"A22GWG5K3Z1ADC","Compliant","Compliant","Everywhere Locker",6
+"A22GWG5K3Z1ADC","Compliant","Compliant","Customer Unavailable",3
+"A22GWG5K3Z1ADC","Compliant","Compliant","Neighbor",2
+"A22GWG5K3Z1ADC","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Receptionist",62
+"A22GWG5K3Z1ADC","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",41
+"A22GWG5K3Z1ADC","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",29
+"A22GWG5K3Z1ADC","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Shed",1
+"A22GWG5K3Z1ADC","Failed Attempts Misses","Contact Miss","Customer Unavailable",1
+"A3SZGPC8GLXVLP","Compliant","Compliant","Doorstep",97
+"A3SZGPC8GLXVLP","Compliant","Compliant","Shed",5
+"A3SZGPC8GLXVLP","Compliant","Compliant","Safe Location",38
+"A3SZGPC8GLXVLP","Compliant","Compliant","Neighbor",31
+"A3SZGPC8GLXVLP","Compliant","Compliant","Mail Slot",129
+"A3SZGPC8GLXVLP","Compliant","Compliant","Behind Wheelie Bin",18
+"A3SZGPC8GLXVLP","Compliant","Compliant","Receptionist",30
+"A3SZGPC8GLXVLP","Compliant","Compliant","Household Member",436
+"A3SZGPC8GLXVLP","Compliant","Compliant","Mail Room Clerk",1
+"A3SZGPC8GLXVLP","Compliant","Compliant","Inaccessible Delivery Location",1
+"A3SZGPC8GLXVLP","Compliant","Compliant","Rear Door",1
+"A3SZGPC8GLXVLP","Delivery Misses - DNR Risk","Contact Miss","Doorstep",15
+"A3SZGPC8GLXVLP","Delivery Misses - DNR Risk","Contact Miss","Behind Wheelie Bin",3
+"A3SZGPC8GLXVLP","Delivery Misses - DNR Risk","Contact Miss","Neighbor",4
+"A3SZGPC8GLXVLP","Delivery Misses - DNR Risk","Contact Miss","Safe Location",3
+"A3SZGPC8GLXVLP","Delivery Misses - DNR Risk","Contact Miss","Shed",3
+"A3SZGPC8GLXVLP","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",8
+"A3SZGPC8GLXVLP","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",5
+"A3SZGPC8GLXVLP","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Behind Wheelie Bin",4
+"A19ID1D5R71VDW","Delivery Misses - DNR Risk","Contact Miss","Neighbor",2
+"A19ID1D5R71VDW","Delivery Misses - DNR Risk","Contact Miss","Doorstep",81
+"A19ID1D5R71VDW","Delivery Misses - DNR Risk","Contact Miss","Rear Door",1
+"A19ID1D5R71VDW","Delivery Misses - DNR Risk","Contact Miss","Behind Wheelie Bin",11
+"A19ID1D5R71VDW","Delivery Misses - DNR Risk","Contact Miss","Shed",6
+"A19ID1D5R71VDW","Delivery Misses - DNR Risk","Contact Miss","Safe Location",3
+"A19ID1D5R71VDW","Delivery Misses - DNR Risk","Contact Miss","Garden",1
+"A19ID1D5R71VDW","Delivery Misses - DNR Risk","Photo Defect","Household Member",5
+"A19ID1D5R71VDW","Compliant","Compliant","Mail Slot",69
+"A19ID1D5R71VDW","Compliant","Compliant","Business Closed",3
+"A19ID1D5R71VDW","Compliant","Compliant","Household Member",296
+"A19ID1D5R71VDW","Compliant","Compliant","Customer",1
+"A19ID1D5R71VDW","Compliant","Compliant","Doorstep",39
+"A19ID1D5R71VDW","Compliant","Compliant","Customer Unavailable",9
+"A19ID1D5R71VDW","Compliant","Compliant","Neighbor",4
+"A19ID1D5R71VDW","Compliant","Compliant","Behind Wheelie Bin",2
+"A19ID1D5R71VDW","Compliant","Compliant","Shed",3
+"A19ID1D5R71VDW","Compliant","Compliant","Object Missing",8
+"A19ID1D5R71VDW","Compliant","Compliant","Store",34
+"A19ID1D5R71VDW","Compliant","Compliant","Safe Location",2
+"A19ID1D5R71VDW","Compliant","Compliant","Otp Not Available",1
+"A19ID1D5R71VDW","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Behind Wheelie Bin",2
+"A19ID1D5R71VDW","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",3
+"A19ID1D5R71VDW","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",31
+"A19ID1D5R71VDW","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Shed",5
+"A19ID1D5R71VDW","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Rear Door",1
+"A19ID1D5R71VDW","Failed Attempts Misses","Attempted Outside Business Hours","Business Closed",4
+"A19ID1D5R71VDW","Failed Attempts Misses","Contact Miss","Customer Unavailable",2
+"ABTPFP247J070","Delivery Misses - DNR Risk","Photo Defect","Safe Location",2
+"ABTPFP247J070","Delivery Misses - DNR Risk","Photo Defect","Receptionist",16
+"ABTPFP247J070","Delivery Misses - DNR Risk","Photo Defect","Doorstep",60
+"ABTPFP247J070","Delivery Misses - DNR Risk","Contact Miss","Doorstep",33
+"ABTPFP247J070","Delivery Misses - DNR Risk","Contact Miss","Safe Location",13
+"ABTPFP247J070","Delivery Misses - DNR Risk","Contact Miss","Shed",2
+"ABTPFP247J070","Delivery Misses - DNR Risk","Contact Miss","Customer",1
+"ABTPFP247J070","Delivery Misses - DNR Risk","Contact Miss","Neighbor",3
+"ABTPFP247J070","Delivery Misses - DNR Risk","PHR - Not Delivered To Customer Safe Place","Doorstep",1
+"ABTPFP247J070","Compliant","Compliant","Inaccessible Delivery Location",2
+"ABTPFP247J070","Compliant","Compliant","Receptionist",53
+"ABTPFP247J070","Compliant","Compliant","Store",12
+"ABTPFP247J070","Compliant","Compliant","Neighbor",10
+"ABTPFP247J070","Compliant","Compliant","Household Member",37
+"ABTPFP247J070","Compliant","Compliant","Mail Slot",55
+"ABTPFP247J070","Compliant","Compliant","Doorstep",206
+"ABTPFP247J070","Compliant","Compliant","Safe Location",32
+"ABTPFP247J070","Compliant","Compliant","Customer Unavailable",6
+"ABTPFP247J070","Compliant","Compliant","Object Missing",3
+"ABTPFP247J070","Compliant","Compliant","Behind Wheelie Bin",4
+"ABTPFP247J070","Compliant","Compliant","Rear Door",1
+"ABTPFP247J070","Compliant","Compliant","Shed",1
+"ABTPFP247J070","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",35
+"ABTPFP247J070","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",3
+"ABTPFP247J070","Failed Attempts Misses","Contact Miss","Inaccessible Delivery Location",1
+"A325Y4O0CAMF42","Delivery Misses - DNR Risk","Photo Defect","Receptionist",12
+"A325Y4O0CAMF42","Delivery Misses - DNR Risk","Photo Defect","Doorstep",8
+"A325Y4O0CAMF42","Delivery Misses - DNR Risk","Photo Defect","Shed",1
+"A325Y4O0CAMF42","Delivery Misses - DNR Risk","Photo Defect","Household Member",4
+"A325Y4O0CAMF42","Delivery Misses - DNR Risk","Photo Defect","Mail Room Clerk",2
+"A325Y4O0CAMF42","Delivery Misses - DNR Risk","Photo Defect","Safe Location",8
+"A325Y4O0CAMF42","Delivery Misses - DNR Risk","Contact Miss","Safe Location",14
+"A325Y4O0CAMF42","Delivery Misses - DNR Risk","Contact Miss","Shed",1
+"A325Y4O0CAMF42","Delivery Misses - DNR Risk","Contact Miss","Doorstep",19
+"A325Y4O0CAMF42","Delivery Misses - DNR Risk","Contact Miss","Garden",3
+"A325Y4O0CAMF42","Delivery Misses - DNR Risk","Contact Miss","Greenhouse",1
+"A325Y4O0CAMF42","Delivery Misses - DNR Risk","No Photo","Safe Location",2
+"A325Y4O0CAMF42","Delivery Misses - DNR Risk","PHR - Not Delivered To Customer Safe Place","Doorstep",1
+"A325Y4O0CAMF42","Compliant","Compliant","Bad Weather",2
+"A325Y4O0CAMF42","Compliant","Compliant","Mail Slot",47
+"A325Y4O0CAMF42","Compliant","Compliant","Neighbor",13
+"A325Y4O0CAMF42","Compliant","Compliant","Locker",33
+"A325Y4O0CAMF42","Compliant","Compliant","Customer Unavailable",1
+"A325Y4O0CAMF42","Compliant","Compliant","Shed",3
+"A325Y4O0CAMF42","Compliant","Compliant","Garage",1
+"A325Y4O0CAMF42","Compliant","Compliant","Safe Location",28
+"A325Y4O0CAMF42","Compliant","Compliant","Doorstep",45
+"A325Y4O0CAMF42","Compliant","Compliant","Locker Issue",1
+"A325Y4O0CAMF42","Compliant","Compliant","Receptionist",90
+"A325Y4O0CAMF42","Compliant","Compliant","Household Member",102
+"A325Y4O0CAMF42","Compliant","Compliant","No Locker Available",1
+"A325Y4O0CAMF42","Compliant","Compliant","Behind Wheelie Bin",2
+"A325Y4O0CAMF42","Compliant","Compliant","Everywhere Locker",8
+"A325Y4O0CAMF42","Compliant","Compliant","Store",3
+"A325Y4O0CAMF42","Compliant","Compliant","Mail Room Clerk",9
+"A325Y4O0CAMF42","Compliant","Compliant","Object Missing",2
+"A325Y4O0CAMF42","Compliant","Compliant","Rear Door",2
+"A325Y4O0CAMF42","Compliant","Compliant","Garden",1
+"A325Y4O0CAMF42","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",5
+"A325Y4O0CAMF42","Failed Attempts Misses","Contact Miss","Inaccessible Delivery Location",3
+"A33U0NKYKKOPNV","Delivery Misses - DNR Risk","Contact Miss","Safe Location",16
+"A33U0NKYKKOPNV","Delivery Misses - DNR Risk","Contact Miss","Garden",2
+"A33U0NKYKKOPNV","Delivery Misses - DNR Risk","Contact Miss","Doorstep",41
+"A33U0NKYKKOPNV","Delivery Misses - DNR Risk","Contact Miss","Behind Wheelie Bin",3
+"A33U0NKYKKOPNV","Delivery Misses - DNR Risk","Contact Miss","Mail Room Clerk",32
+"A33U0NKYKKOPNV","Delivery Misses - DNR Risk","Contact Miss","Shed",2
+"A33U0NKYKKOPNV","Delivery Misses - DNR Risk","Contact Miss","Neighbor",2
+"A33U0NKYKKOPNV","Delivery Misses - DNR Risk","Photo Defect","Household Member",2
+"A33U0NKYKKOPNV","Delivery Misses - DNR Risk","Photo Defect","Mail Room Clerk",8
+"A33U0NKYKKOPNV","Delivery Misses - DNR Risk","Photo Defect","Doorstep",2
+"A33U0NKYKKOPNV","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Neighbor",2
+"A33U0NKYKKOPNV","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Garden",1
+"A33U0NKYKKOPNV","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",25
+"A33U0NKYKKOPNV","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",9
+"A33U0NKYKKOPNV","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Receptionist",3
+"A33U0NKYKKOPNV","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Shed",1
+"A33U0NKYKKOPNV","Failed Attempts Misses","Contact Miss","Customer Unavailable",1
+"A33U0NKYKKOPNV","Compliant","Compliant","Safe Location",25
+"A33U0NKYKKOPNV","Compliant","Compliant","Mail Slot",70
+"A33U0NKYKKOPNV","Compliant","Compliant","Doorstep",166
+"A33U0NKYKKOPNV","Compliant","Compliant","Mail Room Clerk",7
+"A33U0NKYKKOPNV","Compliant","Compliant","Household Member",337
+"A33U0NKYKKOPNV","Compliant","Compliant","Behind Wheelie Bin",3
+"A33U0NKYKKOPNV","Compliant","Compliant","Neighbor",1
+"A33U0NKYKKOPNV","Compliant","Compliant","Shed",5
+"A33U0NKYKKOPNV","Compliant","Compliant","Receptionist",21
+"A33U0NKYKKOPNV","Compliant","Compliant","Garden",1
+"A33U0NKYKKOPNV","Compliant","Compliant","Inaccessible Delivery Location",1
+"A33U0NKYKKOPNV","Compliant","Compliant","Customer Unavailable",20
+"A31IPNCIJ1T9K4","Compliant","Compliant","Doorstep",93
+"A31IPNCIJ1T9K4","Compliant","Compliant","Mail Slot",55
+"A31IPNCIJ1T9K4","Compliant","Compliant","Customer Unavailable",6
+"A31IPNCIJ1T9K4","Compliant","Compliant","Inaccessible Delivery Location",2
+"A31IPNCIJ1T9K4","Compliant","Compliant","Safe Location",41
+"A31IPNCIJ1T9K4","Compliant","Compliant","Household Member",74
+"A31IPNCIJ1T9K4","Compliant","Compliant","Receptionist",27
+"A31IPNCIJ1T9K4","Compliant","Compliant","Behind Wheelie Bin",3
+"A31IPNCIJ1T9K4","Compliant","Compliant","Store",7
+"A31IPNCIJ1T9K4","Compliant","Compliant","Neighbor",1
+"A31IPNCIJ1T9K4","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",20
+"A31IPNCIJ1T9K4","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",13
+"A31IPNCIJ1T9K4","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Receptionist",8
+"A31IPNCIJ1T9K4","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Behind Wheelie Bin",1
+"A31IPNCIJ1T9K4","Delivery Misses - DNR Risk","Contact Miss","Doorstep",20
+"A31IPNCIJ1T9K4","Delivery Misses - DNR Risk","Contact Miss","Safe Location",7
+"A31IPNCIJ1T9K4","Delivery Misses - DNR Risk","Contact Miss","Behind Wheelie Bin",1
+"A31IPNCIJ1T9K4","Delivery Misses - DNR Risk","Photo Defect","Household Member",5
+"A31IPNCIJ1T9K4","Delivery Misses - DNR Risk","No Photo","Safe Location",2
+"A3I2SKBR60BUGS","Delivery Misses - DNR Risk","Photo Defect","Household Member",8
+"A3I2SKBR60BUGS","Delivery Misses - DNR Risk","Photo Defect","Doorstep",6
+"A3I2SKBR60BUGS","Delivery Misses - DNR Risk","Photo Defect","Receptionist",13
+"A3I2SKBR60BUGS","Delivery Misses - DNR Risk","Photo Defect","Neighbor",1
+"A3I2SKBR60BUGS","Delivery Misses - DNR Risk","Photo Defect","Mail Room Clerk",2
+"A3I2SKBR60BUGS","Delivery Misses - DNR Risk","Contact Miss","Behind Wheelie Bin",3
+"A3I2SKBR60BUGS","Delivery Misses - DNR Risk","Contact Miss","Doorstep",65
+"A3I2SKBR60BUGS","Delivery Misses - DNR Risk","Contact Miss","Safe Location",13
+"A3I2SKBR60BUGS","Delivery Misses - DNR Risk","Contact Miss","Rear Door",1
+"A3I2SKBR60BUGS","Delivery Misses - DNR Risk","Contact Miss","Neighbor",3
+"A3I2SKBR60BUGS","Delivery Misses - DNR Risk","Contact Miss","Shed",1
+"A3I2SKBR60BUGS","Delivery Misses - DNR Risk","Contact Miss","Mail Room Clerk",2
+"A3I2SKBR60BUGS","Delivery Misses - DNR Risk","Contact Miss","Mail Slot",1
+"A3I2SKBR60BUGS","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Behind Wheelie Bin",9
+"A3I2SKBR60BUGS","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",9
+"A3I2SKBR60BUGS","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",24
+"A3I2SKBR60BUGS","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Receptionist",20
+"A3I2SKBR60BUGS","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Mail Room Clerk",3
+"A3I2SKBR60BUGS","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Shed",1
+"A3I2SKBR60BUGS","Compliant","Compliant","Shed",8
+"A3I2SKBR60BUGS","Compliant","Compliant","Household Member",267
+"A3I2SKBR60BUGS","Compliant","Compliant","Mail Slot",147
+"A3I2SKBR60BUGS","Compliant","Compliant","Doorstep",81
+"A3I2SKBR60BUGS","Compliant","Compliant","Customer Unavailable",11
+"A3I2SKBR60BUGS","Compliant","Compliant","Receptionist",49
+"A3I2SKBR60BUGS","Compliant","Compliant","Safe Location",30
+"A3I2SKBR60BUGS","Compliant","Compliant","Store",29
+"A3I2SKBR60BUGS","Compliant","Compliant","Behind Wheelie Bin",13
+"A3I2SKBR60BUGS","Compliant","Compliant","Bad Weather",2
+"A3I2SKBR60BUGS","Compliant","Compliant","Neighbor",19
+"A3I2SKBR60BUGS","Compliant","Compliant","Garage",1
+"A3I2SKBR60BUGS","Compliant","Compliant","Address Not Found",1
+"A3I2SKBR60BUGS","Failed Attempts Misses","Contact Miss","Address Not Found",2
+"AHE6MC21KA1H7","Compliant","Compliant","Everywhere Locker",72
+"AHE6MC21KA1H7","Compliant","Compliant","Behind Wheelie Bin",28
+"AHE6MC21KA1H7","Compliant","Compliant","Household Member",255
+"AHE6MC21KA1H7","Compliant","Compliant","Doorstep",208
+"AHE6MC21KA1H7","Compliant","Compliant","Address Not Found",5
+"AHE6MC21KA1H7","Compliant","Compliant","Safe Location",29
+"AHE6MC21KA1H7","Compliant","Compliant","Store",40
+"AHE6MC21KA1H7","Compliant","Compliant","Mail Slot",103
+"AHE6MC21KA1H7","Compliant","Compliant","Receptionist",24
+"AHE6MC21KA1H7","Compliant","Compliant","Neighbor",2
+"AHE6MC21KA1H7","Compliant","Compliant","Inaccessible Delivery Location",9
+"AHE6MC21KA1H7","Compliant","Compliant","Shed",6
+"AHE6MC21KA1H7","Compliant","Compliant","Garden",2
+"AHE6MC21KA1H7","Delivery Misses - DNR Risk","Contact Miss","Doorstep",15
+"AHE6MC21KA1H7","Delivery Misses - DNR Risk","Contact Miss","Safe Location",1
+"AHE6MC21KA1H7","Delivery Misses - DNR Risk","Contact Miss","Behind Wheelie Bin",1
+"AHE6MC21KA1H7","Delivery Misses - DNR Risk","Photo Defect","Doorstep",3
+"AHE6MC21KA1H7","Delivery Misses - DNR Risk","Photo Defect","Household Member",1
+"AHE6MC21KA1H7","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",37
+"AHE6MC21KA1H7","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Neighbor",2
+"AHE6MC21KA1H7","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",4
+"AHE6MC21KA1H7","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Receptionist",2
+"AHE6MC21KA1H7","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Behind Wheelie Bin",3
+"AHE6MC21KA1H7","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Garden",1
+"AHE6MC21KA1H7","Failed Attempts Misses","Contact Miss","Inaccessible Delivery Location",106
+"A1LR7UNSW04WJC","Delivery Misses - DNR Risk","Contact Miss","Safe Location",13
+"A1LR7UNSW04WJC","Delivery Misses - DNR Risk","Contact Miss","Doorstep",49
+"A1LR7UNSW04WJC","Delivery Misses - DNR Risk","Contact Miss","Neighbor",7
+"A1LR7UNSW04WJC","Delivery Misses - DNR Risk","Contact Miss","Behind Wheelie Bin",6
+"A1LR7UNSW04WJC","Delivery Misses - DNR Risk","Contact Miss","Shed",3
+"A1LR7UNSW04WJC","Compliant","Compliant","Customer Unavailable",6
+"A1LR7UNSW04WJC","Compliant","Compliant","Everywhere Locker",11
+"A1LR7UNSW04WJC","Compliant","Compliant","Store",20
+"A1LR7UNSW04WJC","Compliant","Compliant","Household Member",323
+"A1LR7UNSW04WJC","Compliant","Compliant","Object Missing",2
+"A1LR7UNSW04WJC","Compliant","Compliant","Business Closed",3
+"A1LR7UNSW04WJC","Compliant","Compliant","Mail Slot",53
+"A1LR7UNSW04WJC","Compliant","Compliant","Doorstep",30
+"A1LR7UNSW04WJC","Compliant","Compliant","Shed",2
+"A1LR7UNSW04WJC","Compliant","Compliant","Behind Wheelie Bin",5
+"A1LR7UNSW04WJC","Compliant","Compliant","Neighbor",3
+"A1LR7UNSW04WJC","Compliant","Compliant","Rear Door",1
+"A1LR7UNSW04WJC","Compliant","Compliant","Receptionist",1
+"A1LR7UNSW04WJC","Compliant","Compliant","Safe Location",3
+"A1LR7UNSW04WJC","Compliant","Compliant","Locker Issue",6
+"A1LR7UNSW04WJC","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",18
+"A1LR7UNSW04WJC","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",2
+"A1LR7UNSW04WJC","Failed Attempts Misses","Attempted Outside Business Hours","Business Closed",1
+"A3J3DMDYOJCWQC","Compliant","Compliant","Object Missing",2
+"A3J3DMDYOJCWQC","Compliant","Compliant","Neighbor",6
+"A3J3DMDYOJCWQC","Compliant","Compliant","Shed",6
+"A3J3DMDYOJCWQC","Compliant","Compliant","Garden",4
+"A3J3DMDYOJCWQC","Compliant","Compliant","Mail Room Clerk",60
+"A3J3DMDYOJCWQC","Compliant","Compliant","Household Member",426
+"A3J3DMDYOJCWQC","Compliant","Compliant","Mail Slot",101
+"A3J3DMDYOJCWQC","Compliant","Compliant","Safe Location",56
+"A3J3DMDYOJCWQC","Compliant","Compliant","Behind Wheelie Bin",8
+"A3J3DMDYOJCWQC","Compliant","Compliant","Doorstep",249
+"A3J3DMDYOJCWQC","Compliant","Compliant","Store",30
+"A3J3DMDYOJCWQC","Compliant","Compliant","Inaccessible Delivery Location",4
+"A3J3DMDYOJCWQC","Compliant","Compliant","Receptionist",69
+"A3J3DMDYOJCWQC","Compliant","Compliant","Address Not Found",1
+"A3J3DMDYOJCWQC","Compliant","Compliant","Customer Unavailable",2
+"A3J3DMDYOJCWQC","Compliant","Compliant","Everywhere Locker",13
+"A3J3DMDYOJCWQC","Delivery Misses - DNR Risk","Contact Miss","Doorstep",8
+"A3J3DMDYOJCWQC","Delivery Misses - DNR Risk","Contact Miss","Mail Room Clerk",7
+"A3J3DMDYOJCWQC","Delivery Misses - DNR Risk","PHR - Not Delivered To Customer Safe Place","Safe Location",1
+"A3J3DMDYOJCWQC","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Shed",1
+"A3J3DMDYOJCWQC","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",50
+"A3J3DMDYOJCWQC","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",13
+"A3J3DMDYOJCWQC","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Mail Room Clerk",15
+"A3J3DMDYOJCWQC","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Behind Wheelie Bin",2
+"A3J3DMDYOJCWQC","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Neighbor",5
+"A3J3DMDYOJCWQC","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Receptionist",11
+"A1L3QCY4O9C2B5","Compliant","Compliant","Behind Wheelie Bin",2
+"A1L3QCY4O9C2B5","Compliant","Compliant","Receptionist",279
+"A1L3QCY4O9C2B5","Compliant","Compliant","Shed",3
+"A1L3QCY4O9C2B5","Compliant","Compliant","Safe Location",107
+"A1L3QCY4O9C2B5","Compliant","Compliant","Household Member",415
+"A1L3QCY4O9C2B5","Compliant","Compliant","Mail Slot",24
+"A1L3QCY4O9C2B5","Compliant","Compliant","Doorstep",97
+"A1L3QCY4O9C2B5","Compliant","Compliant","Store",10
+"A1L3QCY4O9C2B5","Compliant","Compliant","Address Not Found",1
+"A1L3QCY4O9C2B5","Compliant","Compliant","Neighbor",13
+"A1L3QCY4O9C2B5","Compliant","Compliant","Customer Unavailable",5
+"A1L3QCY4O9C2B5","Delivery Misses - DNR Risk","Photo Defect","Household Member",20
+"A1L3QCY4O9C2B5","Delivery Misses - DNR Risk","Photo Defect","Receptionist",4
+"A1L3QCY4O9C2B5","Delivery Misses - DNR Risk","Photo Defect","Neighbor",1
+"A1L3QCY4O9C2B5","Delivery Misses - DNR Risk","Photo Defect","Safe Location",1
+"A1L3QCY4O9C2B5","Delivery Misses - DNR Risk","Contact Miss","Doorstep",10
+"A1L3QCY4O9C2B5","Delivery Misses - DNR Risk","Contact Miss","Safe Location",1
+"A1L3QCY4O9C2B5","Delivery Misses - DNR Risk","No Photo","Safe Location",1
+"A1L3QCY4O9C2B5","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Behind Wheelie Bin",1
+"A1L3QCY4O9C2B5","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Receptionist",3
+"A1L3QCY4O9C2B5","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",14
+"A1L3QCY4O9C2B5","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Neighbor",2
+"A1L3QCY4O9C2B5","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",1
+"A26OQFBPZLMX1B","Delivery Misses - DNR Risk","Contact Miss","Shed",1
+"A26OQFBPZLMX1B","Delivery Misses - DNR Risk","Contact Miss","Doorstep",20
+"A26OQFBPZLMX1B","Delivery Misses - DNR Risk","Contact Miss","Safe Location",13
+"A26OQFBPZLMX1B","Delivery Misses - DNR Risk","Contact Miss","Neighbor",4
+"A26OQFBPZLMX1B","Delivery Misses - DNR Risk","Contact Miss","Garden",1
+"A26OQFBPZLMX1B","Delivery Misses - DNR Risk","Photo Defect","Neighbor",1
+"A26OQFBPZLMX1B","Delivery Misses - DNR Risk","Photo Defect","Household Member",3
+"A26OQFBPZLMX1B","Delivery Misses - DNR Risk","No Photo","Doorstep",1
+"A26OQFBPZLMX1B","Compliant","Compliant","Household Member",124
+"A26OQFBPZLMX1B","Compliant","Compliant","Mail Slot",17
+"A26OQFBPZLMX1B","Compliant","Compliant","Doorstep",11
+"A26OQFBPZLMX1B","Compliant","Compliant","Store",5
+"A26OQFBPZLMX1B","Compliant","Compliant","Neighbor",5
+"A26OQFBPZLMX1B","Compliant","Compliant","Safe Location",6
+"A26OQFBPZLMX1B","Compliant","Compliant","Behind Wheelie Bin",1
+"A26OQFBPZLMX1B","Compliant","Compliant","Everywhere Locker",1
+"A26OQFBPZLMX1B","Compliant","Compliant","Locker",1
+"A26OQFBPZLMX1B","Compliant","Compliant","Address Not Found",1
+"A26OQFBPZLMX1B","Compliant","Compliant","Object Missing",1
+"A26OQFBPZLMX1B","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Neighbor",1
+"A26OQFBPZLMX1B","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",14
+"A26OQFBPZLMX1B","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",14
+"A26OQFBPZLMX1B","Failed Attempts Misses","Attempted Outside Business Hours","Business Closed",1
+"A116R6AGNBETP4","Compliant","Compliant","Behind Wheelie Bin",11
+"A116R6AGNBETP4","Compliant","Compliant","Locker",1
+"A116R6AGNBETP4","Compliant","Compliant","Mail Slot",93
+"A116R6AGNBETP4","Compliant","Compliant","Neighbor",7
+"A116R6AGNBETP4","Compliant","Compliant","Locker Issue",8
+"A116R6AGNBETP4","Compliant","Compliant","Household Member",277
+"A116R6AGNBETP4","Compliant","Compliant","Doorstep",202
+"A116R6AGNBETP4","Compliant","Compliant","Otp Not Available",1
+"A116R6AGNBETP4","Compliant","Compliant","Bad Weather",1
+"A116R6AGNBETP4","Compliant","Compliant","Damaged",1
+"A116R6AGNBETP4","Compliant","Compliant","Receptionist",82
+"A116R6AGNBETP4","Compliant","Compliant","Safe Location",15
+"A116R6AGNBETP4","Compliant","Compliant","Inaccessible Delivery Location",5
+"A116R6AGNBETP4","Compliant","Compliant","Shed",10
+"A116R6AGNBETP4","Compliant","Compliant","Age Verification Failed",1
+"A116R6AGNBETP4","Compliant","Compliant","Store",6
+"A116R6AGNBETP4","Compliant","Compliant","Everywhere Locker",4
+"A116R6AGNBETP4","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",40
+"A116R6AGNBETP4","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Receptionist",34
+"A116R6AGNBETP4","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Shed",2
+"A116R6AGNBETP4","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Behind Wheelie Bin",1
+"A116R6AGNBETP4","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Neighbor",1
+"A116R6AGNBETP4","Delivery Misses - DNR Risk","Photo Defect","Household Member",15
+"A116R6AGNBETP4","Delivery Misses - DNR Risk","Photo Defect","Rear Door",1
+"A116R6AGNBETP4","Delivery Misses - DNR Risk","Photo Defect","Receptionist",3
+"A116R6AGNBETP4","Delivery Misses - DNR Risk","Contact Miss","Doorstep",6
+"A116R6AGNBETP4","Delivery Misses - DNR Risk","Contact Miss","Safe Location",1
+"A116R6AGNBETP4","Failed Attempts Misses","Contact Miss","Inaccessible Delivery Location",4
+"A116R6AGNBETP4","Failed Attempts Misses","Contact Miss","Address Not Found",1
+"A21U6BHYP5HI7U","Compliant","Compliant","Receptionist",1
+"A21U6BHYP5HI7U","Compliant","Compliant","Safe Location",8
+"A21U6BHYP5HI7U","Compliant","Compliant","Business Closed",16
+"A21U6BHYP5HI7U","Compliant","Compliant","Doorstep",91
+"A21U6BHYP5HI7U","Compliant","Compliant","Behind Wheelie Bin",1
+"A21U6BHYP5HI7U","Compliant","Compliant","Mail Slot",29
+"A21U6BHYP5HI7U","Compliant","Compliant","Store",9
+"A21U6BHYP5HI7U","Compliant","Compliant","Household Member",72
+"A21U6BHYP5HI7U","Compliant","Compliant","Customer Unavailable",3
+"A21U6BHYP5HI7U","Compliant","Compliant","Neighbor",1
+"A21U6BHYP5HI7U","Delivery Misses - DNR Risk","Contact Miss","Doorstep",6
+"A21U6BHYP5HI7U","Delivery Misses - DNR Risk","Photo Defect","Receptionist",1
+"A21U6BHYP5HI7U","Delivery Misses - DNR Risk","Photo Defect","Household Member",2
+"A21U6BHYP5HI7U","Failed Attempts Misses","Contact Miss","Customer Unavailable",4
+"A21U6BHYP5HI7U","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",29
+"A21U6BHYP5HI7U","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Receptionist",1
+"A1KIIW1NHMBXW5","Compliant","Compliant","Doorstep",63
+"A1KIIW1NHMBXW5","Compliant","Compliant","Mail Slot",35
+"A1KIIW1NHMBXW5","Compliant","Compliant","Receptionist",49
+"A1KIIW1NHMBXW5","Compliant","Compliant","No Secure Location",2
+"A1KIIW1NHMBXW5","Compliant","Compliant","Household Member",265
+"A1KIIW1NHMBXW5","Compliant","Compliant","Mail Room Clerk",3
+"A1KIIW1NHMBXW5","Compliant","Compliant","Safe Location",34
+"A1KIIW1NHMBXW5","Compliant","Compliant","Store",19
+"A1KIIW1NHMBXW5","Compliant","Compliant","Everywhere Locker",5
+"A1KIIW1NHMBXW5","Compliant","Compliant","Shed",2
+"A1KIIW1NHMBXW5","Compliant","Compliant","Neighbor",1
+"A1KIIW1NHMBXW5","Delivery Misses - DNR Risk","Contact Miss","Customer",1
+"A1KIIW1NHMBXW5","Delivery Misses - DNR Risk","Contact Miss","Doorstep",21
+"A1KIIW1NHMBXW5","Delivery Misses - DNR Risk","Contact Miss","Neighbor",3
+"A1KIIW1NHMBXW5","Delivery Misses - DNR Risk","Contact Miss","Safe Location",2
+"A1KIIW1NHMBXW5","Delivery Misses - DNR Risk","Contact Miss","Shed",1
+"A1KIIW1NHMBXW5","Delivery Misses - DNR Risk","Photo Defect","Household Member",27
+"A1KIIW1NHMBXW5","Delivery Misses - DNR Risk","Photo Defect","Shed",1
+"A1KIIW1NHMBXW5","Delivery Misses - DNR Risk","Photo Defect","Receptionist",5
+"A1KIIW1NHMBXW5","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",34
+"A1KIIW1NHMBXW5","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Receptionist",15
+"A1KIIW1NHMBXW5","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",9
+"AUMX7IN7TT7Y1","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Receptionist",160
+"AUMX7IN7TT7Y1","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",12
+"AUMX7IN7TT7Y1","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",28
+"AUMX7IN7TT7Y1","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Mail Room Clerk",3
+"AUMX7IN7TT7Y1","Compliant","Compliant","Mail Slot",63
+"AUMX7IN7TT7Y1","Compliant","Compliant","Receptionist",382
+"AUMX7IN7TT7Y1","Compliant","Compliant","Rear Door",1
+"AUMX7IN7TT7Y1","Compliant","Compliant","Doorstep",32
+"AUMX7IN7TT7Y1","Compliant","Compliant","Household Member",386
+"AUMX7IN7TT7Y1","Compliant","Compliant","Safe Location",61
+"AUMX7IN7TT7Y1","Compliant","Compliant","Address Not Found",3
+"AUMX7IN7TT7Y1","Compliant","Compliant","Customer Unavailable",3
+"AUMX7IN7TT7Y1","Compliant","Compliant","Object Missing",2
+"AUMX7IN7TT7Y1","Compliant","Compliant","Business Closed",3
+"AUMX7IN7TT7Y1","Compliant","Compliant","Mail Room Clerk",2
+"AUMX7IN7TT7Y1","Compliant","Compliant","Inaccessible Delivery Location",1
+"AUMX7IN7TT7Y1","Compliant","Compliant","Behind Wheelie Bin",1
+"AUMX7IN7TT7Y1","Delivery Misses - DNR Risk","Contact Miss","Doorstep",37
+"AUMX7IN7TT7Y1","Delivery Misses - DNR Risk","Contact Miss","Neighbor",1
+"AUMX7IN7TT7Y1","Delivery Misses - DNR Risk","Contact Miss","Behind Wheelie Bin",8
+"AUMX7IN7TT7Y1","Delivery Misses - DNR Risk","Contact Miss","Safe Location",69
+"AUMX7IN7TT7Y1","Delivery Misses - DNR Risk","Contact Miss","Mail Room Clerk",9
+"AUMX7IN7TT7Y1","Delivery Misses - DNR Risk","OTP Miss","Receptionist",1
+"AUMX7IN7TT7Y1","Delivery Misses - DNR Risk","Photo Defect","Household Member",14
+"AUMX7IN7TT7Y1","Delivery Misses - DNR Risk","Photo Defect","Doorstep",1
+"AUMX7IN7TT7Y1","Delivery Misses - DNR Risk","Photo Defect","Receptionist",18
+"AUMX7IN7TT7Y1","Failed Attempts Misses","Attempted Outside Business Hours","Business Closed",2
+"AUMX7IN7TT7Y1","Failed Attempts Misses","Contact Miss","Address Not Found",1
+"A11562YNFB2CJZ","Delivery Misses - DNR Risk","Contact Miss","Mail Room Clerk",6
+"A11562YNFB2CJZ","Delivery Misses - DNR Risk","Contact Miss","Safe Location",7
+"A11562YNFB2CJZ","Delivery Misses - DNR Risk","Contact Miss","Doorstep",4
+"A11562YNFB2CJZ","Delivery Misses - DNR Risk","Contact Miss","Neighbor",1
+"A11562YNFB2CJZ","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Mail Room Clerk",5
+"A11562YNFB2CJZ","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Receptionist",8
+"A11562YNFB2CJZ","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",8
+"A11562YNFB2CJZ","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",13
+"A11562YNFB2CJZ","Compliant","Compliant","Mail Room Clerk",25
+"A11562YNFB2CJZ","Compliant","Compliant","Customer Unavailable",9
+"A11562YNFB2CJZ","Compliant","Compliant","Otp Not Available",1
+"A11562YNFB2CJZ","Compliant","Compliant","Inaccessible Delivery Location",1
+"A11562YNFB2CJZ","Compliant","Compliant","Receptionist",10
+"A11562YNFB2CJZ","Compliant","Compliant","Object Missing",2
+"A11562YNFB2CJZ","Compliant","Compliant","Household Member",255
+"A11562YNFB2CJZ","Compliant","Compliant","Doorstep",122
+"A11562YNFB2CJZ","Compliant","Compliant","Safe Location",19
+"A11562YNFB2CJZ","Compliant","Compliant","Address Not Found",1
+"A11562YNFB2CJZ","Compliant","Compliant","Store",26
+"A11562YNFB2CJZ","Compliant","Compliant","Mail Slot",79
+"A11562YNFB2CJZ","Compliant","Compliant","Garden",3
+"A11562YNFB2CJZ","Compliant","Compliant","Behind Wheelie Bin",2
+"A11562YNFB2CJZ","Compliant","Compliant","Everywhere Locker",16
+"A11562YNFB2CJZ","Compliant","Compliant","Shed",2
+"A11562YNFB2CJZ","Failed Attempts Misses","Contact Miss","Address Not Found",1
+"A2HRIFLSXXSMQO","Compliant","Compliant","Neighbor",6
+"A2HRIFLSXXSMQO","Compliant","Compliant","Safe Location",7
+"A2HRIFLSXXSMQO","Compliant","Compliant","Household Member",187
+"A2HRIFLSXXSMQO","Compliant","Compliant","Mail Room Clerk",3
+"A2HRIFLSXXSMQO","Compliant","Compliant","Mail Slot",51
+"A2HRIFLSXXSMQO","Compliant","Compliant","Receptionist",13
+"A2HRIFLSXXSMQO","Compliant","Compliant","Doorstep",45
+"A2HRIFLSXXSMQO","Compliant","Compliant","Shed",3
+"A2HRIFLSXXSMQO","Compliant","Compliant","Inaccessible Delivery Location",3
+"A2HRIFLSXXSMQO","Compliant","Compliant","Behind Wheelie Bin",2
+"A2HRIFLSXXSMQO","Compliant","Compliant","Store",6
+"A2HRIFLSXXSMQO","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",6
+"A2HRIFLSXXSMQO","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Receptionist",7
+"A2HRIFLSXXSMQO","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",2
+"A2HRIFLSXXSMQO","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Greenhouse",1
+"A2HRIFLSXXSMQO","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Shed",1
+"A2HRIFLSXXSMQO","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Behind Wheelie Bin",4
+"A2HRIFLSXXSMQO","Delivery Misses - DNR Risk","Contact Miss","Safe Location",1
+"A2HRIFLSXXSMQO","Delivery Misses - DNR Risk","Contact Miss","Behind Wheelie Bin",3
+"A2HRIFLSXXSMQO","Delivery Misses - DNR Risk","Photo Defect","Household Member",1
+"A2HRIFLSXXSMQO","Delivery Misses - DNR Risk","PHR - Not Delivered To Customer Safe Place","Doorstep",1
+"A2HRIFLSXXSMQO","Failed Attempts Misses","Attempted Outside Business Hours","Business Closed",1
+"A4I25Z2B3FAVH","Compliant","Compliant","Inaccessible Delivery Location",4
+"A4I25Z2B3FAVH","Compliant","Compliant","Mail Slot",57
+"A4I25Z2B3FAVH","Compliant","Compliant","Household Member",146
+"A4I25Z2B3FAVH","Compliant","Compliant","Receptionist",77
+"A4I25Z2B3FAVH","Compliant","Compliant","Customer Unavailable",4
+"A4I25Z2B3FAVH","Compliant","Compliant","Doorstep",51
+"A4I25Z2B3FAVH","Compliant","Compliant","Shed",9
+"A4I25Z2B3FAVH","Compliant","Compliant","Safe Location",124
+"A4I25Z2B3FAVH","Compliant","Compliant","Behind Wheelie Bin",6
+"A4I25Z2B3FAVH","Compliant","Compliant","Address Not Found",1
+"A4I25Z2B3FAVH","Compliant","Compliant","Store",6
+"A4I25Z2B3FAVH","Compliant","Compliant","Object Missing",1
+"A4I25Z2B3FAVH","Delivery Misses - DNR Risk","Photo Defect","Behind Wheelie Bin",2
+"A4I25Z2B3FAVH","Delivery Misses - DNR Risk","Photo Defect","Household Member",4
+"A4I25Z2B3FAVH","Delivery Misses - DNR Risk","Contact Miss","Safe Location",7
+"A4I25Z2B3FAVH","Delivery Misses - DNR Risk","Contact Miss","Doorstep",3
+"A4I25Z2B3FAVH","Delivery Misses - DNR Risk","PHR - Not Delivered To Customer Safe Place","Safe Location",1
+"A4I25Z2B3FAVH","Delivery Misses - DNR Risk","No Photo","Doorstep",2
+"A4I25Z2B3FAVH","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",32
+"A4I25Z2B3FAVH","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",10
+"A4I25Z2B3FAVH","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Neighbor",1
+"A4I25Z2B3FAVH","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Receptionist",21
+"A4I25Z2B3FAVH","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Shed",4
+"A4I25Z2B3FAVH","Failed Attempts Misses","Contact Miss","Customer Unavailable",1
+"A4I25Z2B3FAVH","Failed Attempts Misses","Contact Miss","Address Not Found",4
+"A4I25Z2B3FAVH","Failed Attempts Misses","Contact Miss","Inaccessible Delivery Location",4
+"A2542NPYYIVST5","Delivery Misses - DNR Risk","Contact Miss","Doorstep",15
+"A2542NPYYIVST5","Delivery Misses - DNR Risk","Contact Miss","Mail Room Clerk",19
+"A2542NPYYIVST5","Delivery Misses - DNR Risk","Contact Miss","Safe Location",3
+"A2542NPYYIVST5","Delivery Misses - DNR Risk","Contact Miss","Shed",3
+"A2542NPYYIVST5","Delivery Misses - DNR Risk","Contact Miss","Neighbor",2
+"A2542NPYYIVST5","Delivery Misses - DNR Risk","Contact Miss","Behind Wheelie Bin",3
+"A2542NPYYIVST5","Delivery Misses - DNR Risk","Photo Defect","Doorstep",2
+"A2542NPYYIVST5","Delivery Misses - DNR Risk","Photo Defect","Household Member",5
+"A2542NPYYIVST5","Delivery Misses - DNR Risk","Photo Defect","Receptionist",16
+"A2542NPYYIVST5","Compliant","Compliant","Safe Location",44
+"A2542NPYYIVST5","Compliant","Compliant","Mail Slot",118
+"A2542NPYYIVST5","Compliant","Compliant","Behind Wheelie Bin",11
+"A2542NPYYIVST5","Compliant","Compliant","Neighbor",7
+"A2542NPYYIVST5","Compliant","Compliant","Doorstep",226
+"A2542NPYYIVST5","Compliant","Compliant","Rear Door",2
+"A2542NPYYIVST5","Compliant","Compliant","Mail Room Clerk",56
+"A2542NPYYIVST5","Compliant","Compliant","Locker",156
+"A2542NPYYIVST5","Compliant","Compliant","Household Member",334
+"A2542NPYYIVST5","Compliant","Compliant","Receptionist",210
+"A2542NPYYIVST5","Compliant","Compliant","Shed",8
+"A2542NPYYIVST5","Compliant","Compliant","Store",23
+"A2542NPYYIVST5","Compliant","Compliant","Customer Unavailable",2
+"A2542NPYYIVST5","Compliant","Compliant","Garden",1
+"A2542NPYYIVST5","Compliant","Compliant","No Locker Available",2
+"A2542NPYYIVST5","Compliant","Compliant","Address Not Found",1
+"A2542NPYYIVST5","Compliant","Compliant","Garage",1
+"A2542NPYYIVST5","Compliant","Compliant","Business Closed",1
+"A2542NPYYIVST5","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",40
+"A2542NPYYIVST5","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Receptionist",4
+"A2542NPYYIVST5","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",3
+"A1LQP4GTO2WKRP","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",13
+"A1LQP4GTO2WKRP","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",16
+"A1LQP4GTO2WKRP","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Receptionist",22
+"A1LQP4GTO2WKRP","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Behind Wheelie Bin",1
+"A1LQP4GTO2WKRP","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Shed",1
+"A1LQP4GTO2WKRP","Delivery Misses - DNR Risk","Photo Defect","Neighbor",1
+"A1LQP4GTO2WKRP","Delivery Misses - DNR Risk","Photo Defect","Doorstep",1
+"A1LQP4GTO2WKRP","Delivery Misses - DNR Risk","Photo Defect","Household Member",2
+"A1LQP4GTO2WKRP","Delivery Misses - DNR Risk","Photo Defect","Receptionist",1
+"A1LQP4GTO2WKRP","Delivery Misses - DNR Risk","Contact Miss","Safe Location",26
+"A1LQP4GTO2WKRP","Delivery Misses - DNR Risk","Contact Miss","Doorstep",7
+"A1LQP4GTO2WKRP","Delivery Misses - DNR Risk","Contact Miss","Rear Door",1
+"A1LQP4GTO2WKRP","Delivery Misses - DNR Risk","Contact Miss","Neighbor",7
+"A1LQP4GTO2WKRP","Delivery Misses - DNR Risk","Contact Miss","Behind Wheelie Bin",2
+"A1LQP4GTO2WKRP","Delivery Misses - DNR Risk","Contact Miss","Mail Room Clerk",1
+"A1LQP4GTO2WKRP","Compliant","Compliant","Shed",1
+"A1LQP4GTO2WKRP","Compliant","Compliant","Mail Slot",96
+"A1LQP4GTO2WKRP","Compliant","Compliant","Household Member",299
+"A1LQP4GTO2WKRP","Compliant","Compliant","Customer Unavailable",14
+"A1LQP4GTO2WKRP","Compliant","Compliant","Doorstep",66
+"A1LQP4GTO2WKRP","Compliant","Compliant","Neighbor",8
+"A1LQP4GTO2WKRP","Compliant","Compliant","Object Missing",1
+"A1LQP4GTO2WKRP","Compliant","Compliant","Behind Wheelie Bin",14
+"A1LQP4GTO2WKRP","Compliant","Compliant","Safe Location",77
+"A1LQP4GTO2WKRP","Compliant","Compliant","Inaccessible Delivery Location",12
+"A1LQP4GTO2WKRP","Compliant","Compliant","Receptionist",73
+"A1LQP4GTO2WKRP","Compliant","Compliant","Address Not Found",2
+"A1LQP4GTO2WKRP","Compliant","Compliant","Mail Room Clerk",5
+"A1LQP4GTO2WKRP","Failed Attempts Misses","Attempted Outside Business Hours","Business Closed",2
+"A1LQP4GTO2WKRP","Failed Attempts Misses","Contact Miss","Customer Unavailable",1
+"A2METV51XMZXYM","Compliant","Compliant","Store",43
+"A2METV51XMZXYM","Compliant","Compliant","Mail Slot",90
+"A2METV51XMZXYM","Compliant","Compliant","Rear Door",5
+"A2METV51XMZXYM","Compliant","Compliant","Behind Wheelie Bin",12
+"A2METV51XMZXYM","Compliant","Compliant","Receptionist",151
+"A2METV51XMZXYM","Compliant","Compliant","Doorstep",99
+"A2METV51XMZXYM","Compliant","Compliant","Safe Location",46
+"A2METV51XMZXYM","Compliant","Compliant","Household Member",469
+"A2METV51XMZXYM","Compliant","Compliant","Customer Unavailable",4
+"A2METV51XMZXYM","Compliant","Compliant","Everywhere Locker",16
+"A2METV51XMZXYM","Compliant","Compliant","Mail Room Clerk",1
+"A2METV51XMZXYM","Compliant","Compliant","None",1
+"A2METV51XMZXYM","Compliant","Compliant","Shed",3
+"A2METV51XMZXYM","Compliant","Compliant","Inaccessible Delivery Location",1
+"A2METV51XMZXYM","Compliant","Compliant","Otp Not Available",1
+"A2METV51XMZXYM","Compliant","Compliant","Locker",10
+"A2METV51XMZXYM","Compliant","Compliant","Object Missing",1
+"A2METV51XMZXYM","Compliant","Compliant","No Locker Available",1
+"A2METV51XMZXYM","Compliant","Compliant","No Secure Location",1
+"A2METV51XMZXYM","Compliant","Compliant","Neighbor",2
+"A2METV51XMZXYM","Delivery Misses - DNR Risk","Contact Miss","Safe Location",51
+"A2METV51XMZXYM","Delivery Misses - DNR Risk","Contact Miss","Shed",3
+"A2METV51XMZXYM","Delivery Misses - DNR Risk","Contact Miss","Behind Wheelie Bin",7
+"A2METV51XMZXYM","Delivery Misses - DNR Risk","Contact Miss","Doorstep",143
+"A2METV51XMZXYM","Delivery Misses - DNR Risk","Contact Miss","Neighbor",1
+"A2METV51XMZXYM","Delivery Misses - DNR Risk","Contact Miss","Mail Room Clerk",1
+"A2METV51XMZXYM","Delivery Misses - DNR Risk","Contact Miss","Rear Door",2
+"A2METV51XMZXYM","Delivery Misses - DNR Risk","Photo Defect","Doorstep",1
+"A2METV51XMZXYM","Delivery Misses - DNR Risk","Photo Defect","Household Member",3
+"A2METV51XMZXYM","Delivery Misses - DNR Risk","PHR - Not Delivered To Customer Safe Place","Safe Location",2
+"A2METV51XMZXYM","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",50
+"A2METV51XMZXYM","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Receptionist",51
+"A2METV51XMZXYM","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Behind Wheelie Bin",3
+"A2METV51XMZXYM","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Shed",4
+"A2METV51XMZXYM","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",18
+"A2METV51XMZXYM","Failed Attempts Misses","Attempted Outside Business Hours","Business Closed",2
+"A10JKKTAFN51WQ","Delivery Misses - DNR Risk","Contact Miss","Mail Room Clerk",88
+"A10JKKTAFN51WQ","Delivery Misses - DNR Risk","Photo Defect","Household Member",2
+"A10JKKTAFN51WQ","Compliant","Compliant","Customer Unavailable",1
+"A10JKKTAFN51WQ","Compliant","Compliant","Household Member",150
+"A10JKKTAFN51WQ","Compliant","Compliant","Object Missing",1
+"A10JKKTAFN51WQ","Compliant","Compliant","Store",28
+"A10JKKTAFN51WQ","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Mail Room Clerk",30
+"A10JKKTAFN51WQ","Failed Attempts Misses","Contact Miss","Customer Unavailable",4
+"AAAPCCNSJNM8Z","Delivery Misses - DNR Risk","Contact Miss","Doorstep",4
+"AAAPCCNSJNM8Z","Delivery Misses - DNR Risk","Contact Miss","Mail Room Clerk",5
+"AAAPCCNSJNM8Z","Delivery Misses - DNR Risk","Contact Miss","Behind Wheelie Bin",1
+"AAAPCCNSJNM8Z","Delivery Misses - DNR Risk","Contact Miss","Neighbor",3
+"AAAPCCNSJNM8Z","Delivery Misses - DNR Risk","Contact Miss","Safe Location",1
+"AAAPCCNSJNM8Z","Delivery Misses - DNR Risk","Photo Defect","Behind Wheelie Bin",1
+"AAAPCCNSJNM8Z","Delivery Misses - DNR Risk","Photo Defect","Doorstep",2
+"AAAPCCNSJNM8Z","Delivery Misses - DNR Risk","Photo Defect","Receptionist",2
+"AAAPCCNSJNM8Z","Delivery Misses - DNR Risk","Photo Defect","Household Member",1
+"AAAPCCNSJNM8Z","Delivery Misses - DNR Risk","Photo Defect","Garden",2
+"AAAPCCNSJNM8Z","Delivery Misses - DNR Risk","PHR - Not Delivered To Customer Safe Place","Neighbor",1
+"AAAPCCNSJNM8Z","Compliant","Compliant","Receptionist",21
+"AAAPCCNSJNM8Z","Compliant","Compliant","Behind Wheelie Bin",13
+"AAAPCCNSJNM8Z","Compliant","Compliant","Mail Slot",108
+"AAAPCCNSJNM8Z","Compliant","Compliant","Safe Location",11
+"AAAPCCNSJNM8Z","Compliant","Compliant","Mail Room Clerk",21
+"AAAPCCNSJNM8Z","Compliant","Compliant","Doorstep",45
+"AAAPCCNSJNM8Z","Compliant","Compliant","Garden",3
+"AAAPCCNSJNM8Z","Compliant","Compliant","Shed",3
+"AAAPCCNSJNM8Z","Compliant","Compliant","Household Member",205
+"AAAPCCNSJNM8Z","Compliant","Compliant","Age Verification Failed",2
+"AAAPCCNSJNM8Z","Compliant","Compliant","Object Missing",1
+"AAAPCCNSJNM8Z","Compliant","Compliant","Customer Unavailable",4
+"AAAPCCNSJNM8Z","Compliant","Compliant","Store",1
+"AAAPCCNSJNM8Z","Compliant","Compliant","Unsafe Due To Dog",2
+"AAAPCCNSJNM8Z","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Garden",2
+"AAAPCCNSJNM8Z","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",4
+"AAAPCCNSJNM8Z","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Receptionist",3
+"AAAPCCNSJNM8Z","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Mail Room Clerk",11
+"AAAPCCNSJNM8Z","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",3
+"AAAPCCNSJNM8Z","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Behind Wheelie Bin",1
+"A2SF5CYOSCIFTR","Delivery Misses - DNR Risk","Photo Defect","Safe Location",1
+"A2SF5CYOSCIFTR","Delivery Misses - DNR Risk","Photo Defect","Household Member",7
+"A2SF5CYOSCIFTR","Delivery Misses - DNR Risk","Photo Defect","Doorstep",3
+"A2SF5CYOSCIFTR","Delivery Misses - DNR Risk","Contact Miss","Shed",7
+"A2SF5CYOSCIFTR","Delivery Misses - DNR Risk","Contact Miss","Safe Location",38
+"A2SF5CYOSCIFTR","Delivery Misses - DNR Risk","Contact Miss","Behind Wheelie Bin",3
+"A2SF5CYOSCIFTR","Delivery Misses - DNR Risk","Contact Miss","Doorstep",88
+"A2SF5CYOSCIFTR","Delivery Misses - DNR Risk","Contact Miss","Rear Door",4
+"A2SF5CYOSCIFTR","Delivery Misses - DNR Risk","Contact Miss","Neighbor",1
+"A2SF5CYOSCIFTR","Delivery Misses - DNR Risk","Contact Miss","Garden",1
+"A2SF5CYOSCIFTR","Delivery Misses - DNR Risk","Contact Miss","Mail Room Clerk",1
+"A2SF5CYOSCIFTR","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",18
+"A2SF5CYOSCIFTR","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Receptionist",22
+"A2SF5CYOSCIFTR","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",34
+"A2SF5CYOSCIFTR","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Behind Wheelie Bin",1
+"A2SF5CYOSCIFTR","Compliant","Compliant","Household Member",410
+"A2SF5CYOSCIFTR","Compliant","Compliant","Doorstep",89
+"A2SF5CYOSCIFTR","Compliant","Compliant","Address Not Found",24
+"A2SF5CYOSCIFTR","Compliant","Compliant","Behind Wheelie Bin",1
+"A2SF5CYOSCIFTR","Compliant","Compliant","Mail Slot",79
+"A2SF5CYOSCIFTR","Compliant","Compliant","Receptionist",68
+"A2SF5CYOSCIFTR","Compliant","Compliant","Safe Location",33
+"A2SF5CYOSCIFTR","Compliant","Compliant","Object Missing",2
+"A2SF5CYOSCIFTR","Compliant","Compliant","Store",43
+"A2SF5CYOSCIFTR","Compliant","Compliant","Otp Not Available",3
+"A2SF5CYOSCIFTR","Compliant","Compliant","Mail Room Clerk",10
+"A2SF5CYOSCIFTR","Failed Attempts Misses","Contact Miss","Address Not Found",1
+"A1KEOV5S6TGR15","Compliant","Compliant","Customer Unavailable",6
+"A1KEOV5S6TGR15","Compliant","Compliant","Behind Wheelie Bin",7
+"A1KEOV5S6TGR15","Compliant","Compliant","Receptionist",6
+"A1KEOV5S6TGR15","Compliant","Compliant","Household Member",174
+"A1KEOV5S6TGR15","Compliant","Compliant","Shed",11
+"A1KEOV5S6TGR15","Compliant","Compliant","Neighbor",4
+"A1KEOV5S6TGR15","Compliant","Compliant","Doorstep",166
+"A1KEOV5S6TGR15","Compliant","Compliant","Mail Slot",56
+"A1KEOV5S6TGR15","Compliant","Compliant","Inaccessible Delivery Location",5
+"A1KEOV5S6TGR15","Compliant","Compliant","Safe Location",12
+"A1KEOV5S6TGR15","Compliant","Compliant","Rear Door",1
+"A1KEOV5S6TGR15","Compliant","Compliant","No Secure Location",1
+"A1KEOV5S6TGR15","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Shed",3
+"A1KEOV5S6TGR15","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",4
+"A1KEOV5S6TGR15","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Receptionist",1
+"A1KEOV5S6TGR15","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",48
+"A1KEOV5S6TGR15","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Rear Door",1
+"A1KEOV5S6TGR15","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Behind Wheelie Bin",2
+"A1KEOV5S6TGR15","Delivery Misses - DNR Risk","Contact Miss","Doorstep",12
+"A1KEOV5S6TGR15","Delivery Misses - DNR Risk","Contact Miss","Safe Location",1
+"A1KEOV5S6TGR15","Delivery Misses - DNR Risk","Contact Miss","Behind Wheelie Bin",1
+"A1KEOV5S6TGR15","Delivery Misses - DNR Risk","Photo Defect","Household Member",6
+"A2E4L4WFGJO5GU","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Receptionist",59
+"A2E4L4WFGJO5GU","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",49
+"A2E4L4WFGJO5GU","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Behind Wheelie Bin",5
+"A2E4L4WFGJO5GU","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",26
+"A2E4L4WFGJO5GU","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Shed",3
+"A2E4L4WFGJO5GU","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Neighbor",1
+"A2E4L4WFGJO5GU","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Garden",2
+"A2E4L4WFGJO5GU","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Mail Room Clerk",2
+"A2E4L4WFGJO5GU","Compliant","Compliant","Mail Slot",26
+"A2E4L4WFGJO5GU","Compliant","Compliant","Doorstep",133
+"A2E4L4WFGJO5GU","Compliant","Compliant","Garden",5
+"A2E4L4WFGJO5GU","Compliant","Compliant","Customer Unavailable",8
+"A2E4L4WFGJO5GU","Compliant","Compliant","Receptionist",128
+"A2E4L4WFGJO5GU","Compliant","Compliant","Safe Location",66
+"A2E4L4WFGJO5GU","Compliant","Compliant","Store",18
+"A2E4L4WFGJO5GU","Compliant","Compliant","Household Member",442
+"A2E4L4WFGJO5GU","Compliant","Compliant","Business Closed",5
+"A2E4L4WFGJO5GU","Compliant","Compliant","Inaccessible Delivery Location",5
+"A2E4L4WFGJO5GU","Compliant","Compliant","Neighbor",6
+"A2E4L4WFGJO5GU","Compliant","Compliant","Address Not Found",1
+"A2E4L4WFGJO5GU","Compliant","Compliant","Shed",7
+"A2E4L4WFGJO5GU","Compliant","Compliant","Otp Not Available",2
+"A2E4L4WFGJO5GU","Compliant","Compliant","Behind Wheelie Bin",7
+"A2E4L4WFGJO5GU","Delivery Misses - DNR Risk","Contact Miss","Doorstep",15
+"A2E4L4WFGJO5GU","Delivery Misses - DNR Risk","Contact Miss","Safe Location",5
+"A2E4L4WFGJO5GU","Delivery Misses - DNR Risk","Contact Miss","Behind Wheelie Bin",1
+"A2E4L4WFGJO5GU","Delivery Misses - DNR Risk","Contact Miss","Shed",2
+"A2E4L4WFGJO5GU","Delivery Misses - DNR Risk","Contact Miss","Mail Room Clerk",3
+"A2E4L4WFGJO5GU","Delivery Misses - DNR Risk","PHR - Not Delivered To Customer Safe Place","Behind Wheelie Bin",1
+"A2E4L4WFGJO5GU","Delivery Misses - DNR Risk","PHR - Not Delivered To Customer Safe Place","Shed",1
+"A2E4L4WFGJO5GU","Delivery Misses - DNR Risk","No Photo","Safe Location",1
+"A2E4L4WFGJO5GU","Failed Attempts Misses","Attempted Outside Business Hours","Business Closed",7
+"A2E4L4WFGJO5GU","Failed Attempts Misses","Contact Miss","Address Not Found",1
+"A339A9ZQNKTNWP","Compliant","Compliant","Mail Slot",14
+"A339A9ZQNKTNWP","Compliant","Compliant","Receptionist",137
+"A339A9ZQNKTNWP","Compliant","Compliant","Household Member",25
+"A339A9ZQNKTNWP","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",4
+"A339A9ZQNKTNWP","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Receptionist",38
+"A339A9ZQNKTNWP","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",1
+"A339A9ZQNKTNWP","Delivery Misses - DNR Risk","Contact Miss","Doorstep",18
+"A339A9ZQNKTNWP","Delivery Misses - DNR Risk","Contact Miss","Safe Location",6
+"A339A9ZQNKTNWP","Delivery Misses - DNR Risk","Contact Miss","Neighbor",4
+"A339A9ZQNKTNWP","Delivery Misses - DNR Risk","Photo Defect","Receptionist",8
+"A339A9ZQNKTNWP","Delivery Misses - DNR Risk","Photo Defect","Safe Location",1
+"A339A9ZQNKTNWP","Failed Attempts Misses","Contact Miss","Customer Unavailable",2
+"A3OOLKZWWQ5WYJ","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",1
+"A3OOLKZWWQ5WYJ","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",5
+"A3OOLKZWWQ5WYJ","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Behind Wheelie Bin",1
+"A3OOLKZWWQ5WYJ","Delivery Misses - DNR Risk","Contact Miss","Shed",1
+"A3OOLKZWWQ5WYJ","Delivery Misses - DNR Risk","Contact Miss","Doorstep",91
+"A3OOLKZWWQ5WYJ","Delivery Misses - DNR Risk","Contact Miss","Neighbor",4
+"A3OOLKZWWQ5WYJ","Delivery Misses - DNR Risk","Contact Miss","Safe Location",8
+"A3OOLKZWWQ5WYJ","Delivery Misses - DNR Risk","No Photo","Doorstep",1
+"A3OOLKZWWQ5WYJ","Compliant","Compliant","Customer Unavailable",9
+"A3OOLKZWWQ5WYJ","Compliant","Compliant","Inaccessible Delivery Location",9
+"A3OOLKZWWQ5WYJ","Compliant","Compliant","Safe Location",5
+"A3OOLKZWWQ5WYJ","Compliant","Compliant","Mail Slot",32
+"A3OOLKZWWQ5WYJ","Compliant","Compliant","Receptionist",36
+"A3OOLKZWWQ5WYJ","Compliant","Compliant","Doorstep",12
+"A3OOLKZWWQ5WYJ","Compliant","Compliant","Household Member",134
+"A3OOLKZWWQ5WYJ","Compliant","Compliant","Neighbor",3
+"A3OOLKZWWQ5WYJ","Compliant","Compliant","Behind Wheelie Bin",1
+"A3OOLKZWWQ5WYJ","Compliant","Compliant","Store",1
+"A3OOLKZWWQ5WYJ","Failed Attempts Misses","Contact Miss","Customer Unavailable",4
+"A22AMOXB07D97M","Delivery Misses - DNR Risk","Contact Miss","Doorstep",11
+"A22AMOXB07D97M","Delivery Misses - DNR Risk","Contact Miss","Rear Door",1
+"A22AMOXB07D97M","Delivery Misses - DNR Risk","Contact Miss","Safe Location",1
+"A22AMOXB07D97M","Delivery Misses - DNR Risk","Contact Miss","Mail Room Clerk",8
+"A22AMOXB07D97M","Delivery Misses - DNR Risk","Photo Defect","Neighbor",1
+"A22AMOXB07D97M","Delivery Misses - DNR Risk","Photo Defect","Household Member",12
+"A22AMOXB07D97M","Delivery Misses - DNR Risk","Photo Defect","Mail Room Clerk",3
+"A22AMOXB07D97M","Compliant","Compliant","Customer Unavailable",3
+"A22AMOXB07D97M","Compliant","Compliant","Mail Slot",43
+"A22AMOXB07D97M","Compliant","Compliant","Shed",4
+"A22AMOXB07D97M","Compliant","Compliant","Store",8
+"A22AMOXB07D97M","Compliant","Compliant","Safe Location",1
+"A22AMOXB07D97M","Compliant","Compliant","Doorstep",43
+"A22AMOXB07D97M","Compliant","Compliant","Household Member",66
+"A22AMOXB07D97M","Compliant","Compliant","Receptionist",142
+"A22AMOXB07D97M","Compliant","Compliant","Mail Room Clerk",1
+"A22AMOXB07D97M","Compliant","Compliant","Everywhere Locker",21
+"A22AMOXB07D97M","Compliant","Compliant","Neighbor",4
+"A22AMOXB07D97M","Compliant","Compliant","Address Not Found",1
+"A22AMOXB07D97M","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Receptionist",3
+"A22AMOXB07D97M","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",12
+"A22AMOXB07D97M","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",1
+"A22AMOXB07D97M","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Mail Room Clerk",1
+"A22AMOXB07D97M","Failed Attempts Misses","Attempted Outside Business Hours","Business Closed",3
+"A22AMOXB07D97M","Failed Attempts Misses","Contact Miss","Customer Unavailable",3
+"A1529NLA24I6ZF","Compliant","Compliant","Address Not Found",1
+"A1529NLA24I6ZF","Compliant","Compliant","Mail Slot",17
+"A1529NLA24I6ZF","Compliant","Compliant","Customer Unavailable",2
+"A1529NLA24I6ZF","Compliant","Compliant","Doorstep",15
+"A1529NLA24I6ZF","Compliant","Compliant","Garden",1
+"A1529NLA24I6ZF","Compliant","Compliant","Store",10
+"A1529NLA24I6ZF","Compliant","Compliant","Household Member",89
+"A1529NLA24I6ZF","Compliant","Compliant","Neighbor",3
+"A1529NLA24I6ZF","Compliant","Compliant","Receptionist",13
+"A1529NLA24I6ZF","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Receptionist",7
+"A1529NLA24I6ZF","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Mail Room Clerk",1
+"A1529NLA24I6ZF","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Neighbor",2
+"A1529NLA24I6ZF","Delivery Misses - DNR Risk","Contact Miss","Doorstep",1
+"A1529NLA24I6ZF","Delivery Misses - DNR Risk","Contact Miss","Neighbor",1
+"A1529NLA24I6ZF","Failed Attempts Misses","Contact Miss","Customer Unavailable",2
+"A3R3U6H66F4LLL","Compliant","Compliant","Household Member",36
+"A3R3U6H66F4LLL","Compliant","Compliant","Neighbor",1
+"A3R3U6H66F4LLL","Compliant","Compliant","Doorstep",73
+"A3R3U6H66F4LLL","Compliant","Compliant","Behind Wheelie Bin",4
+"A3R3U6H66F4LLL","Compliant","Compliant","Safe Location",5
+"A3R3U6H66F4LLL","Compliant","Compliant","Receptionist",8
+"A3R3U6H66F4LLL","Compliant","Compliant","Garden",3
+"A3R3U6H66F4LLL","Compliant","Compliant","Mail Slot",20
+"A3R3U6H66F4LLL","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",10
+"A3R3U6H66F4LLL","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Shed",1
+"A3R3U6H66F4LLL","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Behind Wheelie Bin",1
+"A3R3U6H66F4LLL","Delivery Misses - DNR Risk","Contact Miss","Doorstep",1
+"AVGC4GFLDXJ7Z","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Shed",3
+"AVGC4GFLDXJ7Z","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",31
+"AVGC4GFLDXJ7Z","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",6
+"AVGC4GFLDXJ7Z","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Receptionist",47
+"AVGC4GFLDXJ7Z","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Mail Room Clerk",5
+"AVGC4GFLDXJ7Z","Delivery Misses - DNR Risk","Photo Defect","Household Member",3
+"AVGC4GFLDXJ7Z","Delivery Misses - DNR Risk","Contact Miss","Doorstep",14
+"AVGC4GFLDXJ7Z","Delivery Misses - DNR Risk","Contact Miss","Mail Room Clerk",5
+"AVGC4GFLDXJ7Z","Delivery Misses - DNR Risk","Contact Miss","Safe Location",3
+"AVGC4GFLDXJ7Z","Delivery Misses - DNR Risk","OTP Miss","Receptionist",1
+"AVGC4GFLDXJ7Z","Compliant","Compliant","Doorstep",108
+"AVGC4GFLDXJ7Z","Compliant","Compliant","Garage",1
+"AVGC4GFLDXJ7Z","Compliant","Compliant","Household Member",221
+"AVGC4GFLDXJ7Z","Compliant","Compliant","Mail Slot",78
+"AVGC4GFLDXJ7Z","Compliant","Compliant","Behind Wheelie Bin",1
+"AVGC4GFLDXJ7Z","Compliant","Compliant","Safe Location",21
+"AVGC4GFLDXJ7Z","Compliant","Compliant","Receptionist",140
+"AVGC4GFLDXJ7Z","Compliant","Compliant","Mail Room Clerk",10
+"AVGC4GFLDXJ7Z","Compliant","Compliant","Shed",1
+"A2RTM4K8CKM3DH","Delivery Misses - DNR Risk","Contact Miss","Mail Room Clerk",4
+"A2RTM4K8CKM3DH","Delivery Misses - DNR Risk","Contact Miss","Doorstep",2
+"A2RTM4K8CKM3DH","Delivery Misses - DNR Risk","Contact Miss","Garden",1
+"A2RTM4K8CKM3DH","Delivery Misses - DNR Risk","Contact Miss","Shed",1
+"A2RTM4K8CKM3DH","Delivery Misses - DNR Risk","Contact Miss","Safe Location",4
+"A2RTM4K8CKM3DH","Delivery Misses - DNR Risk","Photo Defect","Household Member",9
+"A2RTM4K8CKM3DH","Compliant","Compliant","Customer Unavailable",2
+"A2RTM4K8CKM3DH","Compliant","Compliant","Receptionist",60
+"A2RTM4K8CKM3DH","Compliant","Compliant","Unsafe Due To Dog",7
+"A2RTM4K8CKM3DH","Compliant","Compliant","Household Member",103
+"A2RTM4K8CKM3DH","Compliant","Compliant","Mail Slot",14
+"A2RTM4K8CKM3DH","Compliant","Compliant","Object Missing",1
+"A2RTM4K8CKM3DH","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Receptionist",13
+"A2RTM4K8CKM3DH","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",2
+"A2RTM4K8CKM3DH","Failed Attempts Misses","Attempted Outside Business Hours","Business Closed",2
+"A2RTM4K8CKM3DH","Failed Attempts Misses","Contact Miss","Customer Unavailable",1
+"ADCFDDVMID1NI","Compliant","Compliant","Neighbor",2
+"ADCFDDVMID1NI","Compliant","Compliant","Behind Wheelie Bin",4
+"ADCFDDVMID1NI","Compliant","Compliant","Doorstep",160
+"ADCFDDVMID1NI","Compliant","Compliant","Safe Location",42
+"ADCFDDVMID1NI","Compliant","Compliant","Mail Slot",47
+"ADCFDDVMID1NI","Compliant","Compliant","Mail Room Clerk",22
+"ADCFDDVMID1NI","Compliant","Compliant","Receptionist",12
+"ADCFDDVMID1NI","Compliant","Compliant","Store",4
+"ADCFDDVMID1NI","Compliant","Compliant","Customer Unavailable",23
+"ADCFDDVMID1NI","Compliant","Compliant","Household Member",186
+"ADCFDDVMID1NI","Compliant","Compliant","Garden",1
+"ADCFDDVMID1NI","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Receptionist",6
+"ADCFDDVMID1NI","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",57
+"ADCFDDVMID1NI","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Garden",1
+"ADCFDDVMID1NI","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Behind Wheelie Bin",1
+"ADCFDDVMID1NI","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",9
+"ADCFDDVMID1NI","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Mail Room Clerk",10
+"ADCFDDVMID1NI","Delivery Misses - DNR Risk","Contact Miss","Doorstep",16
+"ADCFDDVMID1NI","Delivery Misses - DNR Risk","Contact Miss","Safe Location",7
+"ADCFDDVMID1NI","Delivery Misses - DNR Risk","Contact Miss","Behind Wheelie Bin",1
+"ADCFDDVMID1NI","Delivery Misses - DNR Risk","Contact Miss","Mail Room Clerk",1
+"ADCFDDVMID1NI","Delivery Misses - DNR Risk","Photo Defect","Household Member",28
+"ADCFDDVMID1NI","Delivery Misses - DNR Risk","Photo Defect","Doorstep",1
+"ADCFDDVMID1NI","Failed Attempts Misses","Contact Miss","Customer Unavailable",3
+"A1JFGA5AXYCLPM","Compliant","Compliant","Doorstep",70
+"A1JFGA5AXYCLPM","Compliant","Compliant","Mail Slot",44
+"A1JFGA5AXYCLPM","Compliant","Compliant","Behind Wheelie Bin",6
+"A1JFGA5AXYCLPM","Compliant","Compliant","Household Member",250
+"A1JFGA5AXYCLPM","Compliant","Compliant","Object Missing",1
+"A1JFGA5AXYCLPM","Compliant","Compliant","Safe Location",21
+"A1JFGA5AXYCLPM","Compliant","Compliant","Neighbor",6
+"A1JFGA5AXYCLPM","Compliant","Compliant","Customer Unavailable",6
+"A1JFGA5AXYCLPM","Compliant","Compliant","Receptionist",2
+"A1JFGA5AXYCLPM","Compliant","Compliant","Shed",1
+"A1JFGA5AXYCLPM","Delivery Misses - DNR Risk","Photo Defect","Household Member",7
+"A1JFGA5AXYCLPM","Delivery Misses - DNR Risk","Contact Miss","Doorstep",5
+"A1JFGA5AXYCLPM","Delivery Misses - DNR Risk","Contact Miss","Safe Location",3
+"A1JFGA5AXYCLPM","Delivery Misses - DNR Risk","Contact Miss","Shed",1
+"A1JFGA5AXYCLPM","Delivery Misses - DNR Risk","PHR - Not Delivered To Customer Safe Place","Behind Wheelie Bin",1
+"A1JFGA5AXYCLPM","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Neighbor",4
+"A1JFGA5AXYCLPM","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Doorstep",19
+"A1JFGA5AXYCLPM","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Receptionist",1
+"A1JFGA5AXYCLPM","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Garden",1
+"A1JFGA5AXYCLPM","Delivery Misses - Efficiency Risk","Not Delivered to Mailbox Miss","Safe Location",8
+"A1BPEI0S6DNFQN","Delivery Misses - DNR Risk","Contact Miss","Neighbor",3
+"A1BPEI0S6DNFQN","Delivery Misses - DNR Risk","Contact Miss","Shed",3
+"A1BPEI0S6DNFQN","Delivery Misses - DNR Risk","Contact Miss","Rear Door",1
+"A1BPEI0S6DNFQN","Compliant","Compliant","Mail Slot",6
+"A1BPEI0S6DNFQN","Compliant","Compliant","Household Member",127
+"A1BPEI0S6DNFQN","Compliant","Compliant","Customer Unavailable",1
+"A1BPEI0S6DNFQN","Compliant","Compliant","Store",2
