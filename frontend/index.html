@@ -496,10 +496,9 @@
        add-on; does not modify the app bundle. Shown when a user is signed in. -->
   <script>
   (function(){
-    function signedIn(){ try{ return !!(localStorage.getItem("business_user")||localStorage.getItem("base44_access_token")); }catch(e){ return false; } }
     function mount(){
       if(document.getElementById("met-ops-launcher")) return;
-      if(!signedIn()) return;
+      if(!document.body) return;
       var a=document.createElement("a");
       a.id="met-ops-launcher"; a.href="/ops"; a.textContent="📋 Claims & PCNs";
       a.title="Open the Claims & PCN automation panel";
