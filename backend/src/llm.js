@@ -133,8 +133,7 @@ async function geminiComplete({ prompt, attachments, maxTokens }) {
   let lastErr = "";
   for (let ci = 0; ci < candidates.length; ci++) {
     let model = candidates[ci];
-    // Up to 3 attempts per model with backoff for transient 503/429 overloads.
-    for (let attempt = 0; attempt < 3; attempt++) {
+    for (let attempt = 0; attempt < 2; attempt++) {
       const resp = await geminiCall(apiKey, model, parts, maxTokens);
       if (resp.ok) {
         resolvedGeminiModel = model; // remember the working one
@@ -143,17 +142,19 @@ async function geminiComplete({ prompt, attachments, maxTokens }) {
       }
       const body = await resp.text();
       lastErr = `Gemini ${resp.status} (model ${model}): ${body.slice(0, 160)}`;
+      // Quota exhausted: retrying or switching models does NOT help (quota is
+      // per-project across models) and only wastes more. Fail fast and clearly.
+      if (resp.status === 429 || /quota|exceeded|rate limit/i.test(body)) {
+        const e = new Error("GEMINI_QUOTA: Google Gemini free-tier quota is exhausted. It resets daily. To avoid this, watch only a 'Claims' label (not the whole inbox), or switch to an Anthropic key (set LLM_PROVIDER=anthropic).");
+        e.statusCode = 429; throw e;
+      }
       if (resp.status === 404) {
-        // Stale id — Google often names the replacement; try it next.
         const suggested = (body.match(/models\/([a-z0-9.\-]+)/i) || [])[1];
         if (suggested && suggested !== model && !candidates.includes(suggested)) candidates.splice(ci + 1, 0, suggested);
         break; // move to next candidate
       }
-      if ((resp.status === 503 || resp.status === 429) && attempt < 2) {
-        await sleep(1500 * (attempt + 1)); // 1.5s, 3s backoff
-        continue; // retry same model
-      }
-      break; // non-retryable or out of attempts → next candidate
+      if (resp.status === 503 && attempt < 1) { await sleep(2000); continue; } // one backoff for transient overload
+      break; // next candidate
     }
   }
   const e = new Error(lastErr || "Gemini request failed"); e.statusCode = 502; throw e;

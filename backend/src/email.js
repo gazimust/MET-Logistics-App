@@ -220,24 +220,35 @@ export async function testConnection(override) {
     c = await getConfig();
   }
   if (!c.user || !c.pass) return { ok: false, error: "No email/password provided." };
+  const folder = (override && override.folder) || c.folder || "INBOX";
   const client = new ImapFlow({ host: c.host, port: c.port, secure: true, auth: { user: c.user, pass: c.pass }, logger: false });
   try {
     await client.connect();
-    const mb = await client.status("INBOX", { messages: true });
+    // Open the folder the same way the poller does (status() is unreliable on
+    // some Gmail setups and surfaces as a generic "Command failed").
+    let count = null;
+    const lock = await client.getMailboxLock(folder);
+    try { count = client.mailbox && client.mailbox.exists != null ? client.mailbox.exists : null; }
+    finally { lock.release(); }
     await client.logout();
-    return { ok: true, inbox_messages: mb.messages ?? null, user: c.user };
+    return { ok: true, inbox_messages: count, user: c.user, folder };
   } catch (e) {
+    try { await client.logout(); } catch {}
     return { ok: false, error: friendlyImapError(e.message) };
   }
 }
 
 function friendlyImapError(msg) {
   const m = (msg || "").toLowerCase();
-  if (m.includes("invalid credentials") || m.includes("authenticationfailed") || m.includes("auth"))
+  if (m.includes("invalid credentials") || m.includes("authenticationfailed") || m.includes("auth") || m.includes("[authenticationfailed]"))
     return "Login failed — check the email address and that you used a Gmail App Password (not your normal password), with 2-Step Verification on.";
-  if (m.includes("enotfound") || m.includes("timeout") || m.includes("econn"))
+  if (m.includes("nonexistent") || m.includes("does not exist") || m.includes("unknown mailbox") || m.includes("[nonexistent]"))
+    return "That folder/label was not found on the account — check the Folder/label value (use INBOX, or an exact Gmail label name).";
+  if (m.includes("enotfound") || m.includes("timeout") || m.includes("econn") || m.includes("getaddrinfo"))
     return "Could not reach the mail server — check the provider/host settings.";
-  return msg;
+  if (m.includes("command failed"))
+    return "The mail server rejected the request — usually a wrong App Password or the label name. Re-enter the App Password (16 chars) and check the folder/label.";
+  return msg || "Connection failed.";
 }
 
 let pollTimer = null;

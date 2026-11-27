@@ -255,9 +255,10 @@ async function loadEmailConfig(){
     $("#eUser").value = c.user || "";
     $("#eFolder").value = c.folder || "INBOX";
     $("#ePass").placeholder = c.has_password ? "•••••• (saved — leave blank to keep)" : "App password";
-    if(c.provider==="other"){ $("#eOther").classList.remove("hidden");
-      $("#eImapHost").value=c.imap_host||""; $("#eImapPort").value=c.imap_port||""; $("#eSmtpHost").value=c.smtp_host||""; $("#eSmtpPort").value=c.smtp_port||""; }
-    $("#eState").innerHTML = c.configured ? `<span class="pill ok">connected${c.source==="ui"?"":" (via server config)"}</span>` : `<span class="pill warn">not connected</span>`;
+    const isOther = c.provider==="other";
+    $("#eOther").classList.toggle("hidden", !isOther);
+    if(isOther){ $("#eImapHost").value=c.imap_host||""; $("#eImapPort").value=c.imap_port||""; $("#eSmtpHost").value=c.smtp_host||""; $("#eSmtpPort").value=c.smtp_port||""; }
+    $("#eState").innerHTML = c.configured ? `<span class="pill ok">✓ connected${c.source==="ui"?"":" (via server config)"}</span>` : `<span class="pill warn">not connected — enter details and Save</span>`;
   } catch(e){ /* ignore */ }
 }
 function emailPayload(){
