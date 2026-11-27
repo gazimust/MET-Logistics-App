@@ -87,7 +87,9 @@
         <div><label>Provider</label><select id="eProvider" style="width:100%"><option value="gmail">Gmail / Google Workspace</option><option value="outlook">Outlook / Microsoft 365</option><option value="other">Other (IMAP)</option></select></div>
         <div><label>Email address</label><input id="eUser" style="width:100%" placeholder="claims@yourcompany.com" autocomplete="off" /></div>
         <div><label>App password</label><input id="ePass" type="password" style="width:100%" placeholder="leave blank to keep existing" autocomplete="off" /></div>
+        <div><label>Folder/label to watch</label><input id="eFolder" style="width:100%" placeholder="INBOX (or a Gmail label e.g. Claims)" /></div>
       </div>
+      <p class="muted" style="font-size:12px;margin-top:-4px">Tip: on a busy personal inbox, create a Gmail filter that labels claim/PCN emails (e.g. <b>Claims</b>) and put that label here — so only those get processed (saves AI quota and avoids junk).</p>
       <div id="eOther" class="grid2 hidden" style="margin-bottom:10px">
         <div><label>IMAP host</label><input id="eImapHost" style="width:100%" placeholder="imap.example.com" /></div>
         <div><label>IMAP port</label><input id="eImapPort" style="width:100%" placeholder="993" /></div>
@@ -251,6 +253,7 @@ async function loadEmailConfig(){
     const c = await api("/api/ops/email-config");
     $("#eProvider").value = c.provider || "gmail";
     $("#eUser").value = c.user || "";
+    $("#eFolder").value = c.folder || "INBOX";
     $("#ePass").placeholder = c.has_password ? "•••••• (saved — leave blank to keep)" : "App password";
     if(c.provider==="other"){ $("#eOther").classList.remove("hidden");
       $("#eImapHost").value=c.imap_host||""; $("#eImapPort").value=c.imap_port||""; $("#eSmtpHost").value=c.smtp_host||""; $("#eSmtpPort").value=c.smtp_port||""; }
@@ -258,7 +261,7 @@ async function loadEmailConfig(){
   } catch(e){ /* ignore */ }
 }
 function emailPayload(){
-  const p = { provider:$("#eProvider").value, user:$("#eUser").value.trim(), password:$("#ePass").value };
+  const p = { provider:$("#eProvider").value, user:$("#eUser").value.trim(), password:$("#ePass").value, folder:($("#eFolder").value||"INBOX").trim() };
   if(p.provider==="other"){ p.imap_host=$("#eImapHost").value.trim(); p.imap_port=+$("#eImapPort").value||undefined; p.smtp_host=$("#eSmtpHost").value.trim(); p.smtp_port=+$("#eSmtpPort").value||undefined; }
   return p;
 }

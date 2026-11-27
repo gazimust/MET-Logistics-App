@@ -32,6 +32,7 @@ export async function getConfig() {
       pass: (decrypt(stored.pass_enc) || "").replace(/\s+/g, ""),
       smtp_host: stored.smtp_host || prov.smtp_host || "smtp.gmail.com",
       smtp_port: stored.smtp_port || prov.smtp_port || 465,
+      folder: stored.folder || "INBOX",
     };
     return cachedCfg;
   }
@@ -48,6 +49,7 @@ export async function getConfig() {
     pass: envPass,
     smtp_host: process.env.SMTP_HOST || "smtp.gmail.com",
     smtp_port: parseInt(process.env.SMTP_PORT || "465", 10),
+    folder: process.env.IMAP_FOLDER || "INBOX",
   };
   return cachedCfg;
 }
@@ -62,6 +64,7 @@ export async function saveConfig({ provider = "gmail", user, password, imap_host
     imap_port: imap_port || prov.imap_port || null,
     smtp_host: smtp_host || prov.smtp_host || null,
     smtp_port: smtp_port || prov.smtp_port || null,
+    folder: (arguments[0].folder || "INBOX").trim() || "INBOX",
     updated_date: new Date().toISOString(),
   };
   if (password) data.pass_enc = encrypt(password.replace(/\s+/g, ""));
@@ -111,7 +114,7 @@ async function markProcessed(messageId, info) {
 }
 
 /** Poll the inbox once; process unseen messages. Returns a summary. */
-export async function pollInbox({ markSeen = true, limit = 25 } = {}) {
+export async function pollInbox({ markSeen = true, limit = 15 } = {}) {
   const c = await getConfig();
   if (!c.user || !c.pass) return { ok: false, error: "email not configured" };
   const client = new ImapFlow({
@@ -121,7 +124,7 @@ export async function pollInbox({ markSeen = true, limit = 25 } = {}) {
   const results = [];
   try {
     await client.connect();
-    const lock = await client.getMailboxLock("INBOX");
+    const lock = await client.getMailboxLock(c.folder || "INBOX");
     try {
       const unseen = await client.search({ seen: false }, { uid: true });
       const uids = (unseen || []).slice(-limit);
@@ -170,9 +173,9 @@ export async function diagnoseRecent({ limit = 10 } = {}) {
   const out = [];
   try {
     await client.connect();
-    const lock = await client.getMailboxLock("INBOX");
+    const lock = await client.getMailboxLock(c.folder || "INBOX");
     try {
-      const status = await client.status("INBOX", { messages: true });
+      const status = await client.status(c.folder || "INBOX", { messages: true });
       const total = status.messages || 0;
       if (total > 0) {
         const start = Math.max(1, total - limit + 1);

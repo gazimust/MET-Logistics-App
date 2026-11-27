@@ -68,6 +68,45 @@ async function anthropicComplete({ prompt, attachments, maxTokens }) {
   return (data.content || []).map((c) => c.text || "").join("").trim();
 }
 
+let resolvedGeminiModel = null;
+
+// Discover a model this API key can actually use (Google retires/renames model
+// IDs). Prefer a current multimodal "flash" model. Cached after first success.
+export async function resolveGeminiModel(apiKey, { force = false } = {}) {
+  if (!force && resolvedGeminiModel) return resolvedGeminiModel;
+  if (!force && process.env.GEMINI_MODEL) { resolvedGeminiModel = process.env.GEMINI_MODEL; return resolvedGeminiModel; }
+  const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models?key=${encodeURIComponent(apiKey)}&pageSize=200`);
+  if (!r.ok) { const t = await r.text(); const e = new Error(`Gemini list-models ${r.status}: ${t.slice(0, 200)}`); e.statusCode = 502; throw e; }
+  const d = await r.json();
+  const names = (d.models || [])
+    .filter((m) => (m.supportedGenerationMethods || []).includes("generateContent"))
+    .map((m) => (m.name || "").replace(/^models\//, ""))
+    .filter((n) => /flash/i.test(n) && !/(vision|embedding|aqa|live|tts|image)/i.test(n));
+  resolvedGeminiModel =
+    names.find((n) => /2\.5-flash$/.test(n)) ||
+    names.find((n) => /2\.0-flash$/.test(n)) ||
+    names.find((n) => /2\.5-flash/.test(n)) ||
+    names.find((n) => /flash-latest/.test(n)) ||
+    names[0] ||
+    "gemini-2.5-flash";
+  return resolvedGeminiModel;
+}
+
+export async function listGeminiModels(apiKey) {
+  const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models?key=${encodeURIComponent(apiKey)}&pageSize=200`);
+  if (!r.ok) return { ok: false, status: r.status, error: (await r.text()).slice(0, 300) };
+  const d = await r.json();
+  return { ok: true, models: (d.models || []).filter((m) => (m.supportedGenerationMethods || []).includes("generateContent")).map((m) => (m.name || "").replace(/^models\//, "")) };
+}
+
+async function geminiCall(apiKey, model, parts, maxTokens) {
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(apiKey)}`;
+  return fetch(url, {
+    method: "POST", headers: { "content-type": "application/json" },
+    body: JSON.stringify({ contents: [{ parts }], generationConfig: { maxOutputTokens: maxTokens, temperature: 0.2 } }),
+  });
+}
+
 async function geminiComplete({ prompt, attachments, maxTokens }) {
   const apiKey = process.env.GEMINI_API_KEY;
   if (!apiKey) { const e = new Error("GEMINI_API_KEY not configured"); e.statusCode = 503; throw e; }
@@ -76,12 +115,16 @@ async function geminiComplete({ prompt, attachments, maxTokens }) {
     const mime = attMime(att); if (!mime) continue;
     parts.push({ inline_data: { mime_type: mime, data: b64(att.content) } });
   }
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${geminiModel()}:generateContent?key=${encodeURIComponent(apiKey)}`;
-  const resp = await fetch(url, {
-    method: "POST", headers: { "content-type": "application/json" },
-    body: JSON.stringify({ contents: [{ parts }], generationConfig: { maxOutputTokens: maxTokens, temperature: 0.2 } }),
-  });
-  if (!resp.ok) { const t = await resp.text(); const e = new Error(`Gemini ${resp.status}: ${t.slice(0, 200)}`); e.statusCode = 502; throw e; }
+  let model = await resolveGeminiModel(apiKey);
+  let resp = await geminiCall(apiKey, model, parts, maxTokens);
+  if (resp.status === 404) {
+    // Model name stale — rediscover and retry once.
+    console.warn(`[llm] Gemini model "${model}" returned 404; rediscovering…`);
+    model = await resolveGeminiModel(apiKey, { force: true });
+    console.warn(`[llm] retrying with Gemini model "${model}"`);
+    resp = await geminiCall(apiKey, model, parts, maxTokens);
+  }
+  if (!resp.ok) { const t = await resp.text(); const e = new Error(`Gemini ${resp.status} (model ${model}): ${t.slice(0, 200)}`); e.statusCode = 502; throw e; }
   const data = await resp.json();
   const cand = data.candidates?.[0];
   return (cand?.content?.parts || []).map((p) => p.text || "").join("").trim();

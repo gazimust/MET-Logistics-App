@@ -6,7 +6,7 @@ import { emailStatus, pollInbox, sendTestEmail, emailConfigured, diagnoseRecent,
 import { extractFromEmail } from "./extract.js";
 import { ingestExtraction } from "./ingest.js";
 import { findDriverForVehicleOnDate } from "./matching.js";
-import { llmInfo } from "./llm.js";
+import { llmInfo, listGeminiModels, resolveGeminiModel } from "./llm.js";
 
 export const opsRouter = express.Router();
 const upload = multer({ storage: multer.memoryStorage(), limits: { fileSize: 25 * 1024 * 1024 } });
@@ -57,13 +57,24 @@ opsRouter.post("/test-email", async (req, res, next) => {
   } catch (e) { next(e); }
 });
 
+// --- LLM diagnostics: which models does the key support? -------------------
+opsRouter.get("/llm-models", async (_req, res, next) => {
+  try {
+    const key = process.env.GEMINI_API_KEY;
+    if (!key) return res.json({ provider: llmInfo().provider, note: "No GEMINI_API_KEY set." });
+    const list = await listGeminiModels(key);
+    let chosen = null; try { chosen = await resolveGeminiModel(key, { force: true }); } catch {}
+    res.json({ provider: "gemini", chosen, ...list });
+  } catch (e) { next(e); }
+});
+
 // --- email connection (link an inbox from the UI) --------------------------
 opsRouter.get("/email-config", async (_req, res, next) => {
   try {
     const c = await getConfig();
     res.json({
       configured: !!(c.user && c.pass), source: c.source, provider: c.provider,
-      user: c.user || "", has_password: !!c.pass,
+      user: c.user || "", has_password: !!c.pass, folder: c.folder || "INBOX",
       imap_host: c.host, imap_port: c.port, smtp_host: c.smtp_host, smtp_port: c.smtp_port,
     });
   } catch (e) { next(e); }
