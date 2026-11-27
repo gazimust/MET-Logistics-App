@@ -82,13 +82,13 @@ export async function resolveGeminiModel(apiKey, { force = false } = {}) {
     .filter((m) => (m.supportedGenerationMethods || []).includes("generateContent"))
     .map((m) => (m.name || "").replace(/^models\//, ""))
     .filter((n) => /flash/i.test(n) && !/(vision|embedding|aqa|live|tts|image)/i.test(n));
-  resolvedGeminiModel =
-    names.find((n) => /2\.5-flash$/.test(n)) ||
-    names.find((n) => /2\.0-flash$/.test(n)) ||
-    names.find((n) => /2\.5-flash/.test(n)) ||
-    names.find((n) => /flash-latest/.test(n)) ||
-    names[0] ||
-    "gemini-2.5-flash";
+  // Prefer a "latest" alias; otherwise the highest version number, preferring
+  // stable names over -exp/-preview. Google retires older ids over time.
+  const latest = names.find((n) => /^gemini-flash-latest$/.test(n)) || names.find((n) => /flash-latest$/.test(n));
+  const ver = (n) => { const m = n.match(/gemini-(\d+)\.(\d+)/); return m ? parseFloat(`${m[1]}.${m[2]}`) : 0; };
+  const stable = (n) => (/-(exp|preview|thinking)/i.test(n) ? 0 : 1);
+  const ranked = [...names].sort((a, b) => (ver(b) - ver(a)) || (stable(b) - stable(a)) || a.length - b.length);
+  resolvedGeminiModel = latest || ranked[0] || "gemini-flash-latest";
   return resolvedGeminiModel;
 }
 
@@ -118,11 +118,15 @@ async function geminiComplete({ prompt, attachments, maxTokens }) {
   let model = await resolveGeminiModel(apiKey);
   let resp = await geminiCall(apiKey, model, parts, maxTokens);
   if (resp.status === 404) {
-    // Model name stale — rediscover and retry once.
-    console.warn(`[llm] Gemini model "${model}" returned 404; rediscovering…`);
-    model = await resolveGeminiModel(apiKey, { force: true });
-    console.warn(`[llm] retrying with Gemini model "${model}"`);
+    // Model id stale. Google's error usually names the replacement explicitly
+    // ("use models/gemini-X-flash"); honor that, else rediscover by version.
+    const body = await resp.clone().text();
+    const suggested = (body.match(/models\/([a-z0-9.\-]+)/i) || [])[1];
+    const next = suggested && suggested !== model ? suggested : await resolveGeminiModel(apiKey, { force: true });
+    console.warn(`[llm] Gemini model "${model}" 404; switching to "${next}"`);
+    model = next;
     resp = await geminiCall(apiKey, model, parts, maxTokens);
+    if (resp.ok) resolvedGeminiModel = model; // remember the working one
   }
   if (!resp.ok) { const t = await resp.text(); const e = new Error(`Gemini ${resp.status} (model ${model}): ${t.slice(0, 200)}`); e.statusCode = 502; throw e; }
   const data = await resp.json();
