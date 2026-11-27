@@ -2,7 +2,7 @@ import express from "express";
 import multer from "multer";
 import { query } from "./db.js";
 import { requireAuth, optionalAuth } from "./auth.js";
-import { emailStatus, pollInbox, sendTestEmail, emailConfigured } from "./email.js";
+import { emailStatus, pollInbox, sendTestEmail, emailConfigured, diagnoseRecent } from "./email.js";
 import { extractFromEmail } from "./extract.js";
 import { ingestExtraction } from "./ingest.js";
 import { findDriverForVehicleOnDate } from "./matching.js";
@@ -54,6 +54,14 @@ opsRouter.post("/test-email", async (req, res, next) => {
   try {
     if (!emailConfigured()) return res.status(400).json({ ok: false, error: "Email not connected. Set IMAP_USER/IMAP_PASSWORD." });
     res.json(await sendTestEmail(req.body || {}));
+  } catch (e) { next(e); }
+});
+
+// --- diagnose: classify recent inbox messages without storing anything ------
+opsRouter.post("/diagnose", async (req, res, next) => {
+  try {
+    if (!emailConfigured()) return res.status(400).json({ ok: false, error: "Email not connected." });
+    res.json(await diagnoseRecent({ limit: Math.min(parseInt(req.body?.limit || 10, 10), 25) }));
   } catch (e) { next(e); }
 });
 

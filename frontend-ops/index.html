@@ -73,6 +73,7 @@
         <div class="status" id="statusLine">Loading status…</div>
         <div class="row">
           <button id="pollBtn" class="ghost">Check inbox now</button>
+          <button id="diagBtn" class="ghost">Diagnose inbox</button>
           <button id="refreshBtn" class="sec">Refresh</button>
         </div>
       </div>
@@ -222,6 +223,19 @@ async function quickTest(){
     flash(`Created ${r.entity} — ${m}.`); await refresh();
   } catch(e){ flash(e.message,false); }
 }
+async function diagnose(){
+  try { $("#diagBtn").disabled=true;
+    const r = await api("/api/ops/diagnose",{method:"POST",body:JSON.stringify({limit:10})});
+    if(r.ok===false) throw new Error(r.error);
+    const rows = r.messages||[];
+    const html = `<h2>Inbox diagnosis — how the AI reads your last ${rows.length} email(s)</h2>`+
+      (rows.length? `<table><thead><tr><th>Subject</th><th>From</th><th>Attach</th><th>AI says</th><th>Reg</th><th>Date</th></tr></thead><tbody>`+
+      rows.map(m=>`<tr><td>${esc((m.subject||'—').slice(0,55))}</td><td>${esc((m.from||'—').slice(0,30))}</td><td>${m.attachments||0}</td><td>${m.error?('<span class="pill warn">error</span> '+esc(m.error.slice(0,40))):'<b>'+esc(m.classified||'?')+'</b> ('+(m.confidence??'?')+')'}</td><td>${esc(m.vehicle_registration||'—')}</td><td>${esc(m.incident_date||'—')}</td></tr>`).join('')+
+      `</tbody></table><p class="muted" style="margin-top:8px">This is read-only — it doesn't file anything. "insurance_claim" and "pcn" are what get filed; "other" lands in Needs review.</p>`
+      : `<p class="muted">No messages in the inbox.</p>`);
+    $("#tableWrap").innerHTML = html;
+  } catch(e){ flash(e.message,false); } finally { $("#diagBtn").disabled=false; }
+}
 async function pollNow(){
   try { $("#pollBtn").disabled=true; const r = await api("/api/ops/poll",{method:"POST",body:"{}"});
     if(r.ok===false) throw new Error(r.error);
@@ -245,6 +259,7 @@ $("#p").addEventListener("keydown", e=>{ if(e.key==="Enter") login(); });
 $("#logout").onclick = logout;
 $("#refreshBtn").onclick = refresh;
 $("#pollBtn").onclick = pollNow;
+$("#diagBtn").onclick = diagnose;
 $("#sendEmailBtn").onclick = sendTestEmail;
 $("#quickBtn").onclick = quickTest;
 $("#scanBtn").onclick = scan;

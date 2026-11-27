@@ -77,8 +77,10 @@ export async function pollInbox({ markSeen = true, limit = 25 } = {}) {
           });
           await markProcessed(messageId, { entity, record_id: record.id, type: ex.document_type });
           results.push({ subject: parsed.subject, type: ex.document_type, entity, record_id: record.id, matched_driver: match?.driver_name || null });
+          console.log(`[email] "${(parsed.subject || "").slice(0, 60)}" from=${parsed.from?.text || "?"} att=${(parsed.attachments || []).length} -> classified=${ex.document_type} conf=${ex.confidence} reg=${ex.vehicle_registration || "-"} date=${ex.incident_date || "-"} -> ${entity} driver=${match?.driver_name || "unmatched"}`);
           if (markSeen) await client.messageFlagsAdd(uid, ["\\Seen"], { uid: true });
         } catch (e) {
+          console.error(`[email] processing failed for "${(parsed.subject || "").slice(0, 60)}": ${e.message}`);
           results.push({ subject: parsed.subject, error: e.message });
         }
       }
@@ -92,6 +94,42 @@ export async function pollInbox({ markSeen = true, limit = 25 } = {}) {
   }
   lastPoll = { at: new Date().toISOString(), processed: results.length, results };
   return { ok: true, processed: results.length, results };
+}
+
+/** Classify the most recent messages WITHOUT creating records (diagnostics). */
+export async function diagnoseRecent({ limit = 10 } = {}) {
+  if (!emailConfigured()) return { ok: false, error: "email not configured" };
+  const c = cfg();
+  const client = new ImapFlow({ host: c.host, port: c.port, secure: c.secure, auth: { user: c.user, pass: c.pass }, logger: false });
+  const out = [];
+  try {
+    await client.connect();
+    const lock = await client.getMailboxLock("INBOX");
+    try {
+      const status = await client.status("INBOX", { messages: true });
+      const total = status.messages || 0;
+      if (total > 0) {
+        const start = Math.max(1, total - limit + 1);
+        for await (const msg of client.fetch(`${start}:*`, { source: true })) {
+          if (!msg.source) continue;
+          const parsed = await simpleParser(msg.source);
+          try {
+            const ex = await extractFromEmail({
+              subject: parsed.subject || "", text: parsed.text || parsed.html || "",
+              attachments: (parsed.attachments || []).map((a) => ({ filename: a.filename, contentType: a.contentType, content: a.content })),
+            });
+            out.push({ subject: parsed.subject, from: parsed.from?.text, attachments: (parsed.attachments || []).length,
+              classified: ex.document_type, confidence: ex.confidence, reference: ex.reference,
+              vehicle_registration: ex.vehicle_registration, incident_date: ex.incident_date });
+          } catch (e) {
+            out.push({ subject: parsed.subject, from: parsed.from?.text, error: e.message });
+          }
+        }
+      }
+    } finally { lock.release(); }
+    await client.logout();
+  } catch (e) { return { ok: false, error: e.message }; }
+  return { ok: true, messages: out.reverse() };
 }
 
 let pollTimer = null;
