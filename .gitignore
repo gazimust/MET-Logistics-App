@@ -8,3 +8,4 @@ backend/.env
 backend/uploads/
 .DS_Store
 .ops-*.png
+.launcher.png
