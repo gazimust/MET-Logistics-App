@@ -69,6 +69,21 @@ async function anthropicComplete({ prompt, attachments, maxTokens }) {
 }
 
 let resolvedGeminiModel = null;
+let resolvedGeminiCandidates = [];
+
+// Rank flash models: concrete highest-version first (a specific id like
+// gemini-3.8-flash is usually less overloaded than the shared -latest alias),
+// then the -latest alias, then anything else. Returns an ordered candidate list.
+function rankGeminiModels(names) {
+  const ver = (n) => { const m = n.match(/gemini-(\d+)\.(\d+)/); return m ? parseFloat(`${m[1]}.${m[2]}`) : 0; };
+  const stable = (n) => (/-(exp|preview|thinking)/i.test(n) ? 0 : 1);
+  const concrete = names.filter((n) => !/latest$/.test(n));
+  const aliases = names.filter((n) => /latest$/.test(n));
+  concrete.sort((a, b) => (ver(b) - ver(a)) || (stable(b) - stable(a)) || a.length - b.length);
+  return [...concrete, ...aliases];
+}
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // Discover a model this API key can actually use (Google retires/renames model
 // IDs). Prefer a current multimodal "flash" model. Cached after first success.
@@ -84,11 +99,8 @@ export async function resolveGeminiModel(apiKey, { force = false } = {}) {
     .filter((n) => /flash/i.test(n) && !/(vision|embedding|aqa|live|tts|image)/i.test(n));
   // Prefer a "latest" alias; otherwise the highest version number, preferring
   // stable names over -exp/-preview. Google retires older ids over time.
-  const latest = names.find((n) => /^gemini-flash-latest$/.test(n)) || names.find((n) => /flash-latest$/.test(n));
-  const ver = (n) => { const m = n.match(/gemini-(\d+)\.(\d+)/); return m ? parseFloat(`${m[1]}.${m[2]}`) : 0; };
-  const stable = (n) => (/-(exp|preview|thinking)/i.test(n) ? 0 : 1);
-  const ranked = [...names].sort((a, b) => (ver(b) - ver(a)) || (stable(b) - stable(a)) || a.length - b.length);
-  resolvedGeminiModel = latest || ranked[0] || "gemini-flash-latest";
+  resolvedGeminiCandidates = rankGeminiModels(names);
+  resolvedGeminiModel = resolvedGeminiCandidates[0] || "gemini-flash-latest";
   return resolvedGeminiModel;
 }
 
@@ -115,21 +127,34 @@ async function geminiComplete({ prompt, attachments, maxTokens }) {
     const mime = attMime(att); if (!mime) continue;
     parts.push({ inline_data: { mime_type: mime, data: b64(att.content) } });
   }
-  let model = await resolveGeminiModel(apiKey);
-  let resp = await geminiCall(apiKey, model, parts, maxTokens);
-  if (resp.status === 404) {
-    // Model id stale. Google's error usually names the replacement explicitly
-    // ("use models/gemini-X-flash"); honor that, else rediscover by version.
-    const body = await resp.clone().text();
-    const suggested = (body.match(/models\/([a-z0-9.\-]+)/i) || [])[1];
-    const next = suggested && suggested !== model ? suggested : await resolveGeminiModel(apiKey, { force: true });
-    console.warn(`[llm] Gemini model "${model}" 404; switching to "${next}"`);
-    model = next;
-    resp = await geminiCall(apiKey, model, parts, maxTokens);
-    if (resp.ok) resolvedGeminiModel = model; // remember the working one
+  await resolveGeminiModel(apiKey);
+  // Candidate models to try in order (primary first, then fallbacks).
+  const candidates = resolvedGeminiCandidates.length ? [...resolvedGeminiCandidates] : [resolvedGeminiModel || "gemini-flash-latest"];
+  let lastErr = "";
+  for (let ci = 0; ci < candidates.length; ci++) {
+    let model = candidates[ci];
+    // Up to 3 attempts per model with backoff for transient 503/429 overloads.
+    for (let attempt = 0; attempt < 3; attempt++) {
+      const resp = await geminiCall(apiKey, model, parts, maxTokens);
+      if (resp.ok) {
+        resolvedGeminiModel = model; // remember the working one
+        const data = await resp.json();
+        return (data.candidates?.[0]?.content?.parts || []).map((p) => p.text || "").join("").trim();
+      }
+      const body = await resp.text();
+      lastErr = `Gemini ${resp.status} (model ${model}): ${body.slice(0, 160)}`;
+      if (resp.status === 404) {
+        // Stale id — Google often names the replacement; try it next.
+        const suggested = (body.match(/models\/([a-z0-9.\-]+)/i) || [])[1];
+        if (suggested && suggested !== model && !candidates.includes(suggested)) candidates.splice(ci + 1, 0, suggested);
+        break; // move to next candidate
+      }
+      if ((resp.status === 503 || resp.status === 429) && attempt < 2) {
+        await sleep(1500 * (attempt + 1)); // 1.5s, 3s backoff
+        continue; // retry same model
+      }
+      break; // non-retryable or out of attempts → next candidate
+    }
   }
-  if (!resp.ok) { const t = await resp.text(); const e = new Error(`Gemini ${resp.status} (model ${model}): ${t.slice(0, 200)}`); e.statusCode = 502; throw e; }
-  const data = await resp.json();
-  const cand = data.candidates?.[0];
-  return (cand?.content?.parts || []).map((p) => p.text || "").join("").trim();
+  const e = new Error(lastErr || "Gemini request failed"); e.statusCode = 502; throw e;
 }

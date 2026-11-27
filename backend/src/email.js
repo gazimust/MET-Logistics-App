@@ -150,7 +150,15 @@ export async function pollInbox({ markSeen = true, limit = 15 } = {}) {
           if (markSeen) await client.messageFlagsAdd(uid, ["\\Seen"], { uid: true });
         } catch (e) {
           console.error(`[email] processing failed for "${(parsed.subject || "").slice(0, 60)}": ${e.message}`);
+          // Record it once and mark handled so it isn't re-processed on every
+          // poll (which would waste AI quota). It stays visible under "Needs review".
+          await query(
+            `INSERT INTO records (entity,id,data) VALUES ('UnprocessedInbound',$1,$2) ON CONFLICT (entity,id) DO NOTHING`,
+            [messageId, { id: messageId, subject: parsed.subject, from: parsed.from?.text, document_type: "error", error: e.message, received_at: parsed.date?.toISOString?.() || new Date().toISOString() }]
+          );
+          await markProcessed(messageId, { entity: "UnprocessedInbound", error: e.message });
           results.push({ subject: parsed.subject, error: e.message });
+          if (markSeen) await client.messageFlagsAdd(uid, ["\\Seen"], { uid: true });
         }
       }
     } finally {
