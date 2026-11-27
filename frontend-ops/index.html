@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>MET Logistics — Ops Automation</title>
+<style>
+  :root { --green:#059669; --green-d:#047857; --bg:#f1f5f9; --card:#fff; --line:#e2e8f0; --text:#0f172a; --muted:#64748b; --amber:#b45309; --red:#dc2626; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); }
+  header { background:var(--green); color:#fff; padding:14px 18px; display:flex; align-items:center; gap:12px; position:sticky; top:0; z-index:5; }
+  header h1 { font-size:17px; margin:0; font-weight:600; }
+  header .tag { font-size:12px; opacity:.85; }
+  .wrap { max-width:1100px; margin:0 auto; padding:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; margin-bottom:16px; }
+  .row { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+  button { background:var(--green); color:#fff; border:0; border-radius:8px; padding:9px 14px; font-weight:600; cursor:pointer; }
+  button.ghost { background:#fff; color:var(--green); border:1px solid var(--green); }
+  button.sec { background:#334155; }
+  button:disabled { opacity:.5; cursor:default; }
+  input, select { padding:9px 11px; border:1px solid var(--line); border-radius:8px; font:inherit; background:#fff; }
+  label { font-size:13px; color:var(--muted); display:block; margin-bottom:3px; }
+  .tabs { display:flex; gap:6px; margin-bottom:14px; flex-wrap:wrap; }
+  .tabs button { background:#fff; color:var(--text); border:1px solid var(--line); }
+  .tabs button.active { background:var(--green); color:#fff; border-color:var(--green); }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th,td { text-align:left; padding:9px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { color:var(--muted); font-size:12px; text-transform:uppercase; letter-spacing:.03em; }
+  .pill { display:inline-block; padding:2px 9px; border-radius:999px; font-size:12px; font-weight:600; }
+  .pill.ok { background:#dcfce7; color:var(--green-d); }
+  .pill.warn { background:#fef3c7; color:var(--amber); }
+  .pill.open { background:#dbeafe; color:#1d4ed8; }
+  .status { font-size:13px; color:var(--muted); }
+  .status b { color:var(--text); }
+  .muted { color:var(--muted); }
+  .hidden { display:none; }
+  .flash { padding:10px 12px; border-radius:8px; margin-bottom:12px; font-size:14px; }
+  .flash.ok { background:#dcfce7; color:var(--green-d); }
+  .flash.err { background:#fee2e2; color:var(--red); }
+  .grid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; }
+  h2 { font-size:15px; margin:0 0 12px; }
+  @media (max-width:600px){ th:nth-child(n+5),td:nth-child(n+5){display:none;} }
+</style>
+</head>
+<body>
+<header>
+  <strong>MET Logistics</strong><span class="tag">Ops Automation · Claims &amp; PCNs</span>
+  <span style="flex:1"></span>
+  <span id="who" class="tag"></span>
+  <button id="logout" class="ghost hidden" style="padding:6px 10px">Sign out</button>
+</header>
+<div class="wrap">
+
+  <!-- LOGIN -->
+  <div id="login" class="card" style="max-width:380px;margin:40px auto">
+    <h2>Sign in</h2>
+    <div id="loginErr" class="flash err hidden"></div>
+    <label>Username</label>
+    <input id="u" style="width:100%;margin-bottom:10px" autocomplete="username" />
+    <label>Password</label>
+    <input id="p" type="password" style="width:100%;margin-bottom:14px" autocomplete="current-password" />
+    <button id="loginBtn" style="width:100%">Sign in</button>
+    <p class="muted" style="font-size:12px;margin-top:10px">Use your MET Logistics operations login.</p>
+  </div>
+
+  <!-- APP -->
+  <div id="app" class="hidden">
+    <div id="flash"></div>
+
+    <!-- Status -->
+    <div class="card">
+      <div class="row" style="justify-content:space-between">
+        <div class="status" id="statusLine">Loading status…</div>
+        <div class="row">
+          <button id="pollBtn" class="ghost">Check inbox now</button>
+          <button id="refreshBtn" class="sec">Refresh</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Test + Scan -->
+    <div class="card">
+      <h2>Test the workflow</h2>
+      <div class="grid2" style="margin-bottom:10px">
+        <div><label>Vehicle</label><select id="tReg" style="width:100%"></select></div>
+        <div><label>Date</label><input id="tDate" type="date" style="width:100%" /></div>
+        <div><label>Type</label><select id="tType" style="width:100%"><option value="insurance_claim">Insurance claim</option><option value="pcn">Penalty charge (PCN)</option></select></div>
+      </div>
+      <label>What happened</label>
+      <input id="tDesc" style="width:100%;margin-bottom:10px" placeholder="e.g. collision with third party while reversing" />
+      <div class="row">
+        <button id="sendEmailBtn" title="Sends a real email to the connected inbox, then processes it">Send test email → inbox</button>
+        <button id="quickBtn" class="ghost" title="Creates the record immediately, skipping email">Quick test (no email)</button>
+      </div>
+      <hr style="border:0;border-top:1px solid var(--line);margin:16px 0" />
+      <h2>Scan a physical PCN / claim letter</h2>
+      <div class="row">
+        <input id="scanFile" type="file" accept="image/*,application/pdf" />
+        <button id="scanBtn" class="ghost">Read &amp; file it</button>
+      </div>
+    </div>
+
+    <!-- Lists -->
+    <div class="tabs">
+      <button data-tab="claims" class="active">Insurance Claims (<span id="cCount">0</span>)</button>
+      <button data-tab="pcns">PCNs (<span id="pCount">0</span>)</button>
+      <button data-tab="unprocessed">Needs review (<span id="uCount">0</span>)</button>
+    </div>
+    <div class="card"><div id="tableWrap">Loading…</div></div>
+  </div>
+</div>
+
+<script>
+const APP_ID = "68aa3c9df1a50b0ecd675714";
+let token = localStorage.getItem("ops_token") || "";
+let vehicles = [], tab = "claims", cache = { claims:[], pcns:[], unprocessed:[] };
+
+const $ = s => document.querySelector(s);
+const api = async (path, opts={}) => {
+  const r = await fetch(path, { ...opts, headers: { "Content-Type":"application/json", ...(token?{Authorization:"Bearer "+token}:{}) , ...(opts.headers||{}) } });
+  if (r.status === 401) { logout(); throw new Error("Session expired — sign in again"); }
+  const ct = r.headers.get("content-type")||"";
+  const data = ct.includes("json") ? await r.json() : await r.text();
+  if (!r.ok) throw new Error((data && data.error) || ("HTTP "+r.status));
+  return data;
+};
+const flash = (msg, ok=true) => { const f=$("#flash"); f.innerHTML=`<div class="flash ${ok?'ok':'err'}">${msg}</div>`; setTimeout(()=>f.innerHTML="", 7000); };
+const esc = s => (s==null?"":String(s)).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+
+function logout(){ token=""; localStorage.removeItem("ops_token"); $("#app").classList.add("hidden"); $("#login").classList.remove("hidden"); $("#logout").classList.add("hidden"); $("#who").textContent=""; }
+
+async function login(){
+  $("#loginErr").classList.add("hidden");
+  try {
+    const r = await fetch(`/api/apps/${APP_ID}/functions/businessUserLogin`, { method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({ username: $("#u").value.trim().toLowerCase(), password: $("#p").value }) });
+    const body = await r.json();
+    if (!body || !body.success) throw new Error((body&&body.error)||"Invalid login");
+    token = body.session_id; localStorage.setItem("ops_token", token);
+    $("#who").textContent = body.user?.full_name || body.user?.email || "";
+    start();
+  } catch(e){ $("#loginErr").textContent = e.message; $("#loginErr").classList.remove("hidden"); }
+}
+
+async function start(){
+  $("#login").classList.add("hidden"); $("#app").classList.remove("hidden"); $("#logout").classList.remove("hidden");
+  $("#tDate").value = new Date().toISOString().slice(0,10);
+  await loadVehicles();
+  await refresh();
+}
+
+async function loadVehicles(){
+  try {
+    vehicles = await api(`/api/apps/${APP_ID}/entities/Vehicle?limit=500`);
+    const sel = $("#tReg");
+    sel.innerHTML = vehicles.filter(v=>v.registration).sort((a,b)=>a.registration.localeCompare(b.registration))
+      .map(v=>`<option value="${esc(v.registration)}">${esc(v.registration)}${v.make?" · "+esc(v.make):""}</option>`).join("");
+  } catch(e){ /* vehicles are optional for the UI */ }
+}
+
+async function refresh(){
+  try {
+    const s = await api("/api/ops/status");
+    const e = s.email;
+    $("#statusLine").innerHTML =
+      `Inbox: <b>${e.configured? (e.user||"connected") : "not connected"}</b>${e.configured?` · polling ${e.polling?"on":"off"}`:""} · AI parsing: <b>${s.llm_configured?"on":"off"}</b> · `+
+      `Claims <b>${s.counts.insurance_claims}</b> · PCNs <b>${s.counts.pcns}</b> · Review <b>${s.counts.unprocessed}</b>`;
+    $("#cCount").textContent = s.counts.insurance_claims;
+    $("#pCount").textContent = s.counts.pcns;
+    $("#uCount").textContent = s.counts.unprocessed;
+    cache.claims = await api("/api/ops/claims");
+    cache.pcns = await api("/api/ops/pcns");
+    cache.unprocessed = await api("/api/ops/unprocessed");
+    render();
+  } catch(e){ flash(e.message, false); }
+}
+
+function render(){
+  const w = $("#tableWrap");
+  if (tab==="claims") w.innerHTML = tableClaims(cache.claims);
+  else if (tab==="pcns") w.innerHTML = tablePcns(cache.pcns);
+  else w.innerHTML = tableUnprocessed(cache.unprocessed);
+}
+
+function driverCell(r){
+  return r.driver_name
+    ? `<span class="pill ok">${esc(r.driver_name)}</span>`
+    : `<span class="pill warn">unmatched</span>`;
+}
+function tableClaims(rows){
+  if(!rows.length) return `<p class="muted">No insurance claims yet. Use “Send test email” above to try it.</p>`;
+  return `<table><thead><tr><th>Ref</th><th>Vehicle</th><th>Date</th><th>Driver</th><th>Description</th><th>Status</th></tr></thead><tbody>`+
+    rows.map(r=>`<tr><td>${esc(r.claim_reference||"—")}</td><td>${esc(r.vehicle_registration||"—")}</td><td>${esc(r.incident_date||"—")}</td><td>${driverCell(r)}</td><td>${esc((r.description||"").slice(0,90))}</td><td><span class="pill open">${esc(r.status||"open")}</span></td></tr>`).join("")+
+    `</tbody></table>`;
+}
+function tablePcns(rows){
+  if(!rows.length) return `<p class="muted">No PCNs yet.</p>`;
+  return `<table><thead><tr><th>PCN</th><th>Vehicle</th><th>Date</th><th>Driver</th><th>Contravention</th><th>Amount</th></tr></thead><tbody>`+
+    rows.map(r=>`<tr><td>${esc(r.pcn_number||r.fine_reference||"—")}</td><td>${esc(r.vehicle_registration||"—")}</td><td>${esc(r.contravention_date||"—")}</td><td>${driverCell(r)}</td><td>${esc((r.violation_type||r.contravention_details||"").slice(0,80))}</td><td>${r.fine_amount!=null?"£"+esc(r.fine_amount):"—"}</td></tr>`).join("")+
+    `</tbody></table>`;
+}
+function tableUnprocessed(rows){
+  if(!rows.length) return `<p class="muted">Nothing needs manual review.</p>`;
+  return `<table><thead><tr><th>Subject</th><th>From</th><th>Guessed type</th><th>Received</th></tr></thead><tbody>`+
+    rows.map(r=>`<tr><td>${esc((r.subject||"—").slice(0,70))}</td><td>${esc(r.from||"—")}</td><td>${esc(r.document_type||"?")}</td><td>${esc((r.received_at||"").slice(0,16).replace("T"," "))}</td></tr>`).join("")+
+    `</tbody></table>`;
+}
+
+// --- actions ---
+async function sendTestEmail(){
+  const body = { type:$("#tType").value, registration:$("#tReg").value, date:$("#tDate").value, description:$("#tDesc").value };
+  if(!body.registration){ flash("Pick a vehicle first", false); return; }
+  try { const r = await api("/api/ops/test-email",{method:"POST",body:JSON.stringify(body)});
+    if(!r.ok) throw new Error(r.error||"send failed");
+    flash(`Test email sent to ${esc(r.sent_to)}. Click “Check inbox now” in a few seconds to process it.`);
+  } catch(e){ flash(e.message,false); }
+}
+async function quickTest(){
+  const body = { type:$("#tType").value, registration:$("#tReg").value, date:$("#tDate").value, description:$("#tDesc").value };
+  if(!body.registration){ flash("Pick a vehicle first", false); return; }
+  try { const r = await api("/api/ops/test-ingest",{method:"POST",body:JSON.stringify(body)});
+    const m = r.record && r.record.driver_name ? `matched to ${r.record.driver_name}` : "no driver matched for that date";
+    flash(`Created ${r.entity} — ${m}.`); await refresh();
+  } catch(e){ flash(e.message,false); }
+}
+async function pollNow(){
+  try { $("#pollBtn").disabled=true; const r = await api("/api/ops/poll",{method:"POST",body:"{}"});
+    if(r.ok===false) throw new Error(r.error);
+    flash(`Inbox checked — processed ${r.processed||0} new message(s).`); await refresh();
+  } catch(e){ flash(e.message,false); } finally { $("#pollBtn").disabled=false; }
+}
+async function scan(){
+  const f = $("#scanFile").files[0]; if(!f){ flash("Choose an image or PDF first", false); return; }
+  const fd = new FormData(); fd.append("file", f);
+  try { $("#scanBtn").disabled=true;
+    const r = await fetch("/api/ops/scan",{method:"POST",headers:{Authorization:"Bearer "+token},body:fd});
+    const data = await r.json(); if(!r.ok||data.ok===false) throw new Error(data.error||"scan failed");
+    const m = data.record && data.record.driver_name ? `matched to ${data.record.driver_name}` : "no driver matched";
+    flash(`Read as ${data.extracted.document_type} → ${data.entity} (${m}).`); await refresh();
+  } catch(e){ flash(e.message,false); } finally { $("#scanBtn").disabled=false; }
+}
+
+// --- wire up ---
+$("#loginBtn").onclick = login;
+$("#p").addEventListener("keydown", e=>{ if(e.key==="Enter") login(); });
+$("#logout").onclick = logout;
+$("#refreshBtn").onclick = refresh;
+$("#pollBtn").onclick = pollNow;
+$("#sendEmailBtn").onclick = sendTestEmail;
+$("#quickBtn").onclick = quickTest;
+$("#scanBtn").onclick = scan;
+document.querySelectorAll(".tabs button").forEach(b=> b.onclick=()=>{ tab=b.dataset.tab; document.querySelectorAll(".tabs button").forEach(x=>x.classList.remove("active")); b.classList.add("active"); render(); });
+
+if (token) start().catch(()=>logout()); else { $("#login").classList.remove("hidden"); }
+</script>
+</body>
+</html>

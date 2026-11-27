@@ -17,7 +17,9 @@
     "cors": "^2.8.5",
     "dotenv": "^16.4.5",
     "express": "^4.21.2",
+    "imapflow": "^1.0.188",
     "jsonwebtoken": "^9.0.2",
+    "mailparser": "^3.7.2",
     "multer": "^2.0.1",
     "nodemailer": "^6.9.16",
     "pg": "^8.13.1"

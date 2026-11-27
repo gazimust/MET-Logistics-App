@@ -8,6 +8,8 @@ import { authRouter, optionalAuth, handleMe, handleUpdateMe } from "./auth.js";
 import { entitiesRouter } from "./entities.js";
 import { functionsRouter } from "./functions.js";
 import { integrationsRouter, UPLOAD_DIR } from "./integrations.js";
+import { opsRouter } from "./ops.js";
+import { startPolling } from "./email.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const FRONTEND_DIR = process.env.FRONTEND_DIR || path.join(__dirname, "..", "..", "frontend");
@@ -40,6 +42,13 @@ api.use("/integration-endpoints", integrationsRouter);
 
 app.use("/api/apps/:appId", api);
 
+// Ops Automation panel API (insurance claims, PCNs, email ingestion, tests)
+app.use("/api/ops", opsRouter);
+// Ops panel static UI (clean add-on, served at /ops)
+const OPS_DIR = path.join(__dirname, "..", "..", "frontend-ops");
+app.use("/ops", express.static(OPS_DIR));
+app.get("/ops/*", (_req, res) => res.sendFile(path.join(OPS_DIR, "index.html")));
+
 // Public settings endpoint the frontend hits before auth
 app.get("/api/apps/public/prod/public-settings/by-id/:appId", (req, res) => {
   res.json({ id: req.params.appId, public_settings: process.env.PUBLIC_SETTINGS || "public_without_login" });
@@ -69,5 +78,9 @@ app.use((err, _req, res, _next) => {
 
 const PORT = process.env.PORT || 8080;
 initSchema()
-  .then(() => app.listen(PORT, () => console.log(`MET Logistics backend listening on :${PORT}`)))
+  .then(() => app.listen(PORT, () => {
+    console.log(`MET Logistics backend listening on :${PORT}`);
+    // Start the inbox poller if email is configured (safe no-op otherwise).
+    try { startPolling(parseInt(process.env.EMAIL_POLL_MS || "120000", 10)); } catch (e) { console.error("[email] start failed:", e.message); }
+  }))
   .catch((e) => { console.error("Failed to init schema:", e); process.exit(1); });

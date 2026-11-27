@@ -9,6 +9,7 @@ RUN cd backend && npm install --omit=dev --no-audit --no-fund
 # Copy application source (backend + recovered frontend)
 COPY backend ./backend
 COPY frontend ./frontend
+COPY frontend-ops ./frontend-ops
 
 ENV NODE_ENV=production
 ENV PORT=8080
