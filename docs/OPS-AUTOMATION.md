@@ -28,7 +28,7 @@ matches each to the driver who had the vehicle on the incident date using
 |---|---|
 | `IMAP_USER` | The Gmail address to watch (e.g. claims@…). |
 | `IMAP_PASSWORD` | A Gmail **App Password** (16 chars; requires 2-Step Verification). Used for IMAP + SMTP. |
-| `ANTHROPIC_API_KEY` | Enables AI extraction (email parsing + scan). |
+| `ANTHROPIC_API_KEY` **or** `GEMINI_API_KEY` | Enables AI extraction (email parsing + scan). Gemini has a free tier — see below. |
 | `EMAIL_POLL_MS` | Optional. Inbox poll interval in ms (default 120000). |
 
 Defaults assume Gmail (`imap.gmail.com:993`, `smtp.gmail.com:465`). Override
@@ -46,3 +46,18 @@ it. Falls back to the `Vehicle` record's current assignment.
 `GET /status` · `GET /claims` · `GET /pcns` · `GET /unprocessed` ·
 `POST /poll` · `POST /test-email` · `POST /test-ingest` · `POST /scan` ·
 `POST /:entity/:id/match` · `POST /:entity/:id/status`
+
+## Free AI option (Gemini)
+The parser supports two providers, chosen automatically:
+- **Anthropic** (`ANTHROPIC_API_KEY`) — paid, but does **not** train on your data.
+- **Google Gemini** (`GEMINI_API_KEY`) — has a **free tier**, but the free tier
+  may use submitted data to improve Google's models. Get a free key at
+  https://aistudio.google.com/app/apikey.
+
+If `GEMINI_API_KEY` is set it is used (free); otherwise `ANTHROPIC_API_KEY`.
+Force one with `LLM_PROVIDER=gemini` or `LLM_PROVIDER=anthropic`. Override the
+model with `GEMINI_MODEL` (default gemini-2.0-flash) or `LLM_MODEL` (Anthropic).
+
+> Privacy note: these documents contain driver personal data. A free tier that
+> trains on your data is a real GDPR consideration — the paid Anthropic path
+> (pennies/month at this volume) avoids it.

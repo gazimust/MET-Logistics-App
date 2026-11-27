@@ -6,6 +6,7 @@ import { emailStatus, pollInbox, sendTestEmail, emailConfigured } from "./email.
 import { extractFromEmail } from "./extract.js";
 import { ingestExtraction } from "./ingest.js";
 import { findDriverForVehicleOnDate } from "./matching.js";
+import { llmInfo } from "./llm.js";
 
 export const opsRouter = express.Router();
 const upload = multer({ storage: multer.memoryStorage(), limits: { fileSize: 25 * 1024 * 1024 } });
@@ -28,9 +29,11 @@ opsRouter.get("/status", async (_req, res, next) => {
       query(`SELECT count(*)::int c FROM records WHERE entity='TrafficViolation'`),
       query(`SELECT count(*)::int c FROM records WHERE entity='UnprocessedInbound'`),
     ]);
+    const llm = llmInfo();
     res.json({
       email: emailStatus(),
-      llm_configured: !!process.env.ANTHROPIC_API_KEY,
+      llm_configured: llm.configured,
+      llm,
       counts: { insurance_claims: claims.rows[0].c, pcns: pcns.rows[0].c, unprocessed: unprocessed.rows[0].c },
     });
   } catch (e) { next(e); }

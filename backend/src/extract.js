@@ -1,9 +1,8 @@
 // AI extraction of insurance claims and PCNs from email content / attachments.
-// Uses the Anthropic Messages API directly so it can read image + PDF
-// attachments (multimodal), not just text.
+// Reads text + image + PDF attachments via the pluggable LLM provider
+// (Anthropic or Gemini) in llm.js.
 
-const ANTHROPIC_BASE = process.env.ANTHROPIC_BASE_URL || "https://api.anthropic.com";
-const MODEL = process.env.LLM_MODEL || "claude-sonnet-4-5";
+import { llmComplete } from "./llm.js";
 
 const SCHEMA = {
   document_type: "one of: insurance_claim, pcn, other",
@@ -37,38 +36,8 @@ If a field is unknown, use null. incident_date must be ISO yyyy-mm-dd if you can
  * @returns {Promise<object>} extracted fields (document_type, vehicle_registration, ...)
  */
 export async function extractFromEmail({ subject = "", text = "", attachments = [] }) {
-  const apiKey = process.env.ANTHROPIC_API_KEY;
-  if (!apiKey && ANTHROPIC_BASE === "https://api.anthropic.com") {
-    const e = new Error("ANTHROPIC_API_KEY not configured"); e.statusCode = 503; throw e;
-  }
-  const content = [
-    { type: "text", text: `${buildPrompt()}\n\n--- EMAIL SUBJECT ---\n${subject}\n\n--- EMAIL BODY ---\n${(text || "").slice(0, 20000)}` },
-  ];
-  for (const att of attachments.slice(0, 5)) {
-    const ct = (att.contentType || "").toLowerCase();
-    const b64 = Buffer.isBuffer(att.content) ? att.content.toString("base64") : att.content;
-    if (ct.startsWith("image/")) {
-      content.push({ type: "image", source: { type: "base64", media_type: ct, data: b64 } });
-    } else if (ct === "application/pdf" || (att.filename || "").toLowerCase().endsWith(".pdf")) {
-      content.push({ type: "document", source: { type: "base64", media_type: "application/pdf", data: b64 } });
-    }
-  }
-
-  const resp = await fetch(`${ANTHROPIC_BASE}/v1/messages`, {
-    method: "POST",
-    headers: {
-      "content-type": "application/json",
-      "x-api-key": apiKey || "proxy",
-      "anthropic-version": "2023-06-01",
-    },
-    body: JSON.stringify({ model: MODEL, max_tokens: 1500, messages: [{ role: "user", content }] }),
-  });
-  if (!resp.ok) {
-    const t = await resp.text();
-    const e = new Error(`extract LLM error ${resp.status}: ${t.slice(0, 200)}`); e.statusCode = 502; throw e;
-  }
-  const data = await resp.json();
-  const out = (data.content || []).map((c) => c.text || "").join("").trim();
+  const prompt = `${buildPrompt()}\n\n--- EMAIL SUBJECT ---\n${subject}\n\n--- EMAIL BODY ---\n${(text || "").slice(0, 20000)}`;
+  const out = await llmComplete({ prompt, attachments, maxTokens: 1500 });
   const cleaned = out.replace(/^```(json)?/i, "").replace(/```$/, "").trim();
   try {
     const parsed = JSON.parse(cleaned);

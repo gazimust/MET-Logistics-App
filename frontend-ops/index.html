@@ -162,7 +162,7 @@ async function refresh(){
     const s = await api("/api/ops/status");
     const e = s.email;
     $("#statusLine").innerHTML =
-      `Inbox: <b>${e.configured? (e.user||"connected") : "not connected"}</b>${e.configured?` · polling ${e.polling?"on":"off"}`:""} · AI parsing: <b>${s.llm_configured?"on":"off"}</b> · `+
+      `Inbox: <b>${e.configured? (e.user||"connected") : "not connected"}</b>${e.configured?` · polling ${e.polling?"on":"off"}`:""} · AI: <b>${s.llm_configured?((s.llm&&s.llm.provider)||"on"):"off"}</b> · `+
       `Claims <b>${s.counts.insurance_claims}</b> · PCNs <b>${s.counts.pcns}</b> · Review <b>${s.counts.unprocessed}</b>`;
     $("#cCount").textContent = s.counts.insurance_claims;
     $("#pCount").textContent = s.counts.pcns;
