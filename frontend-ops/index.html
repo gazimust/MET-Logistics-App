@@ -79,6 +79,28 @@
       </div>
     </div>
 
+    <!-- Email connection -->
+    <div class="card">
+      <h2>Connect the inbox to monitor</h2>
+      <p class="muted" style="margin-top:-6px;font-size:13px">Link the email account that receives insurance claims and PCNs. For Gmail, turn on 2-Step Verification and create an <b>App Password</b> (Google Account → Security → App passwords) — paste that here, not your normal password.</p>
+      <div class="grid2" style="margin-bottom:10px">
+        <div><label>Provider</label><select id="eProvider" style="width:100%"><option value="gmail">Gmail / Google Workspace</option><option value="outlook">Outlook / Microsoft 365</option><option value="other">Other (IMAP)</option></select></div>
+        <div><label>Email address</label><input id="eUser" style="width:100%" placeholder="claims@yourcompany.com" autocomplete="off" /></div>
+        <div><label>App password</label><input id="ePass" type="password" style="width:100%" placeholder="leave blank to keep existing" autocomplete="off" /></div>
+      </div>
+      <div id="eOther" class="grid2 hidden" style="margin-bottom:10px">
+        <div><label>IMAP host</label><input id="eImapHost" style="width:100%" placeholder="imap.example.com" /></div>
+        <div><label>IMAP port</label><input id="eImapPort" style="width:100%" placeholder="993" /></div>
+        <div><label>SMTP host</label><input id="eSmtpHost" style="width:100%" placeholder="smtp.example.com" /></div>
+        <div><label>SMTP port</label><input id="eSmtpPort" style="width:100%" placeholder="465" /></div>
+      </div>
+      <div class="row">
+        <button id="eTestBtn" class="ghost">Test connection</button>
+        <button id="eSaveBtn">Save &amp; connect</button>
+        <span id="eState" class="status"></span>
+      </div>
+    </div>
+
     <!-- Test + Scan -->
     <div class="card">
       <h2>Test the workflow</h2>
@@ -146,6 +168,7 @@ async function start(){
   $("#login").classList.add("hidden"); $("#app").classList.remove("hidden"); $("#logout").classList.remove("hidden");
   $("#tDate").value = new Date().toISOString().slice(0,10);
   await loadVehicles();
+  await loadEmailConfig();
   await refresh();
 }
 
@@ -223,6 +246,38 @@ async function quickTest(){
     flash(`Created ${r.entity} — ${m}.`); await refresh();
   } catch(e){ flash(e.message,false); }
 }
+async function loadEmailConfig(){
+  try {
+    const c = await api("/api/ops/email-config");
+    $("#eProvider").value = c.provider || "gmail";
+    $("#eUser").value = c.user || "";
+    $("#ePass").placeholder = c.has_password ? "•••••• (saved — leave blank to keep)" : "App password";
+    if(c.provider==="other"){ $("#eOther").classList.remove("hidden");
+      $("#eImapHost").value=c.imap_host||""; $("#eImapPort").value=c.imap_port||""; $("#eSmtpHost").value=c.smtp_host||""; $("#eSmtpPort").value=c.smtp_port||""; }
+    $("#eState").innerHTML = c.configured ? `<span class="pill ok">connected${c.source==="ui"?"":" (via server config)"}</span>` : `<span class="pill warn">not connected</span>`;
+  } catch(e){ /* ignore */ }
+}
+function emailPayload(){
+  const p = { provider:$("#eProvider").value, user:$("#eUser").value.trim(), password:$("#ePass").value };
+  if(p.provider==="other"){ p.imap_host=$("#eImapHost").value.trim(); p.imap_port=+$("#eImapPort").value||undefined; p.smtp_host=$("#eSmtpHost").value.trim(); p.smtp_port=+$("#eSmtpPort").value||undefined; }
+  return p;
+}
+async function testEmail(){
+  try { $("#eTestBtn").disabled=true; $("#eState").textContent="Testing…";
+    const r = await api("/api/ops/email-config/test",{method:"POST",body:JSON.stringify(emailPayload())});
+    $("#eState").innerHTML = r.ok ? `<span class="pill ok">✓ connected — ${r.inbox_messages??"?"} messages in inbox</span>` : `<span class="pill warn">✗ ${esc(r.error||"failed")}</span>`;
+  } catch(e){ $("#eState").innerHTML=`<span class="pill warn">${esc(e.message)}</span>`; } finally { $("#eTestBtn").disabled=false; }
+}
+async function saveEmail(){
+  const p = emailPayload();
+  if(!p.user){ flash("Enter the email address", false); return; }
+  try { $("#eSaveBtn").disabled=true;
+    await api("/api/ops/email-config",{method:"POST",body:JSON.stringify(p)});
+    $("#ePass").value="";
+    flash("Email connection saved. It will start checking shortly — use Test connection to confirm.");
+    await loadEmailConfig(); await refresh();
+  } catch(e){ flash(e.message,false); } finally { $("#eSaveBtn").disabled=false; }
+}
 async function diagnose(){
   try { $("#diagBtn").disabled=true;
     const r = await api("/api/ops/diagnose",{method:"POST",body:JSON.stringify({limit:10})});
@@ -260,6 +315,9 @@ $("#logout").onclick = logout;
 $("#refreshBtn").onclick = refresh;
 $("#pollBtn").onclick = pollNow;
 $("#diagBtn").onclick = diagnose;
+$("#eTestBtn").onclick = testEmail;
+$("#eSaveBtn").onclick = saveEmail;
+$("#eProvider").onchange = ()=>{ $("#eOther").classList.toggle("hidden", $("#eProvider").value!=="other"); };
 $("#sendEmailBtn").onclick = sendTestEmail;
 $("#quickBtn").onclick = quickTest;
 $("#scanBtn").onclick = scan;

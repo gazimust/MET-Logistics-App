@@ -20,9 +20,24 @@ const SCHEMA = {
 
 function buildPrompt() {
   return `You are processing an email received by a UK logistics company (fleet of vans).
-Decide whether it is a motor INSURANCE CLAIM, a PENALTY CHARGE NOTICE / traffic fine (PCN), or neither.
+Classify it as one of: "insurance_claim", "pcn", or "other".
+
+Definitions — read carefully:
+- "insurance_claim": a motor INSURANCE / ACCIDENT matter — a collision, crash, accident,
+  third-party claim, vehicle damage, bodily injury, or correspondence from an insurer,
+  claims handler, accident management company or solicitor. Keywords: claim, accident,
+  collision, incident, third party, insurer, policy, damage, liability, write-off.
+- "pcn": a PENALTY CHARGE NOTICE or traffic/parking FINE from a council, Transport for
+  London, a private parking operator or an issuing authority. Keywords: Penalty Charge
+  Notice, PCN, contravention, parking, bus lane, congestion charge, ULEZ, fixed penalty.
+- "other": anything that is clearly neither.
+
+A document that describes a crash/accident/damage or comes from an insurer is an
+insurance_claim, NOT a pcn — even if it mentions a fee or amount. A document about a
+parking/traffic contravention or fine from an authority is a pcn.
+
 Extract the fields below from the email text AND any attached images or PDFs.
-The vehicle registration is critical — look for a UK number plate anywhere (body, subject, or attachment).
+The vehicle registration is critical — look for a UK number plate anywhere (body, subject, attachment).
 Return ONLY a JSON object with exactly these keys (no prose, no markdown fence):
 ${JSON.stringify(SCHEMA, null, 2)}
 If a field is unknown, use null. incident_date must be ISO yyyy-mm-dd if you can determine it.`;

@@ -4,28 +4,94 @@ import nodemailer from "nodemailer";
 import { query, newId } from "./db.js";
 import { extractFromEmail } from "./extract.js";
 import { ingestExtraction } from "./ingest.js";
+import { encrypt, decrypt } from "./secretbox.js";
 
-const cfg = () => ({
-  host: process.env.IMAP_HOST || "imap.gmail.com",
-  port: parseInt(process.env.IMAP_PORT || "993", 10),
-  secure: true,
-  user: (process.env.IMAP_USER || "").trim(),
-  // Gmail App Passwords are displayed as "xxxx xxxx xxxx xxxx"; the spaces are
-  // presentational and must be removed before authenticating.
-  pass: (process.env.IMAP_PASSWORD || "").replace(/\s+/g, ""),
-});
+// Email connection config. Preferred source is a DB-stored connection the user
+// links through the UI (EmailConnection record "default"); falls back to env
+// vars (IMAP_USER / IMAP_PASSWORD / ...). The App Password is stored encrypted.
+const PROVIDERS = {
+  gmail: { imap_host: "imap.gmail.com", imap_port: 993, smtp_host: "smtp.gmail.com", smtp_port: 465 },
+  outlook: { imap_host: "outlook.office365.com", imap_port: 993, smtp_host: "smtp.office365.com", smtp_port: 587 },
+  other: {},
+};
 
-export function emailConfigured() {
-  const c = cfg();
+let cachedCfg = null;
+
+export async function getConfig() {
+  const { rows } = await query(`SELECT data FROM records WHERE entity='EmailConnection' AND id='default'`);
+  const stored = rows[0]?.data;
+  if (stored && stored.user && stored.pass_enc) {
+    const prov = PROVIDERS[stored.provider] || {};
+    cachedCfg = {
+      source: "ui",
+      provider: stored.provider || "gmail",
+      host: stored.imap_host || prov.imap_host || "imap.gmail.com",
+      port: stored.imap_port || prov.imap_port || 993,
+      secure: true,
+      user: (stored.user || "").trim(),
+      pass: (decrypt(stored.pass_enc) || "").replace(/\s+/g, ""),
+      smtp_host: stored.smtp_host || prov.smtp_host || "smtp.gmail.com",
+      smtp_port: stored.smtp_port || prov.smtp_port || 465,
+    };
+    return cachedCfg;
+  }
+  // env fallback
+  const envUser = (process.env.IMAP_USER || "").trim();
+  const envPass = (process.env.IMAP_PASSWORD || "").replace(/\s+/g, "");
+  cachedCfg = {
+    source: "env",
+    provider: "gmail",
+    host: process.env.IMAP_HOST || "imap.gmail.com",
+    port: parseInt(process.env.IMAP_PORT || "993", 10),
+    secure: true,
+    user: envUser,
+    pass: envPass,
+    smtp_host: process.env.SMTP_HOST || "smtp.gmail.com",
+    smtp_port: parseInt(process.env.SMTP_PORT || "465", 10),
+  };
+  return cachedCfg;
+}
+
+/** Save an email connection from the UI (password encrypted at rest). */
+export async function saveConfig({ provider = "gmail", user, password, imap_host, imap_port, smtp_host, smtp_port }) {
+  const prov = PROVIDERS[provider] || {};
+  const data = {
+    id: "default", provider,
+    user: (user || "").trim(),
+    imap_host: imap_host || prov.imap_host || null,
+    imap_port: imap_port || prov.imap_port || null,
+    smtp_host: smtp_host || prov.smtp_host || null,
+    smtp_port: smtp_port || prov.smtp_port || null,
+    updated_date: new Date().toISOString(),
+  };
+  if (password) data.pass_enc = encrypt(password.replace(/\s+/g, ""));
+  else {
+    const { rows } = await query(`SELECT data FROM records WHERE entity='EmailConnection' AND id='default'`);
+    data.pass_enc = rows[0]?.data?.pass_enc || null; // keep existing password if not re-entered
+  }
+  await query(
+    `INSERT INTO records (entity,id,data) VALUES ('EmailConnection','default',$1)
+     ON CONFLICT (entity,id) DO UPDATE SET data=EXCLUDED.data, updated_date=now()`,
+    [data]
+  );
+  cachedCfg = null;
+  return getConfig();
+}
+
+export async function emailConfigured() {
+  const c = await getConfig();
   return !!(c.user && c.pass);
 }
 
 let lastPoll = null;
-export function emailStatus() {
+export async function emailStatus() {
+  const c = await getConfig();
   return {
-    configured: emailConfigured(),
-    user: cfg().user ? cfg().user.replace(/(.{2}).*(@.*)/, "$1***$2") : null,
-    host: cfg().host,
+    configured: !!(c.user && c.pass),
+    source: c.source,
+    provider: c.provider,
+    user: c.user ? c.user.replace(/(.{2}).*(@.*)/, "$1***$2") : null,
+    host: c.host,
     polling: !!pollTimer,
     last_poll: lastPoll,
   };
@@ -46,8 +112,8 @@ async function markProcessed(messageId, info) {
 
 /** Poll the inbox once; process unseen messages. Returns a summary. */
 export async function pollInbox({ markSeen = true, limit = 25 } = {}) {
-  if (!emailConfigured()) return { ok: false, error: "email not configured" };
-  const c = cfg();
+  const c = await getConfig();
+  if (!c.user || !c.pass) return { ok: false, error: "email not configured" };
   const client = new ImapFlow({
     host: c.host, port: c.port, secure: c.secure,
     auth: { user: c.user, pass: c.pass }, logger: false,
@@ -98,8 +164,8 @@ export async function pollInbox({ markSeen = true, limit = 25 } = {}) {
 
 /** Classify the most recent messages WITHOUT creating records (diagnostics). */
 export async function diagnoseRecent({ limit = 10 } = {}) {
-  if (!emailConfigured()) return { ok: false, error: "email not configured" };
-  const c = cfg();
+  const c = await getConfig();
+  if (!c.user || !c.pass) return { ok: false, error: "email not configured" };
   const client = new ImapFlow({ host: c.host, port: c.port, secure: c.secure, auth: { user: c.user, pass: c.pass }, logger: false });
   const out = [];
   try {
@@ -132,24 +198,55 @@ export async function diagnoseRecent({ limit = 10 } = {}) {
   return { ok: true, messages: out.reverse() };
 }
 
+/** Test an IMAP connection — either a just-entered config or the stored one. */
+export async function testConnection(override) {
+  let c;
+  if (override && override.user && override.password) {
+    const prov = PROVIDERS[override.provider] || {};
+    c = { host: override.imap_host || prov.imap_host || "imap.gmail.com", port: override.imap_port || prov.imap_port || 993,
+          secure: true, user: override.user.trim(), pass: override.password.replace(/\s+/g, "") };
+  } else {
+    c = await getConfig();
+  }
+  if (!c.user || !c.pass) return { ok: false, error: "No email/password provided." };
+  const client = new ImapFlow({ host: c.host, port: c.port, secure: true, auth: { user: c.user, pass: c.pass }, logger: false });
+  try {
+    await client.connect();
+    const mb = await client.status("INBOX", { messages: true });
+    await client.logout();
+    return { ok: true, inbox_messages: mb.messages ?? null, user: c.user };
+  } catch (e) {
+    return { ok: false, error: friendlyImapError(e.message) };
+  }
+}
+
+function friendlyImapError(msg) {
+  const m = (msg || "").toLowerCase();
+  if (m.includes("invalid credentials") || m.includes("authenticationfailed") || m.includes("auth"))
+    return "Login failed — check the email address and that you used a Gmail App Password (not your normal password), with 2-Step Verification on.";
+  if (m.includes("enotfound") || m.includes("timeout") || m.includes("econn"))
+    return "Could not reach the mail server — check the provider/host settings.";
+  return msg;
+}
+
 let pollTimer = null;
-export function startPolling(intervalMs = 120000) {
-  if (pollTimer || !emailConfigured()) return;
+export async function startPolling(intervalMs = 120000) {
+  if (pollTimer) return;
   const tick = () => pollInbox().catch((e) => console.error("[email poll]", e.message));
   pollTimer = setInterval(tick, intervalMs);
-  setTimeout(tick, 5000); // first poll shortly after boot
-  console.log(`[email] polling every ${Math.round(intervalMs / 1000)}s`);
+  setTimeout(tick, 5000); // first poll shortly after boot (no-op until configured)
+  console.log(`[email] poller running every ${Math.round(intervalMs / 1000)}s (processes mail once a connection is linked)`);
 }
 
 /** Send a synthetic claim/PCN email to the connected inbox for live testing. */
 export async function sendTestEmail({ type = "insurance_claim", registration, date, description, time, location, reference, amount } = {}) {
-  if (!emailConfigured()) return { ok: false, error: "email not configured" };
-  const c = cfg();
+  const c = await getConfig();
+  if (!c.user || !c.pass) return { ok: false, error: "email not configured" };
   const transporter = nodemailer.createTransport({
-    host: process.env.SMTP_HOST || "smtp.gmail.com",
-    port: parseInt(process.env.SMTP_PORT || "465", 10),
-    secure: (process.env.SMTP_SECURE || "true") === "true",
-    auth: { user: process.env.SMTP_USER || c.user, pass: process.env.SMTP_PASS || c.pass },
+    host: c.smtp_host || "smtp.gmail.com",
+    port: c.smtp_port || 465,
+    secure: (c.smtp_port || 465) === 465,
+    auth: { user: c.user, pass: c.pass },
   });
   const isPcn = type === "pcn";
   const subject = isPcn

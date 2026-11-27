@@ -2,7 +2,7 @@ import express from "express";
 import multer from "multer";
 import { query } from "./db.js";
 import { requireAuth, optionalAuth } from "./auth.js";
-import { emailStatus, pollInbox, sendTestEmail, emailConfigured, diagnoseRecent } from "./email.js";
+import { emailStatus, pollInbox, sendTestEmail, emailConfigured, diagnoseRecent, getConfig, saveConfig, testConnection } from "./email.js";
 import { extractFromEmail } from "./extract.js";
 import { ingestExtraction } from "./ingest.js";
 import { findDriverForVehicleOnDate } from "./matching.js";
@@ -31,7 +31,7 @@ opsRouter.get("/status", async (_req, res, next) => {
     ]);
     const llm = llmInfo();
     res.json({
-      email: emailStatus(),
+      email: await emailStatus(),
       llm_configured: llm.configured,
       llm,
       counts: { insurance_claims: claims.rows[0].c, pcns: pcns.rows[0].c, unprocessed: unprocessed.rows[0].c },
@@ -55,6 +55,30 @@ opsRouter.post("/test-email", async (req, res, next) => {
     if (!emailConfigured()) return res.status(400).json({ ok: false, error: "Email not connected. Set IMAP_USER/IMAP_PASSWORD." });
     res.json(await sendTestEmail(req.body || {}));
   } catch (e) { next(e); }
+});
+
+// --- email connection (link an inbox from the UI) --------------------------
+opsRouter.get("/email-config", async (_req, res, next) => {
+  try {
+    const c = await getConfig();
+    res.json({
+      configured: !!(c.user && c.pass), source: c.source, provider: c.provider,
+      user: c.user || "", has_password: !!c.pass,
+      imap_host: c.host, imap_port: c.port, smtp_host: c.smtp_host, smtp_port: c.smtp_port,
+    });
+  } catch (e) { next(e); }
+});
+opsRouter.post("/email-config", async (req, res, next) => {
+  try {
+    const b = req.body || {};
+    if (!b.user) return res.status(400).json({ error: "Email address is required." });
+    const saved = await saveConfig(b);
+    res.json({ ok: true, configured: !!(saved.user && saved.pass), user: saved.user, provider: saved.provider });
+  } catch (e) { next(e); }
+});
+opsRouter.post("/email-config/test", async (req, res, next) => {
+  try { res.json(await testConnection(req.body && req.body.user ? req.body : undefined)); }
+  catch (e) { next(e); }
 });
 
 // --- diagnose: classify recent inbox messages without storing anything ------
