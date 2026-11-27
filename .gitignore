@@ -7,3 +7,4 @@ node_modules/
 backend/.env
 backend/uploads/
 .DS_Store
+.ops-*.png
