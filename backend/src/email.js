@@ -150,6 +150,14 @@ export async function pollInbox({ markSeen = true, limit = 15 } = {}) {
           if (markSeen) await client.messageFlagsAdd(uid, ["\\Seen"], { uid: true });
         } catch (e) {
           console.error(`[email] processing failed for "${(parsed.subject || "").slice(0, 60)}": ${e.message}`);
+          // Quota exhausted: stop this poll entirely rather than hammering the
+          // AI with the remaining messages (they'll be retried next cycle). Do
+          // NOT mark handled, so a real claim isn't lost to a transient quota cap.
+          if (e.statusCode === 429 || /GEMINI_QUOTA|quota/i.test(e.message)) {
+            console.warn("[email] AI quota reached — stopping this poll; will resume next cycle.");
+            results.push({ subject: parsed.subject, error: "AI quota reached — paused" });
+            break;
+          }
           // Record it once and mark handled so it isn't re-processed on every
           // poll (which would waste AI quota). It stays visible under "Needs review".
           await query(
