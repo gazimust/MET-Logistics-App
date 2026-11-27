@@ -9,8 +9,10 @@ const cfg = () => ({
   host: process.env.IMAP_HOST || "imap.gmail.com",
   port: parseInt(process.env.IMAP_PORT || "993", 10),
   secure: true,
-  user: process.env.IMAP_USER || "",
-  pass: process.env.IMAP_PASSWORD || "",
+  user: (process.env.IMAP_USER || "").trim(),
+  // Gmail App Passwords are displayed as "xxxx xxxx xxxx xxxx"; the spaces are
+  // presentational and must be removed before authenticating.
+  pass: (process.env.IMAP_PASSWORD || "").replace(/\s+/g, ""),
 });
 
 export function emailConfigured() {
